@@ -1,0 +1,58 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "The game doesn't allow refunds, which might imply a specific mechanic related to purchasing or accessing content, making this quote suitable for further analysis. Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players. In this quote, the player is discouraged from buying early access because of a lack of refund option, which suggests that the game's system is designed to not accommodate early buyers. The pattern could be considered \"dark\" if the lack of refunds implies that the game's system would somehow \"wither\" in value if players don't attend at those defined times. However, there is no clear indication of this, and the quote primarily focuses on the refund policy. Therefore, I conclude that the Dark Pattern Playing By Appointment does not apply to this quote as clearly or directly as it could have. The game's system appears designed to accommodate flexible access rather than forcing players to play at specific times.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention a specific time or date for the refund to be processed, and there is no indication that the game's system would 'wither' in value if players don't attend at those times."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"dont buy early access. it wont let you refund.\"\nQuote-Explanation: 2\nThe game doesn't allow refunds, which might imply a specific mechanic related to purchasing or accessing content, making this quote suitable for further analysis.\n\n2. \"it wont let you refund\"\nQuote-Explanation: 3\nSimilar to the previous quote, this mentions a lack of refund option, implying a specific mechanism related to early access purchases, making it a possible candidate for further investigation.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\n**Extraction_Quote:** \"dont buy early access. it wont let you refund.\"\n**Dark_Conditions:** \n    --- end of Dark Conditions ---\n        - [1] withering: Does Not Apply\n        - [<number>] Condition Name: Does Not Apply\n        - **Explanation:** The quote does not mention a specific time or date for the refund to be processed, and there is no indication that the game's system would \"wither\" in value if players don't attend at those times.\n- **Extraction_Analysis:**\n    Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players. In this quote, the player is discouraged from buying early access because of a lack of refund option, which suggests that the game's system is designed to not accommodate early buyers.\n    The pattern could be considered \"dark\" if the lack of refunds implies that the game's system would somehow \"wither\" in value if players don't attend at those defined times. However, there is no clear indication of this, and the quote primarily focuses on the refund policy.\n    Therefore, I conclude that the Dark Pattern Playing By Appointment does not apply to this quote as clearly or directly as it could have. The game's system appears designed to accommodate flexible access rather than forcing players to play at specific times.\n- **Game Mechanic Check:** No mechanic is identified from the [Mechanic List] in this quote."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved.\"",
+        "analysis": "The quote shows that the game mechanic 'Party Matchmake' is being used to manage parties in dungeons, and that players cannot be kicked from the party once the boss fight begins. This implies that players are required to play at specific times (and or dates) as defined by the game, rather than the players. This matches the [Pattern Explanation] of Playing By Appointment. The quote also mentions that the feature was supposed to make parties more stable, but ultimately did not. This suggests that the pattern is 'dark' because it led to an unfair experience for the player.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The quote mentions a specific game mechanic, 'Party Matchmake', and implies that players cannot be kicked from the party once the boss fight begins. This suggests that the pattern Playing By Appointment might be present."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved.\n1. Quote-Explanation: This quote mentions a specific game mechanic, \"Party Matchmake\", and implies that players cannot be kicked from the party once the boss fight begins. This suggests that the pattern Playing By Appointment might be present, as the review implies that this feature was supposed to alleviate issues with party management but ultimately did not.\n\n2. \"Thanks AGS and NCSoft! I love playing hot junk\"\n2. Quote-Explanation: The reviewer mentions that a guild member within their party was kicked, rendering gameplay useless. This suggests that the pattern Playing By Appointment might be present, as the review implies that the game's mechanics led to an unfair experience for the player.",
+    "scratchbook": "### Scratchpad Entry 1:\n\n**Extraction_Quote:** \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved.\n\n**Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Applies\n        - **Explanation:** The quote mentions a specific game mechanic, \"Party Matchmake\", and implies that players cannot be kicked from the party once the boss fight begins. This suggests that the pattern Playing By Appointment might be present, as the review implies that this feature was supposed to alleviate issues with party management but ultimately did not.\n\n- **Extraction_Analysis:**\n    - The quote shows that the game mechanic \"Party Matchmake\" is being used to manage parties in dungeons, and that players cannot be kicked from the party once the boss fight begins. This implies that players are required to play at specific times (and or dates) as defined by the game, rather than the players. This matches the [Pattern Explanation] of Playing By Appointment.\n    - The quote also mentions that the feature was supposed to make parties more stable, but ultimately did not. This suggests that the pattern is \"dark\" because it led to an unfair experience for the player.\n- **Extraction_Analysis:**\n    - Use your previous memorized result of your Game Mechanic Check for this quote to justify if a Game Mechanic exists here or not.\n        - The game mechanic \"Party Matchmake\" was identified as a valid mechanic in my previous analysis. This quote reinforces the existence of this mechanic.\n\n### Scratchpad Entry 2:\n\n**Extraction_Quote:** \"Thanks AGS and NCSoft! I love playing hot junk\"\n\n**Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Does Not Apply\n        - [<number>] Nontraited, mindless player: Applies (Arguably)\n        - **Explanation:** The quote does not mention the \"withering\" condition. However, it mentions a non-traited, mindless player, which suggests that players are not being fairly treated in some way.\n- **Extraction_Analysis:**\n    - This quote does not match the pattern Playing By Appointment. There is no evidence of a specific time or date requirement for playing the game.\n    - The quote also mentions a non-traited, mindless player, which suggests that players are being unfairly treated. However, this is not directly related to the [Pattern Explanation] of Playing By Appointment.\n- **Extraction_Analysis:**\n    - Use your previous memorized result of your Game Mechanic Check for this quote to justify if a Game Mechanic exists here or not.\n        - No game mechanic was identified in my previous analysis. This quote does not mention any specific game mechanics that would suggest the pattern Playing By Appointment is present."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "Playing By Appointment is not present in this quote because there is no clear indication of players being required to play at specific times. The quote emphasizes the refund policy rather than a mechanic related to playing schedules. No game mechanic was identified, so I conclude that the pattern does not apply here.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention or imply a 'withering' condition."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n\n1. Explanation: This quote implies that a mechanic (consumable item system) is involved, which could be associated with the Withering design pattern. The phrase \"even if you don't get past the tutorial\" suggests that there's a limited time window for certain benefits or rewards, potentially due to this consumable item system.\n\n2. No valid quotes were found after carefully reviewing the game review text according to the provided criteria.",
+    "scratchbook": "### Scratchpad Entry 1:\n\n- **Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Does Not Apply\n        - Explanation: The quote does not mention or imply a 'withering' condition. Instead, it focuses on the refund policy due to consumable items.\n- **Extraction_Analysis:**\n    Playing By Appointment is not present in this quote because there is no clear indication of players being required to play at specific times. The quote emphasizes the refund policy rather than a mechanic related to playing schedules.\n\n    ❗ No game mechanic was identified, so I conclude that the pattern does not apply here.\n- **Game Mechanic Check:** No mechanics were found in this quote; therefore, I will not proceed with further analysis regarding Playing By Appointment."
+  }
+]

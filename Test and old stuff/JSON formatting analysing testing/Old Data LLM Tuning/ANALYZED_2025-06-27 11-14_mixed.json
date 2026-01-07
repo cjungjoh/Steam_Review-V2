@@ -1,0 +1,133 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "The mechanic emphasizes time invested over skill and exploits the competitive nature of players making them spend more time in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches the pattern because it describes a repetitive and tedious task (daily quests) that affects the player's progress in PvP.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... same shit as bdo kinda feels like a moble game,",
+        "explanation": "This quote does not explicitly match the pattern, but it implies that grinding is a common mechanic in similar games (BDO), which makes it debatable if this is actually an example of Grinding.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between World of Warcraft and Guild Wars 2. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like New World and Black Desert Online. Compared to these titles, Throne and Liberty's combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The combat system feels like a major step backward, emphasizing time invested over skill, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The loot drop for newer T2 items is so low...then archboss weapons -> Really op.",
+        "explanation": "This quote matches Grinding because it describes a repetitive and tedious task (low loot drop) that players must complete to progress in the game, emphasizing the time invested over skill."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats.",
+        "explanation": "This quote matches Grinding because it highlights a repetitive and tedious task (allocating stats to improve PvP performance) that players must complete to have any chance of success in competitive play."
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?",
+        "explanation": "This quote matches because it implies that the player must spend time grinding (completing repetitive and tedious tasks) in order to progress in the game, but only if they can play with their friends who are not paying for early access.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... under 5 hours u are lvl 50.... best mmp experince!",
+        "explanation": "The pattern of grinding is present here as it emphasizes the time invested over skill, making the daily quests repetitive and boring tasks.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Class weapons are ok, but healing is terrible.",
+        "explanation": "This pattern matches because the game mechanic emphasizes the time invested over skill.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This quote matches the pattern because daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

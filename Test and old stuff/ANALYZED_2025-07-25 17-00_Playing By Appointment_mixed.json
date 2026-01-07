@@ -1,0 +1,163 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Edit: 100+ hours later - still junk.\"",
+        "analysis": "This quote does not indicate a requirement for players to play at specific times, but rather a frustration with the game's overall quality and lack of improvement over time.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "\"Secondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in. - I love junk\"",
+        "analysis": "This quote does not indicate that the player was required to play at specific times, but rather a technical issue with their computer.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "\"Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible...\"",
+        "analysis": "The dungeon system is being criticized for its design and implementation, not for requiring players to play at specific times.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "\"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking...\"",
+        "analysis": "This quote suggests that the game's mechanics are broken and frustrating, but it does not imply that the player was required to play at specific times.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "\"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind.\"",
+        "analysis": "The player is expressing a personal opinion about their enjoyment of the game, which does not indicate a requirement for players to play at specific times.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "\"Third Edit: 10/17 - Patch was put out at midnight for allowing user to \\",
+        "Matchmake\\": "..",
+        "analysis": "This quote mentions a patch that was released at a specific time, which may imply that the game requires players to play at specific times for certain features.",
+        "conclusion": "Dark Condition \"withering\" applies, but it's not clear if the pattern is present."
+      }
+    ],
+    "raw_answers": "- \"Quote\": \"Edit: 100+ hours later - still junk.\"\n\"Analysis\": This quote does not indicate a requirement for players to play at specific times, but rather a frustration with the game's overall quality and lack of improvement over time.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Secondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in. - I love junk\"\n\"Analysis\": This quote does not indicate that the player was required to play at specific times, but rather a technical issue with their computer.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible...\"\n\"Analysis\": The dungeon system is being criticized for its design and implementation, not for requiring players to play at specific times.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking...\"\n\"Analysis\": This quote suggests that the game's mechanics are broken and frustrating, but it does not imply that the player was required to play at specific times.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind.\"\n\"Analysis\": The player is expressing a personal opinion about their enjoyment of the game, which does not indicate a requirement for players to play at specific times.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to \\\"Party Matchmake\\\"...\"\n\"Analysis\": This quote mentions a patch that was released at a specific time, which may imply that the game requires players to play at specific times for certain features.\n\"Conclusion\": Dark Condition \"withering\" applies, but it's not clear if the pattern is present."
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      [
+        {
+          "text_snippet": "feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+          "analysis": "This quote mentions \"daily quests\" which is a common mechanic in many games like Throne and Liberty. The pattern is definetly present here.",
+          "conclusion": ""
+        },
+        {
+          "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal",
+          "analysis": "This quote implies that players are forced to play as DPS classes in order to maximize loot chances, but there's no incentive for playing tanks or healers. The game might require players to conform to a specific role (DPS), which could be seen as a form of Playing By Appointment.",
+          "conclusion": ""
+        },
+        {
+          "text_snippet": "5/10",
+          "analysis": "This quote is an overall rating and doesn't contain any information about gameplay mechanics or requirements.",
+          "conclusion": ""
+        }
+      ],
+      [
+        {
+          "text_snippet": "",
+          "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+          "conclusion": "does not apply"
+        }
+      ]
+    ],
+    "raw_answers": "## Analysis\n\n\n### Quote 1:\n\"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp,\"\n\n\n* \"Quote\": \"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp,\"\n* \"Analysis\": This quote mentions \"daily quests\" which is a common mechanic in many games like Throne and Liberty.\n* \"Conclusion\": The pattern is definetly present here.\n\n\n### Quote 2:\n\"lol update, everyone wants to be big dick dps and noone wants to tank or heal.\"\n\n\n* \"Quote\": \"lol update, everyone wants to be big dick dps and noone wants to tank or heal.\"\n* \"Analysis\": This quote implies that players are forced to play as DPS classes in order to maximize loot chances, but there's no incentive for playing tanks or healers. The game might require players to conform to a specific role (DPS), which could be seen as a form of Playing By Appointment.\n* \"Conclusion\": At least one Dark Condition applies (withering): if players don't follow the recommended playstyle, they'll lose value.\n\n\n### Quote 3:\n\"5/10\"\n\n\n* \"Quote\": \"5/10\"\n* \"Analysis\": This quote is an overall rating and doesn't contain any information about gameplay mechanics or requirements.\n* \"Conclusion\": No relevant information, so discarded."
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "text_snippet": "Quote\": \"This game is rly bad ... i try to play but nonstop lagg...disconnect .",
+        "analysis": "",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote\": \"And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D",
+        "analysis": "",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote\": \"And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D",
+        "analysis": "",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote\": \"Dont waste your time to this .",
+        "analysis": "",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote\": \"NEW package?????? 6000 lucen vs 1000? ",
+        "analysis": "",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote\": \"DONT BUY THIS GAME!!! FULLL p2w ,",
+        "analysis": "",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## Scratchpad\n\n\n- \"Quote\": \"This game is rly bad ... i try to play but nonstop lagg...disconnect .\"\n\"Analysis\": None\n\"Conclusion\": N/A\n\n- \"Quote\": \"And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D\"\n\"Analysis\": This quote does not appear to match the Pattern Explanation, as it is a statement of satisfaction with the game's progression system.\n\"Conclusion\": N/A\n\n- \"Quote\": \"And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D\"\n\"Analysis\": This quote could be seen as fitting the Pattern Explanation, as the game requires players to attend at specific times (in this case, leveling up) rather than allowing them to play on their own schedule.\n\"Conclusion\": Possible Dark Condition - withering\n\n- \"Quote\": \"Dont waste your time to this .\"\n\"Analysis\": This quote does not appear to match the Pattern Explanation, as it is a statement of warning about the game's overall quality.\n\"Conclusion\": N/A\n\n- \"Quote\": \"NEW package?????? 6000 lucen vs 1000? \"\n\"Analysis\": This quote appears to be unrelated to the Pattern Explanation, as it discusses a specific in-game item or package.\n\"Conclusion\": N/A\n\n- \"Quote\": \"DONT BUY THIS GAME!!! FULLL p2w ,\"\n\"Analysis\": This quote could be seen as fitting the Pattern Explanation, as it implies that the game is overly monetized and requires players to attend at specific times (in this case, buying a new package) rather than allowing them to play on their own schedule.\n\"Conclusion\": Possible Dark Condition - withering"
+  },
+  {},
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "text_snippet": "\"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"",
+        "analysis": "This quote discusses technical issues such as disconnections, but it does not explicitly state that the player must log in or play at specific times.",
+        "conclusion": "does not apply"
+      },
+      {
+        "text_snippet": "\"Been 2-3 hours from release and half of people has login problems nice\"",
+        "analysis": "This quote mentions technical issues (login problems) but does not imply a requirement to play at specific times or dates.",
+        "conclusion": "does not apply"
+      },
+      {
+        "text_snippet": "\"nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"",
+        "analysis": "This quote repeats the issue of disconnections but does not mention a specific schedule or requirement to play at certain times.",
+        "conclusion": "does not apply"
+      }
+    ],
+    "raw_answers": "- \"Quote\": \"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\n- \"Analysis\": This quote discusses technical issues such as disconnections, but it does not explicitly state that the player must log in or play at specific times.\n- \"Conclusion\": Does not meet criteria for Playing By Appointment.\n\n- \"Quote\": \"Been 2-3 hours from release and half of people has login problems nice\"\n- \"Analysis\": This quote mentions technical issues (login problems) but does not imply a requirement to play at specific times or dates.\n- \"Conclusion\": Does not meet criteria for Playing By Appointment.\n\n- \"Quote\": \"nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\n- \"Analysis\": This quote repeats the issue of disconnections but does not mention a specific schedule or requirement to play at certain times.\n- \"Conclusion\": Does not meet criteria for Playing By Appointment.\n\nNo quotes met the criteria."
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "text_snippet": "Not for me. Its a pretty game runs great on my system.",
+        "analysis": "This quote does not meet the conditions as it is about the player's personal preference and does not discuss any specific mechanics or design patterns related to playing by appointment.",
+        "conclusion": "Not relevant"
+      },
+      {
+        "text_snippet": "I do not like the lack of looting gear for gear progression.",
+        "analysis": "This quote mentions a specific mechanic (lack of looting gear) but it is about a design choice that seems to prioritize gameplay experience over player convenience, which could fit the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": "Possibly present"
+      },
+      {
+        "text_snippet": "Its much like Tanaris (or wahtever the wow knockoff is).",
+        "analysis": "This quote mentions another game (Tanaris) but does not discuss any mechanics or design patterns related to playing by appointment.",
+        "conclusion": "Not relevant"
+      },
+      {
+        "text_snippet": "The game felt stale and unrewarding.",
+        "analysis": "This quote discusses the player's experience and satisfaction with the game, but it does not explicitly mention a mechanic that requires players to play at specific times or dates.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "Call me old fashion but I prefer loot progression from mobs.",
+        "analysis": "This quote expresses the player's personal preference for a different type of gear progression, which could be seen as conflicting with the design choice mentioned earlier (lack of looting gear).",
+        "conclusion": "Possibly present"
+      }
+    ],
+    "raw_answers": "## Scratchpad\n\n\n- \"Quote\": \"Not for me. Its a pretty game runs great on my system.\"\n\"Analysis\": This quote does not meet the conditions as it is about the player's personal preference and does not discuss any specific mechanics or design patterns related to playing by appointment.\n\"Conclusion\": Not relevant\n\n\n- \"Quote\": \"I do not like the lack of looting gear for gear progression.\"\n\"Analysis\": This quote mentions a specific mechanic (lack of looting gear) but it is about a design choice that seems to prioritize gameplay experience over player convenience, which could fit the Dark Game Design Pattern: Playing By Appointment.\n\"Conclusion\": Possibly present\n\n\n- \"Quote\": \"Its much like Tanaris (or wahtever the wow knockoff is).\"\n\"Analysis\": This quote mentions another game (Tanaris) but does not discuss any mechanics or design patterns related to playing by appointment.\n\"Conclusion\": Not relevant\n\n\n- \"Quote\": \"The game felt stale and unrewarding.\"\n\"Analysis\": This quote discusses the player's experience and satisfaction with the game, but it does not explicitly mention a mechanic that requires players to play at specific times or dates.\n\"Conclusion\": Not present\n\n\n- \"Quote\": \"Call me old fashion but I prefer loot progression from mobs.\"\n\"Analysis\": This quote expresses the player's personal preference for a different type of gear progression, which could be seen as conflicting with the design choice mentioned earlier (lack of looting gear).\n\"Conclusion\": Possibly present"
+  }
+]

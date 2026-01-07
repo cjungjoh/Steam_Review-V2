@@ -1,0 +1,171 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "took 45 min to find a healer for a dungeon",
+        "explanation": "This does not match the definition of Grinding, which requires repetitive and tedious tasks. The reviewer is complaining about waiting for a specific service (healer) rather than an activity.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "'so its all dps classes for max loot chance, so no point in playing tank or healer really.'",
+        "explanation": "This is arguably a sign of Grinding, as the reviewer feels forced to choose a specific class for efficiency. However, it's also largely about bad game design and balance.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "'to keep track of daily quests that must be done or you will get owned in pvp'",
+        "explanation": "This matches the definition of Grinding, as the reviewer feels compelled to perform repetitive daily tasks (quests) to avoid being outperformed in PvP.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "early access. it wont let you refund.",
+        "explanation": "This does not match the definition of Grinding, as refunds are outside the game's mechanics.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "2060ti down... somehow fan bearing went bad - 140ish hours in.",
+        "explanation": "This does not match the definition of Grinding, as it relates to a hardware failure rather than game mechanics.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'took 45 min to find a healer for a dungeon'",
+        "explanation": "This does not match the definition of Playing by Appointment, which requires playing at specific times or dates. The reviewer is complaining about waiting for a service rather than adhering to a schedule.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'to keep track of daily quests that must be done or you will get owned in pvp'",
+        "explanation": "This matches the definition of Playing by Appointment, as the reviewer feels compelled to perform repetitive daily tasks (quests) at specific times to avoid being outperformed in PvP.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'Edit: 100+ hours later - still junk.'",
+        "explanation": "This does not match the definition of Playing by Appointment, as it's a general complaint about the game's quality rather than a specific scheduling issue.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'Edit: 10/19 - 200+ hours meh.'",
+        "explanation": "This does not match the definition of Playing by Appointment, as it's a general complaint about the game's quality rather than a specific scheduling issue.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'Edit: 10/22 - 240+ hours - Dungeon system is actually terrible...'",
+        "explanation": "This does not match the definition of Playing by Appointment, as it's a complaint about the game's mechanics rather than adhering to specific schedules.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.'",
+        "explanation": "This does not match the definition of Playing by Appointment, as it's a complaint about server stability rather than adhering to specific schedules.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'Edit: 5/25 - 800+ Hours later Game has melted my mind.'",
+        "explanation": "This does not match the definition of Playing by Appointment, as it's a statement about the game's enjoyment and progression rather than adhering to specific schedules.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "'In the game Pokemon, a player may have to play at certain hours of the day so as to capture specific Pokemon (e.g. nocturnal Pokemon that come out at night).'",
+        "explanation": "This is actually an example of Playing by Appointment, which requires playing at specific times or dates for progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game. He feels like he has a disadvantage if he doesn't do the repetetive daily quests.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions the importance of daily quests to progress in PvP, which aligns with the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "so its all dps classes for max loot chance, so no point in playing tank or healer really.",
+        "explanation": "The review highlights how the game's mechanics favor DPS classes, making it less rewarding to play as tanks or healers, which is a common complaint about Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The review emphasizes how the lack of interest in playing as tanks or healers leads to Grinding, as players are forced to spend time focusing on DPS.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "in order to protect their enjoyment of the game World Of Warcraft a level 85 character will have no problem defeating level 15 characters, forcing low-level players to grind in order to protect their enjoyment of the game",
+        "explanation": "The player is forced to spend time grinding to maintain enjoyment of the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

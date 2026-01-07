@@ -1,0 +1,61 @@
+[
+  {
+    "id": "175826499",
+    "matches": []
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours\nFifth Edit: 10/22 - 240+ hours",
+        "explanation": "The reviewer has spent a significant amount of time playing the game, implying that they felt forced to play for long periods to progress.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Secondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.",
+        "explanation": "The reviewer's system crashed and they lost progress, implying that the game required them to play at specific times or dates to make progress.",
+        "indicator": "'debatable'"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "Players are required to perform repetitive and tedious daily quests to make progress in the game, which fits the definition of grinding.",
+        "indicator": "definetly"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "same shit as bdo kinda feels like a moble game,",
+        "explanation": "The game requires players to play at specific times (launch day) or else they will miss out on progress, which matches the definition of Playing By Appointment.",
+        "indicator": "'debatable', because it's implied that the player would have waited and not played if they had known the issues, but it's not explicitly stated."
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "There’s nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review mentions that Throne and Liberty's combat mechanics are outdated and slow, which is a form of grinding due to the repetitive nature of the gameplay.",
+        "indicator": "'debatable'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no mention in the review about the game requiring players to play at specific times or dates, so this pattern does not match.",
+        "indicator": ""
+      }
+    ]
+  }
+]

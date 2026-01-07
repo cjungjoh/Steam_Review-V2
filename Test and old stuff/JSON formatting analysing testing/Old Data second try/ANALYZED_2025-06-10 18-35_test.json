@@ -1,0 +1,74 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "dont buy early access.",
+        "explanation": "No match found.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!! - Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer mentions spending many hours on the game, likely performing repetitive and tedious mechanics to make progress.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.",
+        "explanation": "The reviewer again mentions spending many hours on the game, indicating repetitive and tedious mechanics.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fourth Edit: 10/19 - 200+ hours meh.",
+        "explanation": "The reviewer mentions spending many hours on the game without specifying what they did, but implies that it was repetitive and tedious.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no match for this pattern in the review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The review mentions repetitive and tedious game mechanics, specifically daily quests, which forces the player to spend time on the game to make progress.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no mention of specific times or dates required for gameplay in this review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

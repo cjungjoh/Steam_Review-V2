@@ -1,0 +1,117 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "Early access policy is a platform-related issue, but grinding pattern is about gameplay mechanics that force players to spend time for no skill gain.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "There is no direct mention of the exact requirement to play at specific times or dates in the review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "This quote mentions that the player has spent over 180 hours playing, implying that they are continuing to play despite it being 'junk'. This matches the definition of Grinding as repetitive and tedious tasks that emphasizes time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "FarmVille allows players to plant crops that can then be harvested for points and in-game resources. Each type of crop takes a certain amount of real-time before it is ready. If a crop is not harvested within a certain time period after it is ready, it withers and loses its value.",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk",
+        "explanation": "This quote suggests that the player enjoys spending time playing a game despite its low quality, implying that they are willing to continue grinding to make progress in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "PVP is dookie. Tank wins everything",
+        "explanation": "This quote implies that the player is focused on grinding to achieve a high level of skill or success in PVP, which aligns with the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review states that players cannot get a refund due to consumable items, implying that they are forced to spend time on these items, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "The review does not mention any specific requirement to play at certain times or dates, so no match can be made.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp,  eh games ok don't see myself playing for long.",
+        "explanation": "This quote highlights a repetitive and tedious task that the player feels is necessary to continue playing, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "This quote indicates that the player feels pressured into spending more time playing to keep up with the competitive aspect of the game, which aligns with the definition of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "This pattern does not appear in the review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between World of Warcraft and Guild Wars 2",
+        "explanation": "The review compares the game's combat to two older games, implying that players must grind to compete with others.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

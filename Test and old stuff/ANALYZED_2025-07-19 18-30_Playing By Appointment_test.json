@@ -1,0 +1,103 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "This quote implies that the game's early access policy is related to a game mechanic, specifically the lack of refunds. However, I couldn't find any direct evidence of a game mechanic in this quote. A closer look at the Mechanic List doesn't reveal a clear match for this quote. The Dark Conditions check reveals that [1] withering: Does Not Apply",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "A closer look at the Mechanic List doesn't reveal a clear match for this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": " ------ START OF REVIEW ------\n\"I'm still waiting for my daily quest rewards from last week and I got disconnected\"\n------ END OF REVIEW ------",
+        ",\n    \"analysis": "This quote mentions the \"daily quest rewards\" which could be related to the Daily Quests mechanic. However, the issue of disconnection is mentioned instead of a specific game mechanic. A closer look at the Mechanic List doesn't reveal a clear match for this quote. The Dark Conditions check reveals that [1] withering: Does Not Apply",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "A closer look at the Mechanic List doesn't reveal a clear match for this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "It's always the same with me: world boss loot is still capped at 20% if I don't manage to get it in time.",
+        "analysis": "This quote explicitly mentions a game mechanic, World Boss loot, and its cap of 20%. The Dark Conditions check reveals that [1] withering: Applies. This matches the pattern explanation.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The Dark Conditions check reveals that [1] withering applies - the reward will loose its value if players don't attend at those times."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"dont buy early access. it wont let you refund.\"\nQuote-Explanation: 1. This quote implies that the game's early access policy is related to a game mechanic, specifically the lack of refunds.\n\n2. \n------ START OF REVIEW ------\n\"I'm still waiting for my daily quest rewards from last week and I got disconnected\"\n------ END OF REVIEW ------\nQuote-Explanation: 2. This quote mentions the \"daily quest rewards\" which could be related to the Daily Quests mechanic, but also includes a connection issue (\"got disconnected\"), which refers to concepts from the [List of No Inclusion] -> discard it \n\n3. \n------ START OF REVIEW ------\n\"It's always the same with me: world boss loot is still capped at 20% if I don't manage to get it in time.\"\n------ END OF REVIEW ------\nQuote-Explanation: 3. This quote explicitly mentions a game mechanic, World Boss loot, and its cap of 20%.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\nExtraction_Quote: \"dont buy early access. it wont let you refund.\"\nExtraction_Analysis:\n- This quote implies that the game's early access policy is related to a game mechanic, specifically the lack of refunds. However, I couldn't find any direct evidence of a game mechanic in this quote.\n- A closer look at the Mechanic List doesn't reveal a clear match for this quote. The Dark Conditions check reveals that [1] withering: Does Not Apply\n\n**Scratchpad Entry 2:**\n\nExtraction_Quote:\n \n------ START OF REVIEW ------\n\"I'm still waiting for my daily quest rewards from last week and I got disconnected\"\n------ END OF REVIEW ------\nExtraction_Analysis:\n- This quote mentions the \"daily quest rewards\" which could be related to the Daily Quests mechanic. However, the issue of disconnection is mentioned instead of a specific game mechanic.\n- A closer look at the Mechanic List doesn't reveal a clear match for this quote.\n- The Dark Conditions check reveals that [1] withering: Does Not Apply\n\n**Scratchpad Entry 3:**\n\nExtraction_Quote: \"It's always the same with me: world boss loot is still capped at 20% if I don't manage to get it in time.\"\nExtraction_Analysis:\n- This quote explicitly mentions a game mechanic, World Boss loot, and its cap of 20%.\n- The Dark Conditions check reveals that [1] withering: Applies \n    [<3>] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n        - This matches the pattern explanation."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"",
+        "analysis": "The quote mentions a specific game mechanic, \"Party Matchmake\", which requires players to play at specific times (midnight). This suggests that the game enforces a schedule for playing, which aligns with the definition of Playing By Appointment. However, the user's skepticism about the feature's effectiveness implies that there may be issues with how it was implemented.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the game mechanic might be subject to a 'withering' condition, where the reward loses its value if players don't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Fourth Edit: 10/19 - 200+ hours meh.\"",
+        "analysis": "This quote does not mention a specific game mechanic or schedule, and appears to be unrelated to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\"",
+        "analysis": "The quote mentions a specific issue with the game's behavior (parties breaking), but does not mention a schedule or game mechanic related to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n1. Quote-Explanation: This quote mentions a specific game mechanic, \"Party Matchmake\", and implies that it may not have been implemented as intended, as indicated by the user's skepticism about its effectiveness.",
+    "scratchbook": "Scratchpad Entry 1:\n\nExtraction_Quote:\n\"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n\nExtraction_Analysis:\nThe quote mentions a specific game mechanic, \"Party Matchmake\", which requires players to play at specific times (midnight). This suggests that the game enforces a schedule for playing, which aligns with the definition of Playing By Appointment. However, the user's skepticism about the feature's effectiveness implies that there may be issues with how it was implemented.\n\nGame Mechanic Check: The identified game mechanic \"Party Matchmake\" is present in the quote. \n\nScratchpad Entry 2:\n\nExtraction_Quote:\n\"Fourth Edit: 10/19 - 200+ hours meh.\"\n\nExtraction_Analysis:\nThis quote does not mention a specific game mechanic or schedule, and appears to be unrelated to Playing By Appointment.\n\nDark Conditions:\n\n[1] withering: Does Not Apply\n\nScratchpad Entry 3:\n\nExtraction_Quote:\n\"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\"\n\nExtraction_Analysis:\nThe quote mentions a specific issue with the game's behavior (parties breaking), but does not mention a schedule or game mechanic related to Playing By Appointment.\n\nGame Mechanic Check: No identified game mechanic.\n\nDark Conditions:\n\n[1] withering: Does Not Apply"
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote implies a game mechanic related to consumable items, which is mentioned in the Mechanics List. The pattern Playing By Appointment requires players to play at specific times (and or dates) as defined by the game. However, I do not see any indication of this requirement in the quote. No Dark Condition seems to apply here.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "Base your explanation on the quote and your reasoning. If you clearly could identify a mechanic from [Mechanics List], use the "
+          }
+        ]
+      },
+      {
+        "text_snippet": "There are no more 'Weekly Contracts' available.",
+        "analysis": "This quote describes a game mechanic related to Weekly Contracts, which is mentioned in the Mechanics List. The pattern Playing By Appointment requires players to play at specific times (and or dates) as defined by the game. A withering condition applies here, as the reward (the Weekly Contract) would loose its value if players don't attend those times.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "A withering condition is applied in this case."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\nQuote-Explanation: 1. This quote implies a game mechanic related to consumable items, which is mentioned in the Mechanics List.\n\n2. \"The loot drop for newer T2 items is so low...\"\nQuote-Explanation: 2. (Not suitable) No specific mechanic or Withering condition mentioned.\n\n3. \"There are no more 'Weekly Contracts' available.\"\nQuote-Explanation: 3. This quote describes a game mechanic related to Weekly Contracts, which is mentioned in the Mechanics List and underlines the concept of playing by appointment.\n\n4. \"It's just a 'Daily Quest' if you don't meet certain requirements...\"\nQuote-Explanation: 4. (Not suitable) The term Daily Quest refers to Co-Op Dungeons, which are also underlined in the Mechanics Table column as an Alternative Name for Field Bosses.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\n**Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n**Extraction_Analysis:**\nThis quote implies a game mechanic related to consumable items, which is mentioned in the Mechanics List. The pattern \"Playing By Appointment\" requires players to play at specific times (and or dates) as defined by the game. However, I do not see any indication of this requirement in the quote. No Dark Condition seems to apply here.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] Other Conditions: Applies / Arguably Applies / Does Not Apply \n\n---\n\n**Scratchpad Entry 2:**\n\n**Extraction_Quote:** \"There are no more 'Weekly Contracts' available.\"\n**Extraction_Analysis:**\nThis quote describes a game mechanic related to Weekly Contracts, which is mentioned in the Mechanics List. The pattern \"Playing By Appointment\" requires players to play at specific times (and or dates) as defined by the game. A withering condition applies here, as the reward (the Weekly Contract) would loose its value if players don't attend those times.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Applies"
+  }
+]

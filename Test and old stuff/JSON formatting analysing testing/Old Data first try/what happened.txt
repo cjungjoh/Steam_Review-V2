@@ -1,0 +1,12 @@
+es wurde nicht auf emojis beim speichern als json geachtet --> ensure_ascii=False
+
+list.append war falsch und hat zu chunks geführt.
+[
+[review 1, ...],
+[review 100, ...]
+]
+
+--> list.extend
+
+Da der count der Reviews falsch war, ist der Fehler aufgefallen.
+War schwer zu fixen.

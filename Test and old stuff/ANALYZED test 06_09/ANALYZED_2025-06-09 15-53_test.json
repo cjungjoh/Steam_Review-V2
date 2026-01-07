@@ -1,0 +1,77 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Pattern",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "The player's expectations of the time commitment (referring to the early access) are significantly at odds with the actual time required, as they cannot refund their purchase, making them feel like they 'wasted their time'."
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player expected to spend less time on the game, but ended up wasting a significant amount of time, which matches the definition of temporal dark patterns."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved.",
+        "explanation": "The player expected a certain level of time commitment, but the actual time required was significantly higher than anticipated, which matches the definition of temporal dark patterns."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "The player expected to spend less time on the game, but ended up wasting a significant amount of time due to the poor design of the dungeon system, which matches the definition of temporal dark patterns."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind.",
+        "explanation": "The player expected to spend less time on the game, but ended up wasting a significant amount of time due to the addictive nature of the game, which matches the definition of temporal dark patterns."
+      }
+    ]
+  },
+  {
+    "id": 175826609,
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "Players expected a certain time commitment, but actual time required is significantly different. This pattern makes players feel they 'wasted their time'."
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "wasted my money.",
+        "explanation": "The player's expectation of the time commitment to successfully play the game is significantly at odds with the actual time required. The player feels they 'wasted their time'."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "wish I had waited",
+        "explanation": "The player's expectation of the time commitment to successfully play the game is significantly at odds with the actual time required. The player feels they 'wasted their time'."
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Compared to these titles, Throne and Liberty's combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The player was expecting a more dynamic and engaging combat system, but instead got a slower and less responsive one, which is an example of being 'cheated' out of their time."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "It feels like a beautiful world with a missed opportunity at its core.",
+        "explanation": "The player felt that the game had potential but was not fully realized due to the outdated combat system, which wasted their time and effort."
+      }
+    ]
+  }
+]

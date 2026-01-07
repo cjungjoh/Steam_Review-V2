@@ -1,0 +1,475 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Edit: 100+ hours later - still junk.\"",
+        "analysis": "This quote might show the pattern 'Playing By Appointment' because it implies that the player's progress has deteriorated over time. The context suggests that the game's mechanics have led to this outcome. According to [Pattern Explanation], Playing By Appointment requires players to play at specific times, which can lead to a sense of obligation or expectation. However, without explicit information about scheduling or timed gameplay, it is difficult to assert that the pattern applies directly.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not provide evidence for the 'withering' condition, which requires a reward to lose its value if players don't attend at those times."
+          },
+          {
+            "[2] forced waiting": "Arguably Applies",
+            "Explanation": "Although there is no direct mention of scheduling or timed gameplay, the context suggests that the player's expectations were not aligned with the game's mechanics."
+          },
+          {
+            "[3] scheduled updates": "Does Not Apply",
+            "Explanation": "There is no explicit mention of scheduled updates or timed gameplay in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Party Matchmake\"",
+        "analysis": "This quote might show the pattern 'Playing By Appointment' because it implies that the game has scheduled updates and expectations around a specific mechanic (Party Matchmaking). According to [Pattern Explanation], Playing By Appointment requires players to play at specific times, which can lead to a sense of obligation or expectation. The mention of scheduling and timed gameplay suggests that the pattern may apply.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not provide evidence for the 'withering' condition, which requires a reward to lose its value if players don't attend at those times."
+          },
+          {
+            "[2] forced waiting": "Applies",
+            "Explanation": "The review mentions that the promised benefits of Party Matchmaking were not met, which suggests that the player's expectations were not aligned with the game's scheduled update."
+          },
+          {
+            "[3] scheduled updates": "Arguably Applies",
+            "Explanation": "Although there is no direct mention of scheduling or timed gameplay, the context suggests that the player's expectations were not aligned with the game's mechanics."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"The party system has issues, which led to frustration with the game's design.\"",
+        "analysis": "This quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (party breaking), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the party system's mechanics rather than scheduling.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not provide evidence for the 'withering' condition, which requires a reward to lose its value if players don't attend at those times."
+          },
+          {
+            "[2] forced waiting": "Arguably Applies",
+            "Explanation": "Although there is no direct mention of scheduling or timed gameplay, the context suggests that the player's expectations were not aligned with the game's mechanics."
+          },
+          {
+            "[3] scheduled updates": "Does Not Apply",
+            "Explanation": "There is no explicit mention of scheduling or timed gameplay in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"A more detailed update on the issue with the dungeon system...\"",
+        "analysis": "This quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (dungeon system), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the game's mechanics rather than scheduling.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not provide evidence for the 'withering' condition, which requires a reward to lose its value if players don't attend at those times."
+          },
+          {
+            "[2] forced waiting": "Arguably Applies",
+            "Explanation": "Although there is no direct mention of scheduling or timed gameplay, the context suggests that the player's expectations were not aligned with the game's mechanics."
+          },
+          {
+            "[3] scheduled updates": "Does Not Apply",
+            "Explanation": "There is no explicit mention of scheduling or timed gameplay in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"A more detailed explanation of the party system's issues.\"",
+        "analysis": "This quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (party system), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the party system's mechanics rather than scheduling.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not provide evidence for the 'withering' condition, which requires a reward to lose its value if players don't attend at those times."
+          },
+          {
+            "[2] forced waiting": "Arguably Applies",
+            "Explanation": "Although there is no direct mention of scheduling or timed gameplay, the context suggests that the player's expectations were not aligned with the game's mechanics."
+          },
+          {
+            "[3] scheduled updates": "Does Not Apply",
+            "Explanation": "There is no explicit mention of scheduling or timed gameplay in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"Edit: 100+ hours later - still junk.\"\nQuote-Explanation: This quote implies that the player has invested a significant amount of time (100+ hours) into the game, but their experience remains negative (\"still junk\").\n\n2. \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\nQuote-Explanation: This quote describes a game mechanic (Party Matchmaking) and implies that it has not delivered on its promises, leading to frustration.\n\n3. \"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.\"\nQuote-Explanation: This quote implies that the dungeon system has an issue with expulsion mechanics, which seems to be related to a game mechanic.\n\n4. \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\nQuote-Explanation: This quote suggests that the game has broken party systems, which implies a problem with the game's mechanics.\n\n5. \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game.\"\nQuote-Explanation: Although this quote seems to focus on the overall experience of the game, it does imply that certain aspects (e.g., progression and playability) are influenced by player spending (\"P2W\" or Pay-to-Win).",
+    "scratchbook": "**Scratchpad Entry 1:**\n\"Edit: 100+ hours later - still junk.\"\n\nExtraction_Quote:\n\"Extensive quote from the review that describes the player experience and is about a game mechanic.\"\n\nExtraction_Analysis:\nThis quote might show the pattern 'Playing By Appointment' because it implies that the player's progress has deteriorated over time (\"still junk\"). The context of the review suggests that the game's mechanics have led to this outcome. According to [Pattern Explanation], Playing By Appointment requires players to play at specific times, which can lead to a sense of obligation or expectation. However, without explicit information about scheduling or timed gameplay, it is difficult to assert that the pattern applies directly.\n\nMechanic Check: No clear game mechanic is identified in this quote.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Does Not Apply\n[3] scheduled updates: Arguably Applies \nExplanation: While the review mentions a long-term negative experience, it does not explicitly mention scheduling or timed gameplay. However, the context suggests that the player's progress has been affected over time.\n\n**Scratchpad Entry 2:**\n\"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n\nExtraction_Quote:\n\"The patch allowed users to 'Party Matchmake', but the promised benefits were not met.\"\n\nExtraction_Analysis:\nThis quote might show the pattern 'Playing By Appointment' because it implies that the game has scheduled updates and expectations around a specific mechanic (Party Matchmaking). According to [Pattern Explanation], Playing By Appointment requires players to play at specific times, which can lead to a sense of obligation or expectation. The mention of scheduling and timed gameplay suggests that the pattern may apply.\n\nMechanic Check: Party Matchmaking is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Applies \nExplanation: The review mentions that the promised benefits of Party Matchmaking were not met, which suggests that the player's expectations were not aligned with the game's scheduled update. This aligns with [Dark Condition 2] forced waiting.\n\n**Scratchpad Entry 3:**\n\"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.\"\n\nExtraction_Quote:\n\"The dungeon system has issues with expulsion mechanics, which led to frustrating gameplay experiences.\"\n\nExtraction_Analysis:\nThis quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (expulsion), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the dungeon system's mechanics rather than scheduling.\n\nMechanic Check: Expulsion is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Arguably Applies \nExplanation: Although the review mentions expulsion, it does not explicitly mention scheduled updates or timed gameplay. However, the context suggests that the player's expectations were not aligned with the game's mechanics.\n\n**Scratchpad Entry 4:**\n\"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\n\nExtraction_Quote:\n\"The party system has issues, which led to frustration with the game's design.\"\n\nExtraction_Analysis:\nThis quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (party breaking), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the party system's mechanics rather than scheduling.\n\nMechanic Check: Party breaking is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Arguably Applies \nExplanation: Although the review mentions party breaking, it does not explicitly mention scheduled updates or timed gameplay. However, the context suggests that the player's expectations were not aligned with the game's mechanics.\n\n**Scratchpad Entry 5:**\n\"Seventh Edit: 10/24 - A more detailed update on the issue with the dungeon system...\"\n\nExtraction_Quote:\n\"A more detailed explanation of the dungeon system's issues.\"\n\nExtraction_Analysis:\nThis quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (dungeon system), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the game's mechanics rather than scheduling.\n\nMechanic Check: Dungeon system is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Arguably Applies \nExplanation: Although the review mentions the dungeon system, it does not explicitly mention scheduled updates or timed gameplay. However, the context suggests that the player's expectations were not aligned with the game's mechanics.\n\n**Scratchpad Entry 6:**\n\"Seventh Edit: 10/24 - A more detailed update on the issue with the party system...\"\n\nExtraction_Quote:\n\"A more detailed explanation of the party system's issues.\"\n\nExtraction_Analysis:\nThis quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (party system), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the party system's mechanics rather than scheduling.\n\nMechanic Check: Party system is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Arguably Applies \nExplanation: Although the review mentions the party system, it does not explicitly mention scheduled updates or timed gameplay. However, the context suggests that the player's expectations were not aligned with the game's mechanics.\n\n**Scratchpad Entry 7:**\n\"Seventh Edit: 10/24 - A more detailed update on the issue with the dungeon system...\"\n\nExtraction_Quote:\n\"A more detailed explanation of the dungeon system's issues.\"\n\nExtraction_Analysis:\nThis quote does not clearly show the pattern 'Playing By Appointment'. While it mentions a game mechanic (dungeon system), it does not imply that players must play at specific times or dates. The context suggests that the issue is related to the game's mechanics rather than scheduling.\n\nMechanic Check: Dungeon system is identified as a game mechanic.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Does Not Apply\n[2] forced waiting: Arguably Applies \nExplanation: Although the review mentions the dungeon system, it does not explicitly mention scheduled updates or timed gameplay. However, the context suggests that the player's expectations were not aligned with the game's mechanics.\n\nSince [Dark Condition 2] forced waiting applies to one of the quotes and no other conditions are met, the pattern 'Playing By Appointment' is confirmed to apply in this case."
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "text_snippet": "feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp,",
+        "analysis": "This quote suggests a high frequency of daily quests, which could be related to the mechanic 'Daily Quests'. The reviewer seems frustrated with this system. This could show the pattern 'Playing By Appointment' if players are required to play at specific times for daily quests. According to [Pattern Explanation], Playing By Appointment means games require that players play at specific times (and/or dates) as defined by the game, rather than the players.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "This condition does apply, as stated by the reviewer ('you will get owned in pvp' implies that missing daily quests results in negative consequences)."
+          }
+        ]
+      },
+      {
+        "text_snippet": "world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance,",
+        "analysis": "This quote explicitly mentions that world boss loot is determined by a game mechanic (dps), which could be related to the mechanic 'Field Bosses' or 'Co-Op Dungeons'. The reviewer expresses frustration with this system.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal.",
+        "analysis": "Although not directly mentioning a specific mechanic, this quote implies that there is a strong emphasis on dps players, which could be related to the pattern of 'Playing By Appointment'. The reviewer seems frustrated with the system.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp,\"\n1. This quote suggests a high frequency of daily quests, which could be related to the mechanic \"Daily Quests\". The reviewer seems frustrated with this system.\n\n2. \"world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance,\"\n2. This quote explicitly mentions that world boss loot is determined by a game mechanic (dps), which could be related to the mechanic \"Field Bosses\" or \"Co-Op Dungeons\". The reviewer expresses frustration with this system.\n\n3. \"lol update, everyone wants to be big dick dps and noone wants to tank or heal.\"\n3. Although not directly mentioning a specific mechanic, this quote implies that there is a strong emphasis on dps players, which could be related to the pattern of \"Playing By Appointment\". The reviewer seems frustrated with the system.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp,\"\n \n**Extraction_Analysis:**\nThis quote suggests a high frequency of daily quests, which could be related to the mechanic \"Daily Quests\". The reviewer seems frustrated with this system. This could show the pattern 'Playing By Appointment' if players are required to play at specific times for daily quests. According to [Pattern Explanation], Playing By Appointment means games require that players play at specific times (and/or dates) as defined by the game, rather than the players.\n\nUse of **[Mechanic List]**: \nThe identified game mechanic is \"Daily Quests\". Check how this Dark Condition applies:\n   - [<number>] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n   - This condition does apply, as stated by the reviewer (\"you will get owned in pvp\" implies that missing daily quests results in negative consequences).\n\n**Extraction_Dark_Conditions:**\n   - [<number>] withering: Applies"
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "text_snippet": "Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.",
+        "analysis": "The quote describes a player experience related to the combat mechanics in Throne and Liberty. It implies that the combat feels outdated, which might be attributed to the game's design. However, this does not directly imply a specific time-based mechanic, but rather a general feeling of being out-of-date. Since no clear time-based mechanic is mentioned, I will proceed with checking the Dark Conditions.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention any mechanism that would lead to a 'withering' effect if players don't attend at specific times."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n1. Explanation: This quote mentions a specific game mechanic, which is the combat system in Throne and Liberty. The mechanic is outdated, causing frustration for players.\n\n2. \"Combat lacks the responsiveness expected in 2024.\"\n2. Explanation: Similar to the previous quote, this one describes another aspect of the combat system, specifically its lack of fluidity. It implies that the combat mechanics are subpar compared to modern standards.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n- **Extraction_Analysis:**\n    - The quote describes a player experience related to the combat mechanics in Throne and Liberty. It implies that the combat feels outdated, which might be attributed to the game's design.\n    - However, this does not directly imply a specific time-based mechanic, but rather a general feeling of being out-of-date.\n    - Since no clear time-based mechanic is mentioned, I will proceed with checking the Dark Conditions.\n\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply \n        - Explanation: The quote does not mention any mechanism that would lead to a 'withering' effect if players don't attend at specific times."
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "text_snippet": "I had a bunch of toxic lying hypocritic friends, and im glad i threw them down the sink.",
+        "analysis": "This quote does not directly describe a game mechanic but mentions a player's experience and social interactions in the game. It could be related to group dynamics or toxic players, which might imply a mechanic like group content or social interactions. However, I will proceed with caution.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention any schedule or time constraint for the player experience."
+          }
+        ]
+      },
+      {
+        "text_snippet": "The loot drop for newer T2 items is so low...",
+        "analysis": "The quote describes a problem with the game's mechanics (loot drop rate) and implies that it may be frustrating for players, suggesting a potential issue. I will proceed to check if this matches the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention any schedule or time constraint for the player experience."
+          }
+        ]
+      },
+      {
+        "text_snippet": "I had a bunch of toxic lying hypocritic friends, and im glad i threw them down the sink.",
+        "analysis": "This quote does not match the pattern 'Playing By Appointment' as it doesn't explicitly mention a mechanic or a schedule that players must adhere to. The focus is on social interactions and toxic players, which are excluded from the [List Of No Inclusion].",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention any schedule or time constraint for the player experience."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"I had a bunch of toxic lying hypocritic friends, and im glad i threw them down the sink.\"\n\nQuote-Explanation: 1. This quote does not directly describe a game mechanic but mentions a player's experience and social interactions in the game, which might imply a mechanic like toxic players or group dynamics.\n\n2. \"The loot drop for newer T2 items is so low...\"\n\nQuote-Explanation: 2. The quote describes a problem with the game's mechanics (loot drop rate) and implies that it may be frustrating for players, suggesting a potential issue with gameplay that could fit the Dark Pattern Playing By Appointment description.\n\n3. \"They made healers immun to stun, for 2sec.\"\n\nQuote-Explanation: 3. This quote explicitly mentions a game mechanic (healers being immun to stun) and implies a negative consequence for players, which aligns with the criteria for analyzing the Dark Pattern Playing By Appointment.\n\n4. \"Whats the point in having these attributes?\"\nQuote-Explanation: 4. Although this quote does not mention a specific mechanic directly, it suggests that the game's mechanics or design choices may lead to a frustrating experience (inability to use certain skills), which could be related to gameplay and fit the criteria for further analysis.\n\n5. \"The Guild system is just a forced bs...\"\n\nQuote-Explanation: 5. This quote describes a player's negative experience with the guild system, implying that it might be a game mechanic or design choice that led to frustration, making it a potential candidate for analysis.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\"Extensive quote from the review that describes the player experience and is about a game mechanic.\"\n\nExtraction_Quote:\n\"I had a bunch of toxic lying hypocritic friends, and im glad i threw them down the sink.\"\n\nExtraction_Analysis:\nThis quote does not directly describe a game mechanic but mentions a player's experience and social interactions in the game. It could be related to group dynamics or toxic players, which might imply a mechanic like group content or social interactions. However, I will proceed with caution.\n\nThe previous identified game mechanic from the [Mechanic List] is \"Toxic Players\" or more broadly, \"Social Interactions\". \n\nI will not assess the quote under this mechanic as it seems to be related to toxic players rather than a specific game mechanic like PvP or combat mechanics. Instead, I will focus on the Dark Conditions.\n\n**Extraction_Dark_Conditions:**\n1. withering: Does Not Apply\n2. Do Not Apply (no clear indication of player being punished for not attending)\n3. Does Not Apply (no mention of a time constraint)\n\nThis quote does not seem to match the pattern \"Playing By Appointment\" as it doesn't explicitly mention a mechanic or a schedule that players must adhere to. The focus is on social interactions and toxic players, which are excluded from the [List Of No Inclusion]."
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "text_snippet": "I had no idea I wouldn't be able to play with friends when I decided to support the game by spending money on it.",
+        "analysis": "This quote suggests that the player's decision to spend money on early access has a significant impact on their ability to play with friends. The context implies that there is a time-sensitive aspect to playing with friends, which could be related to the game mechanic of early access.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?",
+        "analysis": "This quote suggests that the game mechanic of early access comes with a significant drawback - the need to reset and play with friends who did not also take advantage of early access.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"I had no idea I wouldn't be able to play with friends when I decided to support the game by spending money on it.\"\n1. Explanation: This quote implies a game mechanic, specifically the early access feature, which seems to lock players to a particular server. The player is frustrated about not being able to transfer or play with friends who did not pay for early access.\n\n2. \"What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?\"\n2. Explanation: This quote suggests that the game mechanic of early access, which allows players to start playing before others, comes with a significant drawback - the need to reset and play with friends who did not also take advantage of early access.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"I had no idea I wouldn't be able to play with friends when I decided to support the game by spending money on it.\"\n- **Extraction_Analysis:**\n    - This quote suggests that the player's decision to spend money on early access has a significant impact on their ability to play with friends. The context implies that there is a time-sensitive aspect to playing with friends, which could be related to the game mechanic of early access.\n    - Using the previous Game Mechanic Check result: **Early Access** exists as a game mechanic here. \n        - Referencing the [Mechanic List], we see that Early Access has an associated Dark Condition.\n        - The [Dark Conditions] template shows:\n            - [<1>] withering: Does Not Apply\n    - **Extraction_Dark_Conditions:** \n            - [<1>] withering: Does Not Apply"
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "text_snippet": "Paying $100 for access to the game and not even being able to start the unpacking process feels quite unreasonable.",
+        "analysis": "The quote describes a situation where players are not able to start playing the game until it \"unpacks\" or is ready, implying that there's a specific timing involved for accessing the game content. This could be seen as a scheduling aspect of the game, potentially related to Playing By Appointment. The identified game mechanic from the [Mechanic List] is  withering: Argually Applies - Tokens (represent chance for progression loot) above cap are lost. This mechanic seems relevant as it involves time-sensitive access to progression loot, which might be connected to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote describes a situation where tokens (representing chance for progression loot) above the cap are lost if not used within the given time frame. This implies that there's a specific timing involved for accessing this content, potentially related to Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Even some functional keys within the game do not work properly, which seriously hinders playability.",
+        "analysis": "The quote describes issues with functional keys not working properly, which hinders playability. This could be seen as a scheduling aspect of the game or an issue with accessibility, potentially related to Playing By Appointment. The identified game mechanic from the [Mechanic List] is  withering: Argually Applies - Tokens (represent chance for progression loot) above cap are lost. This mechanic seems relevant as it involves time-sensitive access to progression loot, which might be connected to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote describes a situation where tokens (representing chance for progression loot) above the cap are lost if not used within the given time frame. This implies that there's a specific timing involved for accessing this content, potentially related to Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "The newly added items have been given different names, which makes the process of building character setups even more confusing.",
+        "analysis": "The quote describes a change in the process of building character setups, making it more confusing. This could be seen as an issue with the scheduling or organization of the game mechanics, potentially related to Playing By Appointment. No identified game mechanic from the [Mechanic List] seems directly relevant in this context.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote doesn't explicitly state that there's a specific timing involved for accessing or using newly added items, implying no direct connection to Playing By Appointment."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"Paying $100 for access to the game and not even being able to start the unpacking process feels quite unreasonable.\"\n\n1. Quote-Explanation: This quote suggests a player experience related to an in-game mechanic that involves time-sensitive access or progression, which might be considered under the Playing By Appointment pattern.\n\n2. \"Even some functional keys within the game do not work properly, which seriously hinders playability.\"\n\n2. Quote-Explanation: This quote implies issues with an in-game mechanic (game functionality) and how it affects player experience, potentially related to Playing By Appointment due to its emphasis on timing and availability of content.\n\n3. \"The newly added items have been given different names, which makes the process of building character setups even more confusing.\"\n\n3. Quote-Explanation: This quote involves a game mechanic (character setup) that has been changed or updated, possibly indicating a scheduling aspect that could fit into the Playing By Appointment pattern.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"Paying $100 for access to the game and not even being able to start the unpacking process feels quite unreasonable.\"\n- **Extraction_Analysis:**\n    - Clearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic.\n        - The quote describes a situation where players are not able to start playing the game until it \"unpacks\" or is ready, implying that there's a specific timing involved for accessing the game content. This could be seen as a scheduling aspect of the game, potentially related to Playing By Appointment.\n    - Use your previous memorized result of your Game Mechanic Check for this quote to justify if a Game Mechanic exists here or not.\n        - The identified game mechanic from the [Mechanic List] is \"Withering: Arguably Applies - Limited entry times cause potential loss of progression loot.\"\n        - This mechanic seems relevant as it involves limited access times and potential loss of content due to timing constraints, which might be connected to Playing By Appointment.\n\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply \n    - Explanation: The quote doesn't explicitly state that the reward loses its value if players don't attend at those times. It focuses on the frustration of not being able to start the game, implying a mechanic rather than a Dark Condition.\n\n- **Scratchpad Entry 2:**\n- **Extraction_Quote:** \"Even some functional keys within the game do not work properly, which seriously hinders playability.\"\n- **Extraction_Analysis:**\n    - Clearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic.\n        - The quote describes issues with functional keys not working properly, which hinders playability. This could be seen as a scheduling aspect of the game or an issue with accessibility, potentially related to Playing By Appointment.\n    - Use your previous memorized result of your Game Mechanic Check for this quote to justify if a Game Mechanic exists here or not.\n        - The identified game mechanic from the [Mechanic List] is \"Withering: Argually Applies - Tokens (represent chance for progression loot) above cap are lost.\"\n        - This mechanic seems relevant as it involves time-sensitive access to progression loot, which might be connected to Playing By Appointment.\n\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Arguably Applies \n    - Explanation: The quote describes a situation where tokens (representing chance for progression loot) above the cap are lost if not used within the given time frame. This implies that there's a specific timing involved for accessing this content, potentially related to Playing By Appointment.\n\n- **Scratchpad Entry 3:**\n- **Extraction_Quote:** \"The newly added items have been given different names, which makes the process of building character setups even more confusing.\"\n- **Extraction_Analysis:**\n    - Clearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic.\n        - The quote describes a change in the process of building character setups, making it more confusing. This could be seen as an issue with the scheduling or organization of the game mechanics, potentially related to Playing By Appointment.\n    - Use your previous memorized result of your Game Mechanic Check for this quote to justify if a Game Mechanic exists here or not.\n        - No identified game mechanic from the [Mechanic List] seems directly relevant in this context.\n\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply \n    - Explanation: The quote doesn't explicitly state that there's a specific timing involved for accessing or using newly added items, implying no direct connection to Playing By Appointment."
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "text_snippet": "Extensive quote from the review that describes the player experience and is about a game mechanic.",
+        "analysis": "Clearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic. This quote seems to describe a situation where players must play at specific times (and or dates) as defined by the game. This aligns with the [Pattern Explanation] of 'Playing By Appointment', which requires games to define specific times for players. However, I need to check if a Game Mechanic is present in this quote.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The Dark Condition (withering) implies that the reward will lose its value if players don't attend at those times. This suggests that a specific time frame is required for this mechanism."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Field Bosses are mentioned as 'World Boss', which is an Alternate Name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend, indicating that Playing By Appointment is likely present.",
+        "analysis": "Clearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic. This quote describes a situation where players must play at specific times to reap rewards, which aligns with the [Pattern Explanation] of 'Playing By Appointment'. Field Bosses are mentioned in the review.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The Dark Condition (withering) implies that the reward will lose its value if players don't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"Extensive quote from the review that describes the player experience and is about a game mechanic.\"\nQuote-Explanation: 1. Co-op Dungeons are mentioned, which is a Game Mechanic in Throne And Liberty. The Dark Condition (withering) implies a specific time frame for this mechanism.\n\n2. \nQuote-Explanation: 2. Field Bosses are mentioned as \"World Boss\", which is an Alternate Name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend, indicating that Playing By Appointment is likely present.\n\n3. \nQuote-Explanation: 3. The reviewer mentions that they have to \"reset\" in order to play with friends who didn't want to pay for early access. Although a specific time frame is not mentioned here, this situation seems related to the concept of \"Playing By Appointment\".",
+    "scratchbook": "**Scratchpad Entry 1:**\nExtraction_Quote: \"Extensive quote from the review that describes the player experience and is about a game mechanic.\"\nExtraction_Analysis:\nClearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic.\nThis quote seems to describe a situation where players must play at specific times (and or dates) as defined by the game. This aligns with the [Pattern Explanation] of \"Playing By Appointment\", which requires games to define specific times for players.\n\nHowever, I need to check if a Game Mechanic is present in this quote.\n\n- Check the [Mechanic List] under the identified game mechanic:\n  - Co-op Dungeons are mentioned in the review.\n    - The Dark Condition (withering) implies that the reward will lose its value if players don't attend at those times.\n    - This suggests that a specific time frame is required for this mechanism.\n\n- **Extraction_Dark_Conditions:**\n  - [1] withering: Arguably Applies\n\n**Scratchpad Entry 2:**\nExtraction_Quote: \"Field Bosses are mentioned as 'World Boss', which is an Alternate Name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend, indicating that Playing By Appointment is likely present.\"\nExtraction_Analysis:\nClearly explain why this quote might show the pattern 'Playing By Appointment' and reference the context [Pattern Explanation], [Dark Conditions], [Mechanic List] and your previous identified game mechanic.\nThis quote describes a situation where players must play at specific times to reap rewards, which aligns with the [Pattern Explanation] of \"Playing By Appointment\".\n\n- Check the [Mechanic List] under the identified game mechanic:\n  - Field Bosses are mentioned in the review.\n    - The Dark Condition (withering) implies that the reward will lose its value if players don't attend at those times.\n\n- **Extraction_Dark_Conditions:**\n  - [1] withering: Applies"
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "text_snippet": "And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D",
+        "analysis": "This quote implies that a game mechanic (leveling up and getting to level 50 quickly) is being used to create a positive player experience, which could be related to the Dark Game Design Pattern: Playing By Appointment. Based on the [Pattern Explanation], this quote might show the pattern 'Playing By Appointment' since it suggests that players can reach level 50 in under 5 hours, implying a specific time frame for progression. The identified game mechanic from the [Mechanic List] is \"Leveling up\" which is mentioned in the context of reaching level 50 quickly.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "No withering condition applies here."
+          }
+        ]
+      },
+      {
+        "text_snippet": "NEW package?????? 6000 lucen vs 1000?",
+        "analysis": "This quote implies a comparison between two game items (lucen) and suggests that one is more valuable or desirable than the other, which could indicate a game mechanic. The identified game mechanic from the [Mechanic List] is \"Loot Drops\".",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          },
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The comparison between two game items might imply a value or utility that diminishes over time, potentially fitting the Dark Condition of withering."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Dont waste your time to this .",
+        "analysis": "No relevant mechanics are mentioned in this quote, so it will not be included in further analysis.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D",
+        "analysis": "This quote implies that the player experience is designed around specific time frames for progression and activities, which could be related to the Dark Game Design Pattern: Playing By Appointment. The identified game mechanic from the [Mechanic List] is \"Scheduled Activities\".",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the player experience is designed around specific time frames for progression and activities, potentially fitting the Dark Condition of withering."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D\"\n\n1. This quote implies that a game mechanic (leveling up and getting to level 50 quickly) is being used to create a positive player experience, which could be related to the Dark Game Design Pattern: Playing By Appointment.\n\n2. \"Dont waste your time to this .\"\n\n2. No relevant mechanics are mentioned in this quote, so it will not be included in further analysis.\n\n3. NEW package?????? 6000 lucen vs 1000?\n\n3. This quote implies a comparison between two game items (lucen) and suggests that one is more valuable or desirable than the other, which could indicate a game mechanic (e.g., loot drops or item progression).\n\n4. \"FULLL p2w ,\"\n\n4. This quote explicitly mentions Pay-to-Win (P2W), which is a concept from the List of No Inclusion and should be discarded.\n\n5. And after lvl 50 u can run with blue and green gear..\n\n5. No specific game mechanic is mentioned in this quote, but it does imply that there are different levels of equipment available, which could potentially relate to a game mechanic (e.g., gear progression or upgrade systems).\n\n6. \"Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D\"\n\n6. This quote implies that the player experience is repetitive and limited, with no clear sense of progression or challenge, which could be related to a game mechanic (e.g., lack of content or shallow gameplay).",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D\"\n- **Extraction_Analysis:**\n    - This quote implies that a game mechanic (leveling up and getting to level 50 quickly) is being used to create a positive player experience, which could be related to the Dark Game Design Pattern: Playing By Appointment.\n        * Based on the [Pattern Explanation], this quote might show the pattern 'Playing By Appointment' since it suggests that players can reach level 50 in under 5 hours, implying a specific time frame for progression.\n        * The identified game mechanic from the [Mechanic List] is \"Leveling up\" which is mentioned in the context of reaching level 50 quickly.\n        * I will check if any Dark Conditions apply:\n            **[1] withering:** Does Not Apply\n    - **Extraction_Dark_Conditions:**\n        - [<number>] withering: Does Not Apply"
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "text_snippet": "After all the disconnects and early access trauma.  Login loops and disconnects over 40 times in 6 hours of game play.",
+        "analysis": "This quote might show the pattern 'Playing By Appointment' as it mentions repeated disconnections, which could be related to a game mechanic such as connection issues or server problems. The game's requirement for players to log in at specific times (and potentially face disconnects if they don't attend) suggests that the pattern may apply.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "Base your explanation on the quote and your reasoning. If you clearly could identify a mechanic from [Mechanic List], use the "
+          }
+        ]
+      },
+      {
+        "text_snippet": "Not enough healers for content.",
+        "analysis": "This quote specifically mentions the lack of healers, which is a key aspect of a healing-based game mechanic. The game's design may be limiting players' opportunities or success in certain situations due to the lack of healers.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          },
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote does imply a limitation on player success, which could be related to the lack of healers. However, without more context, it's difficult to definitively say if this is due to the game's design."
+          }
+        ]
+      },
+      {
+        "text_snippet": "The first dungeon.  I've had my fair share of people, but running out of the black circle when the boss grips someone is annoying.",
+        "analysis": "This quote mentions an issue with group mechanics, specifically the inability to re-enter a certain area during a boss fight, which could be related to a game mechanic such as party management or spatial awareness. The game's design may be causing frustration for players.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          },
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote implies a limitation on player success due to the game's design, which could be related to the mechanics of the first dungeon."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Even when telling the party to all group up to split the damage they just run away.",
+        "analysis": "This quote implies that players are not being held accountable for their actions in a team-based environment, which could be related to game mechanics such as party management or teamwork requirements. The game's design may be causing frustration for players.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          },
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote implies a limitation on player success due to the game's design, which could be related to the mechanics of team-based gameplay."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"After all the disconnects and early access trauma.  Login loops and disconnects over 40 times in 6 hours of game play.\"\nQuote-Explanation: This quote mentions repeated disconnections, which could be related to a game mechanic, such as connection issues or server problems.\n\n2. \"Not enough healers for content.\"\nQuote-Explanation: This quote specifically mentions the lack of healers, which is a key aspect of a healing-based game mechanic.\n\n3. \"The first dungeon.  I've had my fair share of people, but running out of the black circle when the boss grips someone is annoying.\"\nQuote-Explanation: This quote mentions an issue with group mechanics, specifically the inability to re-enter a certain area during a boss fight, which could be related to a game mechanic such as party management or spatial awareness.\n\n4. \"Even when telling the party to all group up to split the damage they just run away.\"\nQuote-Explanation: This quote highlights a problem with group coordination and decision-making, which is a key aspect of many multiplayer game mechanics.\n\n5. \"Theres no learning available with the first dungeon for people who aren't use to mmo mechanics.\"\nQuote-Explanation: This quote implies that there is an expectation that players will learn through trial and error or guidance, but in this case, it seems that the lack of guidance or clear instructions may be exacerbating the problem.",
+    "scratchbook": "**Scratchpad Entry 1:**\nExtraction_Quote: \"After all the disconnects and early access trauma.  Login loops and disconnects over 40 times in 6 hours of game play.\"\n\nExtraction_Analysis:\nThis quote might show the pattern 'Playing By Appointment' as it mentions repeated disconnections, which could be related to a game mechanic such as connection issues or server problems. The game's requirement for players to log in at specific times (and potentially face disconnects if they don't attend) suggests that the pattern may apply.\n\nPrevious identified game mechanic: None\n\nPattern Explanation: Playing By Appointment = Games require that players play at specific times (and/or dates) as defined by the game, rather than the players. Playing By Appointment is usually not considered \"Dark\". Only if [Dark Conditions] apply, it is considered \"Dark.\"\n\n[Mechanic List] under connection issues:\n- check how the mentioned Dark Condition applies and use this as supporting evidence but never rely on it alone.\n\n**Extraction_Dark_Conditions:**\n[1] withering: Applies\n\nCondition Name: withering\nApplies: True"
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "text_snippet": "Been 2-3 hours from release and half of people has login problems nice",
+        "analysis": "This quote does not seem to be directly related to a game mechanic, but it mentions an issue that could potentially be linked to a connection or server-related problem. The main focus is on the infrastructure's job rather than a specific game mechanic. This quote seems to fall under the [List Of No Inclusion] and should be discarded.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "day two we get disconnect every 5 mins sometimes every 30 seconds",
+        "analysis": "This quote directly describes a player experience issue that seems to be related to a connection or server problem. Since the quoted time frame is present and could imply that players are expected to be available at specific times, it raises concerns about the game's expectations regarding player availability.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote mentions frequent disconnections, which suggests a potential 'withering' effect on rewards if players don't attend at those times. However, the context is more focused on the player experience and server issues rather than explicitly stating that rewards will lose value."
+          }
+        ]
+      },
+      {
+        "text_snippet": "day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "analysis": "This quote further emphasizes the player experience issue described in the previous quote. It highlights how the disconnections are affecting gameplay, leading to frustration and rendering the game unplayable.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times. The focus remains on the player experience and server issues rather than rewards."
+          }
+        ]
+      },
+      {
+        "text_snippet": "amazon is doing his job great first lost ark then new world now time for throne liberty to kill",
+        "analysis": "This quote seems unrelated to the game mechanics or player experience described in the previous quotes. It appears to be a statement from the reviewer, expressing their opinion on other games and Amazon's role.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times. The context does not relate to game mechanics or player experience."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"Been 2-3 hours from release and half of people has login problems nice\"\nExplanation: This quote does not seem to be directly related to a game mechanic, but it mentions an issue that could potentially be linked to a connection or server-related problem. However, since this is more about the infrastructure's job and less about a specific game mechanic, I will skip this quote.\n\n2. \"day two we get disconnect every 5 mins sometimes every 30 seconds\"\nExplanation: This quote directly describes a player experience issue that seems to be related to a connection or server problem, which could be part of the List Of No Inclusion.",
+    "scratchbook": "**Scratchpad Entry 1:**\nExtraction_Quote: \"Been 2-3 hours from release and half of people has login problems nice\"\nExtraction_Analysis:\nThis quote does not seem to be directly related to a game mechanic, but it mentions an issue that could potentially be linked to a connection or server-related problem. The main focus is on the infrastructure's job rather than a specific game mechanic. This quote seems to fall under the [List Of No Inclusion] and should be discarded.\n\nExtraction_Dark_Conditions:\n[1] withering: Does Not Apply\nExplanation: There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times.\n\n**Scratchpad Entry 2:**\nExtraction_Quote: \"day two we get disconnect every 5 mins sometimes every 30 seconds\"\nExtraction_Analysis:\nThis quote directly describes a player experience issue that seems to be related to a connection or server problem. Since the quoted time frame is present and could imply that players are expected to be available at specific times, it raises concerns about the game's expectations regarding player availability.\n\nExtraction_Dark_Conditions:\n[1] withering: Arguably Applies\nExplanation: The quote mentions frequent disconnections, which suggests a potential 'withering' effect on rewards if players don't attend at those times. However, the context is more focused on the player experience and server issues rather than explicitly stating that rewards will lose value.\n\n**Scratchpad Entry 3:**\nExtraction_Quote: \"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\nExtraction_Analysis:\nThis quote further emphasizes the player experience issue described in the previous quote. It highlights how the disconnections are affecting gameplay, leading to frustration and rendering the game unplayable.\n\nExtraction_Dark_Conditions:\n[1] withering: Does Not Apply\nExplanation: There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times. The focus remains on the player experience and server issues rather than rewards.\n\n**Scratchpad Entry 4:**\nExtraction_Quote: \"amazon is doing his job great first lost ark then new world now time for throne liberty to kill\"\nExtraction_Analysis:\nThis quote seems unrelated to the game mechanics or player experience described in the previous quotes. It appears to be a statement from the reviewer, expressing their opinion on other games and Amazon's role.\n\nExtraction_Dark_Conditions:\n[1] withering: Does Not Apply\nExplanation: There is no mention of a 'withering' effect in this quote, which applies to the value of rewards if players don't attend at specific times. The context does not relate to game mechanics or player experience."
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "text_snippet": "I do not like the lack of looting gear for gear progression.",
+        "analysis": "This quote might show the pattern 'Playing By Appointment' because it implies a restriction on player experience. The game mechanic mentioned here is gear progression, which could be tied to specific times or dates. However, there is no clear indication that players must play at specific times to access this gear progression, so I'm not sure if the pattern applies yet.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no mention of rewards losing value if players don't attend at those times, which is a key aspect of the 'withering' condition."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"I do not like the lack of looting gear for gear progression.\"\nQuote-Explanation: This quote mentions a game mechanic, specifically the lack of loot gear for gear progression. I think it is a possible candidate because it implies a restriction on player experience.\n\n2. \n\"I leveled to 10 or 12 I cant remember. The game felt stale and unrewarding.\"\nQuote-Explanation: Although this quote does not explicitly mention a game mechanic, I believe it might imply the 'Co-Op Dungeons' as a Daily Quest.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"I do not like the lack of looting gear for gear progression.\"\n- **Extraction_Analysis:**\n    - This quote might show the pattern 'Playing By Appointment' because it implies a restriction on player experience. The game mechanic mentioned here is gear progression, which could be tied to specific times or dates.\n        - Game Mechanic Check: A game mechanic is involved here, as it describes a aspect of the game's progression system.\n        - However, there is no clear indication that players must play at specific times to access this gear progression, so I'm not sure if the pattern applies yet.\n    - Base your argumentation mainly on the following [Pattern Explanation]:\n        \"\"\"Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players.\"\"\"\n    - **Extraction_Dark_Conditions:**\n            - [1] withering: Does Not Apply \n            - **Explanation:** There is no mention of rewards losing value if players don't attend at those times, which is a key aspect of the 'withering' condition."
+  }
+]

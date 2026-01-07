@@ -1,0 +1,113 @@
+[
+  {
+    "pattern": "",
+    "text_snippet": "",
+    "explanation": "",
+    "indicator": "",
+    "id": "175826499"
+  },
+  [
+    {
+      "pattern": "Design by Committee",
+      "text_snippet": "AGS and NCSoft!",
+      "explanation": "This pattern refers to a design process where multiple stakeholders contribute to the development of a game, often leading to conflicting priorities and decisions. In this review, the use of",
+      "issues.": "indicator\": \"definitely"
+    },
+    {
+      "pattern": "Gilded Rose Pattern",
+      "text_snippet": "I love junk. 180+ hours meh.",
+      "explanation": "This pattern refers to a situation where a game or experience is initially unimpressive but later becomes appealing, often due to external factors such as new content or features being added. In this review, the reviewer's initial statement of the game being",
+      "game.": "indicator\": \"debatable"
+    },
+    {
+      "pattern": "P2W (Pay to Win) Game",
+      "text_snippet": "IT is a P2W game. but I will say it is enjoyable.",
+      "explanation": "This pattern refers to a business model where players can purchase in-game items or advantages that give them an unfair advantage over others. In this review, the reviewer explicitly states that the game is pay-to-win, but still finds enjoyment in playing it.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "False Equivalence Fallacy",
+      "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk.",
+      "explanation": "This pattern refers to the act of presenting two or more things as being equivalent when they are not, often used to avoid criticism. In this review, the reviewer's comment about being grateful for the game despite its issues may be seen as a false equivalence between acknowledging problems and expressing enthusiasm.",
+      "indicator": "debatable"
+    },
+    {
+      "pattern": "Dungeon Greed",
+      "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk. ... Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+      "explanation": "This pattern refers to a situation where players prioritize individual progress over team effort or fairness, often leading to negative consequences. In this review, the reviewer's mention of a teammate being punished unfairly suggests that others may be prioritizing their own interests over teamwork.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Post-Development Blame-Shifting",
+      "text_snippet": "But this should be noted as you are ruining experience of users within dungeons.... terrible",
+      "explanation": "This pattern refers to the act of blaming external factors or third-party entities for issues that arose after a game's initial development. In this review, the reviewer shifts blame from the developers to the servers and the dungeon system.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Aggressive Refund Policy",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "The reviewer is being misled into thinking that they will be able to return or refund their purchase, but are actually being told that it's impossible due to consumable items. This indicates a strict and unfair policy.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Gacha Mechanics",
+      "text_snippet": "same shit as bdo kinda feels like a moble game",
+      "explanation": "The reviewer is comparing the game to BDO, implying that it has similar gacha mechanics where players spend in-game currency to acquire items or characters.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Tanking as a solo class",
+      "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal.",
+      "explanation": "The reviewer is stating that in the game, tanking is not viable as a solo class because no one wants to play it, implying that the game's design focuses on DPS characters at the expense of other roles.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "DPS-Tank-Healer imbalance",
+      "text_snippet": "world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance,",
+      "explanation": "The reviewer is highlighting an imbalance in the game's design where DPS characters have a significant advantage over other roles due to the way loot is distributed.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Difficulty curve and endgame",
+      "text_snippet": "took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+      "explanation": "The reviewer is expressing frustration with the difficulty curve of the game, specifically in finding healers and dealing with the fact that DPS characters are overpowered in PvP.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Resource Management Problem",
+      "text_snippet": "the game's combat mechanics seem outdated, reminiscent of an era between World of Warcraft and Guild Wars 2.",
+      "explanation": "The reviewer feels that the combat system is slow and clunky compared to modern MMOs.",
+      "indicator": ""
+    },
+    {
+      "pattern": "Lack of Feedback Loop",
+      "text_snippet": "the combat lacks the fluidity and responsiveness that modern MMOs should strive for.",
+      "explanation": "The reviewer implies that the combat system does not provide adequate feedback to players, leading to a lack of responsiveness.",
+      "indicator": ""
+    },
+    {
+      "pattern": "Designing for Easier Difficulty",
+      "text_snippet": "perhaps by making it more action-oriented or providing players with greater control over their attacks and abilitiesâThrone and Liberty could truly stand out in a crowded genre.",
+      "explanation": "The reviewer suggests that the combat system is too easy, which may make the game less engaging for players.",
+      "indicator": ""
+    },
+    {
+      "pattern": "Designing for Easier Difficulty",
+      "text_snippet": "until then, it feels like a beautiful world with a missed opportunity at its core.",
+      "explanation": "The reviewer implies that the combat system's ease makes the game feel incomplete or unchallenging.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Lack of Player Agency",
+      "text_snippet": "the combat lacks the responsiveness expected in 2024.",
+      "explanation": "The reviewer implies that players do not have enough agency or control over their actions in the combat system.",
+      "indicator": ""
+    }
+  ]
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players. However, this seems to be related to the [List of No Inclusion] -> 'group issues' and therefore must not be included in the analysis. The quote mentions a game mechanic ('early access') and implies that it has consequences for player experience (inability to refund). But since no mechanic is found here but rather falls under the exclusion, this quote does not contain a valid instance of Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "No withering applied"
+          },
+          {
+            "None Applies": "Applies",
+            "Explanation": ""
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"dont buy early access. it wont let you refund.\"\n\n1. Explanation: The quote mentions a game mechanic (\"early access\") and implies that it has consequences for player experience ( inability to refund). However, this seems to be related to the [List of No Inclusion] -> 'group issues' and therefore must not be included in the analysis.\n\n2. \"it wont let you reset\"\n\nNo match with Mechanic List, refer to exclusion from [List Of No Inclusion] is not possible but no other explanation can be made as this would imply a mechanic that isn't there.\n\n3. \"the loot drop for newer T2 items is so low...\"\n\n3. Explanation: The quote mentions a game mechanic (\"loot drop\") and implies that it has consequences for player experience (low item drop rate).",
+    "scratchbook": "## Scratchpad Entry 1:\n\n- **Extraction_Quote:** \"dont buy early access. it wont let you refund.\"\n- **Extraction_Analysis:**\n    Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players.\n    [Pattern Explanation]\n    [Dark Conditions] \n        [1] withering: Does Not Apply \n        [2] None Applies \n\n- **Extraction_Dark_Conditions:** \n    [1] withering: Does Not Apply \n    [2] None Applies"
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "analysis": "This quote does not imply a specific game mechanic or directly relate to the Dark Pattern Playing By Appointment. It focuses on the player's experience, describing it as unfulfilling after an extended period. The identified Game Mechanic Check for this quote is: No Game Mechanic exists here.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "This quote does not show any relation to the Dark Pattern Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Primary Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "analysis": "This quote strongly implies a game mechanic, specifically the Party Matchmaking system, and suggests that the player believes it may not function as intended.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "Although no explicit 'withering' is mentioned, the quote does suggest issues with the game mechanic, potentially implying a Dark Pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel players who didn't attend during the dungeon hour",
+        "analysis": "This quote does not imply a specific game mechanic or directly relate to the Dark Pattern Playing By Appointment. It focuses on the player's experience, describing it as unfulfilling.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not show any relation to the Dark Pattern Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Primary Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "analysis": "This quote strongly implies a game mechanic, specifically the Party Matchmaking system, and suggests that the player believes it may not function as intended.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "Although no explicit 'withering' is mentioned, the quote does suggest issues with the game mechanic, potentially implying a Dark Pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel players who didn't attend during the dungeon hour",
+        "analysis": "This quote does not imply a specific game mechanic or directly relate to the Dark Pattern Playing By Appointment. It focuses on the player's experience, describing it as unfulfilling.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not show any relation to the Dark Pattern Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "## Quotes\n1. \"Edit: 100+ hours later - still junk.\"\n1. Explanation: This quote implies a player's experience with a game mechanic, specifically that it remains unfulfilling after a significant amount of time invested.\n\n2. \"Primary Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n2. Explanation: This quote strongly implies a game mechanic, specifically the Party Matchmaking system, and suggests that the player believes it may not function as intended.\n\n3. \"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player.\"\n3. Explanation: While this quote does not directly mention a specific mechanic, it implies that the game's dungeon system has issues and affects gameplay, possibly due to a mechanic involving player behavior or roleplaying.\n\n4. \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\n4. Explanation: This quote implies that the game's party system has issues with stability or functionality, which could be related to a mechanic such as Party Matchmaking.\n\n5. \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable.\"\n5. Explanation: Although not directly referencing a specific mechanic, this quote suggests that the game's progression system or mechanics contribute to its addictive nature and perceived value (P2W), potentially implying issues with mechanics or balance.\n\nNote: Quotes 3 and 4 could imply mechanics but are less clear-cut than quotes 1, 2, and 5. Further analysis would be necessary to determine their relevance to the Dark Game Design Pattern: Playing By Appointment.",
+    "scratchbook": "## Scratchpad Entry 1:\n\n- **Extraction_Quote:** \"Edit: 100+ hours later - still junk.\"\n- **Extraction_Analysis:**\n    This quote does not imply a specific game mechanic or directly relate to the Dark Pattern Playing By Appointment. It focuses on the player's experience, describing it as unfulfilling after an extended period.\n    The identified Game Mechanic Check for this quote is: No Game Mechanic exists here.\n\n## Extraction_Dark_Conditions:\n\n- [1] withering: Does Not Apply"
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote describes a player experience related to consumable items, which is mentioned as a reason for not being able to refund purchases. The mechanic involved appears in the Mechanics Table as 'consumable items', indicating that the game does have a specific mechanism in place for these items. The pattern Playing By Appointment requires players to play at specific times as defined by the game, rather than the player's convenience. In this case, the game is not giving players flexibility or choice regarding when they can refund their purchases due to consumable items.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "A 'withering' applies - the reward will loose its value if players don't attend at those times."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\nQuote-Explanation: 1. This quote is about a game mechanic, specifically the inability to refund purchases due to consumable items that are only available during early access. The mechanic involved appears in the Mechanics Table as 'consumable items'.",
+    "scratchbook": "**Scratchpad Entry 1:**\n \n**Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n\n**Extraction_Analysis:**\n\nThis quote describes a player experience related to consumable items, which is mentioned as a reason for not being able to refund purchases. The mechanic involved appears in the Mechanics Table as 'consumable items', indicating that the game does have a specific mechanism in place for these items.\n\nThe pattern \"Playing By Appointment\" requires players to play at specific times as defined by the game, rather than the player's convenience. In this case, the game is not giving players flexibility or choice regarding when they can refund their purchases due to consumable items.\n\n**Extraction_Dark_Conditions:**\n\n[1] withering: Applies\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n [<number>] withering: Applies"
+  }
+]

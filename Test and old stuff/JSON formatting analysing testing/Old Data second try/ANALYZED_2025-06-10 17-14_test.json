@@ -1,0 +1,52 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.\nThird Edit: 10/17 - ... Complete junk of a game. 180+ hours\nFourth Edit: 10/19 - 200+ hours meh.\nFifth Edit: 10/22 - 240+ hours...",
+        "explanation": "The review mentions the reviewer playing for extended periods without making progress, which matches the Grinding pattern definition."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no mention of specific times or dates required to play the game, so this pattern does not match."
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "Players are forced to perform repetitive and tedious tasks (daily quests) in order to make progress in the game, extending its duration."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "must be done or you will get owned in pvp",
+        "explanation": "The game requires players to complete daily quests at specific times, with the threat of losing progress if they don't comply."
+      }
+    ]
+  }
+]

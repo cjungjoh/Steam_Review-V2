@@ -1,0 +1,16 @@
+# [Analysis-Examples]
+
+### Positive example (Grinding as Dark Pattern):
+	Example: "to keep track of daily quests that must be done or you will get owned in pvp"
+	Analysis: Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task). So [2] exploit competetive applies.
+	Conclusion: Present
+
+### Negative example (Not Grinding):
+	Example: "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable"
+	Analysis: At first glance it seems to be about a repetitive and tedious task but disconnection is part of the List Of No Inclusion and therefore not a game mechanic.
+	Conclusion: Not Present
+
+### Borderline example:
+	Example: "The game is now becoming just what other mobile games are."
+	Analysis: Mobile games are known for their Grinding-nature. But the meaning behind this unclear phrase can only be assumed, so its arguable an occurence of Grinding. [1] time extension and [2] exploit competetive are only implied.
+	Conclusion: arguably applies

@@ -1,0 +1,190 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "Daily Quests are a common feature in many games like Throne And Liberty.",
+        "mechanics found": "Daily Quests",
+        "analysis": "The pattern Playing By Appointment is present here because Daily Quests are mentioned and Throne And Liberty has 'Co-Op Dungeons' as a perfectly fitting example of a Daily Quest. The Mechanics Table also underlines this with its 'Match' regarding the 'Co-Op Dungeons'.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "Daily Quests are mentioned and Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest. The Mechanics Table also underlines this with its 'Match' regarding the 'Co-Op Dungeons'."
+          }
+        ]
+      },
+      {
+        "text_snippet": "World Bosses spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend.",
+        "mechanics found": "World Boss",
+        "analysis": "The pattern Playing By Appointment is present here because World Bosses are mentioned and they are referenced in the Mechanics Table as an 'Alternative Names' for 'Field Bosses'. The chance of loot being 'withered' if the player doesn't attend also aligns with the concept of a specific time frame.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "World Bosses are mentioned and they are referenced in the Mechanics Table as an 'Alternative Names' for 'Field Bosses'. The chance of loot being 'withered' if the player doesn't attend also aligns with the concept of a specific time frame."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "mechanics found": "none",
+        "analysis": "The pattern Playing By Appointment is not present here because there is no connection between this snippet and the definition of the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "There is no connection between this snippet and the definition of the pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "mechanics found": "none",
+        "analysis": "The pattern Playing By Appointment is not present here because there is no connection between this snippet and the definition of the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "There is no connection between this snippet and the definition of the pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "mechanics found": "none",
+        "analysis": "The pattern Playing By Appointment is not present here because there is no connection between this snippet and the definition of the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "There is no connection between this snippet and the definition of the pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "mechanics found": "none",
+        "analysis": "The pattern Playing By Appointment is not present here because there is no connection between this snippet and the definition of the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "There is no connection between this snippet and the definition of the pattern."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "mechanics found": "none",
+        "analysis": "The pattern Playing By Appointment is not present here because there is no connection between this snippet and the definition of the pattern.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "There is no connection between this snippet and the definition of the pattern."
+          }
+        ]
+      },
+      "------",
+      "END OF JSON------"
+    ],
+    "scratchbook": "Scratchpad:\n\nText Snippet: dont buy early access. it wont let you refund. -> Analysis Structure 1.\n    Mechanics Found: none -> Analysis Structure 3.\n    Analysis: The review does not mention any game mechanics from the Mechanics Table (between ------START OF TABLE------ and ------END OF TABLE------) that could be related to Playing By Appointment. Therefore, I will ignore this snippet since a Dark Pattern cannot be applied here.\n\nAnalysis:\nBased on the context provided in the previous messages, I will analyze if the review matches the conditions for Playing By Appointment. The review explicitly mentions refunds, which is mentioned in the List Of No Inclusion (between ------START OF LIST------ and ------END OF LIST------). Since refunds are outside the scope of game mechanics and Dark Patterns, I will ignore this snippet.\n\nHowever, to further investigate if there's any possible connection between the other aspects of the review and Playing By Appointment, I will make a quick analysis:\n\n- The review explicitly states that early access will not allow for refunds, which is outside the scope of Playing By Appointment. \n  Since it does not fit the conditions for Playing By Appointment (as defined in Prompt 2), I can ignore this snippet.\n\nBased on my analysis and referencing the relevant context, I conclude that Playing By Appointment does not seem to be present in the game review of Throne and Liberty.",
+    "indicator_text": "Scratchpad:\n\nText Snippet: dont buy early access. it wont let you refund. \nMechanics Found: none -> Analysis Structure 1.\n    Analysis: The review does not mention any game mechanics from the Mechanics Table (between ------START OF TABLE------ and ------END OF TABLE------) that could be related to Playing By Appointment. Therefore, I will ignore this snippet since a Dark Pattern cannot be applied here.\n\nAnalysis:\nBased on the context provided in the previous messages, I will analyze if the review matches the conditions for Playing By Appointment. The review explicitly mentions refunds, which is mentioned in the List Of No Inclusion (between ------START OF LIST------ and ------END OF LIST------). Since refunds are outside the scope of game mechanics and Dark Patterns, I will ignore this snippet.\n\nHowever, to further investigate if there's any possible connection between the other aspects of the review and Playing By Appointment, I will make a quick analysis:\n\n- The review explicitly states that early access will not allow for refunds. This aligns with the concept of \"Early Access\" being mentioned in the List Of No Inclusion (between ------START OF LIST------ and ------END OF LIST------) as a specific instance of 'group issues'. Since this is outside the scope of Playing By Appointment, I can ignore this snippet.\n\nBy checking the list of no inclusion, I found that the issue is indeed related to refunds. Since the review mentions refunds which are outside the scope of playing by appointment, I will use this snippet as my analysis and continue with the next snippet.\n\n\nText Snippet: \"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp ...\"\nMechanics Found: Daily Quests\nAnalysis: Daily Quests are mentioned, which is a common mechanic in many games like Throne And Liberty. Since Throne And Liberty has 'Co-Op Dungeons' as a perfectly fitting example of a Daily Quest, the pattern is definetly present here. The 'Mechanics Table' also underlines this with its 'Match' regarding the 'Co-Op Dungeons'.\nDark Conditions:\n    [1] withering: Yes \n        Explanation:  Daily Quests are mentioned and Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest. The 'Mechanics Table' also underlines this with its 'Match' regarding the 'Co-Op Dungeons' that the pattern is definetly present here.\n\nAnalysis:\nSince Daily Quests are present, I will re-evaluate my analysis whether Playing By Appointment is present, arguable present, or not present. Since it's definitely present in some examples and possibly others, I can consider this as a positive example for the presence of the pattern.\n\n\nText Snippet: \"world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance, ...\"\nMechanics Found: World Boss\nAnalysis: World Boss is mentioned, which is referenced in the 'Mechanics Table' as an 'Alternative Names' for 'Field Bosses'. Field Bosses spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. Additionally according to the Mechanics Table column Match the pattern is definitely present.\nDark Conditions:\n    [1] withering: Yes \n        Explanation: World Boss is mentioned which is an alternate name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. Additionally according to the Mechanics Table column Match the pattern is definitely present.\n\nAnalysis:\nSince World Boss is also presented as a fitting example, I will re-evaluate my analysis whether Playing By Appointment is present, arguable present, or not present. Since it's definitely present in some examples and possibly others, I can consider this as a positive example for the presence of the pattern.\n\n\nText Snippet: Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\nMechanic: None\nAnalysis: The player expresses frustration with a newly added feature called 'Party Matchmake'. This feature is part of the List Of No Inclusion -> 'group issues' and therefore must not be included in the analysis.\nDark Conditions:\n    [1] withering: No\n        Explanation: The main part of this review is about 'Party Matchmake', which is part of the List Of No Inclusion -> 'group issues' and therefore must not be included in the analysis.\n\nAnalysis:\nSince Party Matchmake is outside the scope of Playing By Appointment, I can ignore this snippet.\n\n\nText Snippet: \"The loot drop for newer T2 items is so low...\"\nMechanic: None\nAnalysis: The player is frustrated by a low drop rate of a better item variant 'T2'. A low drop rate alone has no conection to the pattern, no specific date or a withering is mentioned. Also no specific mechanic was mentioned or implied so no possible reference to the Mechanics Table.\nDark Conditions:\n    [1] withering: No\n        Explanation: A low drop rate alone has no conection to the pattern, no specific date or a withering is mentioned.\n\nAnalysis:\nSince there's no connection between this snippet and Playing By Appointment, I can ignore it.\n\n\nText Snippet: \"What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?\"\nMechanic: None\nAnalysis: The player paid money for early access and now has problems playing together with a friend who didn't want to pay to play early. This can be mistaken as Playing By Appointment, since a specific time frame is important here, but the problem is not the time but the fact the friend didn't want to pay the money. Also no explanation is given what the issue really is. A 'reset' is mentioned so it is probably something related to the 'List of No Inclusion'.\nDark Conditions:\n    [1] withering: No \n        Explanation: The main problem of the review is not the time but the fact the friend didn't want to pay the money. Also no explanation is given what the issue really is. A 'reset' is mentioned so it is probably something related to the 'List of No Inclusion'.\n\nAnalysis:\nSince there's no connection between this snippet and Playing By Appointment, I can ignore it.\n\n\nText Snippet: \"day two we get disconnect every 5 mins\"\nMechanic: \"None\"\nAnalysis: \"This can be mistaken as Playing By Appointment since a timeframe is given. But by checking the 'List Of No Inclusion' the review is about 'connection issues'. The disconnect mentioned is exactly what falls under this category.\"\nDark Conditions:\n    [1] withering\": \"No\"\n        Explanation: By checking the 'List Of No Inclusion' the review is about 'connection issues' which must never be included in an analysis.\n\nAnalysis:\nSince there's no connection between this snippet and Playing By Appointment, I can ignore it."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Party Matchmake\" is actually a feature that allows you to join or leave parties at will, but there is no option to be kicked once the boss fight is achieved.",
+        "mechanics found": "None",
+        "analysis": "This quote does not match the pattern of Playing By Appointment since it is explicitly stating that the feature allows players to join or leave parties at will without restriction. The phrase 'once the boss fight is achieved' suggests that this might be a desirable aspect of the feature, rather than a limitation that would prevent a player from participating.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "This quote does not imply that the player felt 'withered' due to a lack of participation in specific times or events. Instead, it explicitly states that the feature allows players to join or leave parties at will."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "**Text Snippet:** \"Party Matchmake\" -> Analysis Structure 1.\n\nMechanics Found: Party Matchmaking, Resistance Contracts - Analysis Structure 3.\n\nAnalysis: \nBased on the review, it seems that the game has implemented a system called \"Party Matchmaking\", which allows players to make parties together. However, the player expresses frustration with this feature, stating that they were unable to be kicked from the party once the boss fight was achieved, despite being part of their guild and having another teammate in the party who was also kicked out.\n\nThis seems to relate to the game mechanic \"Resistance Contracts\" mentioned in the Mechanics Table. Specifically, it appears that the player had purchased 60 Contract Rights (currency to buy a Contract) but they are unable to acquire more because the maximum cap is reached. The player feels that this is frustrating and wasteful.\n\nBased on the Pattern Explanation and Dark Conditions, Playing By Appointment seems to be applicable here. The review highlights the frustration with the game's design, particularly with regards to the Party Matchmaking system and Resistance Contracts. The fact that the player is unable to acquire more Contract Rights due to the maximum cap being reached suggests a feeling of being \"locked out\" or \"stuck\" in the game.\n\nFurthermore, the Dark Conditions state that if a player cannot attend at specific times (e.g., Field Bosses), they will miss out on loot and gameplay. In this case, the player feels that the game is ruining their experience by not allowing them to participate in dungeons due to issues with the Party Matchmaking system and Resistance Contracts.\n\nOverall, it seems that the Dark Game Design Pattern: Playing By Appointment is applicable here, as the review highlights the frustration with the game's design and the feeling of being locked out or stuck due to the limitations imposed by the game mechanics.",
+    "indicator_text": "**Text Snippet:** Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!! -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: The text snippet is about a newly added feature called 'Party Matchmake', which is part of the List Of No Inclusion -> 'group issues' and therefore must not be included in the analysis. \n\nDark Conditions:\n[1] withering: No -> \n    This condition does not apply since there is no mention of the player being \"withered\" due to a lack of participation in specific times or events.\n\n**Text Snippet:** Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us. Thanks AGS and NCSoft! I love playing hot junk -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: The text snippet is about a frustrating experience with the dungeon system, but it does not directly relate to Playing By Appointment since there is no specific timeframe or event mentioned. \n\nDark Conditions:\n[1] withering: Yes -> \n    This condition arguably applies since the player's frustration and disappointment suggest that they felt \"withered\" due to their inability to participate in dungeons without being kicked from parties.\n\n**Text Snippet:** Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: The text snippet is about the frustration with the game's design, particularly with regards to parties breaking, but there is no specific mention of a timeframe or event. \n\nDark Conditions:\n[1] withering: Yes -> \n    This condition arguably applies since the player feels that the servers are being used as an excuse for ruining their experience within dungeons, which could imply that they felt \"withered\" due to this situation.\n\n**Text Snippet:** Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play. Dungeons are the best part of the game. PVP is dookie. Tank wins everything -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: The text snippet does not relate directly to Playing By Appointment since there is no specific mention of a timeframe or event. \n\nDark Conditions:\n[1] withering: No -> \n    This condition does not apply since there is no mention of the player feeling \"withered\" due to a lack of participation in specific times or events.\n\n**Text Snippet:** Third Edit: 10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!! -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: This text snippet has already been analyzed as not being related to Playing By Appointment.\n\n**Text Snippet:** Second Edit: 100+ hours later - still junk. -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: This text snippet does not relate directly to Playing By Appointment since there is no specific mention of a timeframe or event.\n\n**Text Snippet:** Fourth Edit: 10/19 - 200+ hours meh. -> Analysis Structure 1.\n\nMechanics Found: None - Analysis Structure 3.\n\nAnalysis: This text snippet does not relate directly to Playing By Appointment since there is no specific mention of a timeframe or event.\n\n**Update Scratchpad**\n\nAnalysis: Your verbal analysis\n    The original text snippet about 'Party Matchmake' was analyzed as related to the List Of No Inclusion -> 'group issues'. \n    The dungeon system's frustration and the servers being used as an excuse were analyzed as potentially relating to Playing By Appointment due to feelings of \"withering\" from not being able to participate in dungeons.\n\nDark Conditions:\n[1] withering: \n    - Yes: Arguably applies, since the player felt frustrated and disappointed by their inability to participate in dungeons without being kicked from parties.\n    - No: Does not apply, as there is no mention of the player feeling \"withered\" due to a lack of participation in specific times or events."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "mechanics found": "none",
+        "analysis": "This snippet seems to imply a consequence for not completing the tutorial, which could be seen as 'withering' or a negative experience caused by the game's design.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "The phrase \"even if you dont get past the tutorial\" implies a consequence that players who fail will lose access to consumable items, which is similar to the concept of 'withering' mentioned in the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp ...",
+        "mechanics found": "Daily Quests",
+        "analysis": "This snippet mentions Daily Quests, which is a common mechanic in many games. Since Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest, the pattern is definitely present.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "As previously mentioned, Daily Quests are mentioned and Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest. The 'Mechanics Table' also underlines this with its 'Match'."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance, ...",
+        "mechanics found": "World Boss",
+        "analysis": "This snippet mentions World Boss, which is referenced in the 'Mechanics Table' as an 'Alternative Names' for 'Field Bosses'. Field Bosses spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. Additionally according to the Mechanics Table column Match the pattern is definitely present.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "World Boss is mentioned which is an alternate name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. According to the Mechanics Table column Match, the pattern is definitely present."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "mechanics found": "none",
+        "analysis": "This snippet falls under the List Of No Inclusion -> 'group issues', which means it cannot be considered as a potential match for the 'withering' Dark Condition.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "As mentioned, this snippet falls under the List Of No Inclusion -> 'group issues', which means it cannot be considered as a potential match for the 'withering' Dark Condition."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...The loot drop for newer T2 items is so low...",
+        "mechanics found": "none",
+        "analysis": "A low drop rate alone has no connection to the pattern, no specific date or a withering is mentioned.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "As previously explained, a low drop rate alone has no connection to the 'withering' Dark Condition."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?",
+        "mechanics found": "none",
+        "analysis": "This snippet mentions that the player had to reset due to a friend not wanting to pay for early access, but this does not match the pattern of 'withering'. The issue is more related to the 'List Of No Inclusion' -> 'connection issues'.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The main problem of the review is not the time but the fact that the friend didn't want to pay for early access. Also, no explanation is given what the issue really is. A 'reset' is mentioned, so it's probably something related to the 'List Of No Inclusion'."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...day two we get disconnect every 5 mins",
+        "mechanics found": "none",
+        "analysis": "...This can be mistaken as Playing By Appointment since a timeframe is given. But by checking the 'List Of No Inclusion' the review is about 'connection issues'. The disconnect mentioned is exactly what falls under this category.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "...the review is about 'connection issues', which must never be included in an analysis."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I'll analyze the game review according to the provided instructions.\n\n**Game Review:**\nYou can not refund this due to consumable items even if you dont get past the tutorial.\n\n**Analysis Structure:**\n\n1. Check if the core topic of the snippet is part of the List Of No Inclusion (between ------START OF LIST------ and ------END OF LIST------)\n   -> No, this snippet does not match any concept in the List Of No Inclusion.\n\n2. Check if a game mechanic was mentioned in the review from the Mechanics Table (between ------START OF TABLE------ and ------END OF TABLE------) and how this relates to the context.\n   -> None of the mechanics listed in the Mechanics Table are explicitly mentioned in this snippet.\n\n3. Check the review if the pattern Playing By Appointment can be applied \n    - base your analysis on the Pattern Explanation (between ------START OF EXPLANATION------ and ------END OF EXPLANATION------) and Dark Conditions (between ------START OF DARK CONDITIONS------ and ------END OF DARK CONDITIONS------).\n   -> \"You can not refund this due to consumable items even if you dont get past the tutorial.\" seems to imply a consequence for not completing the tutorial, which could be seen as \"withering\" or a negative experience caused by the game's design.\n\nScratchpad:\n\nText Snippet: \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n    Mechanics Found: None\n    Analysis: This snippet seems to imply a consequence for not completing the tutorial, which could be seen as \"withering\" or a negative experience caused by the game's design. The phrase \"due to consumable items\" suggests that players who don't complete the tutorial will lose access to certain items, which is similar to the concept of \"withering\" mentioned in the Dark Conditions.\n\nPlease let me know if I should proceed with further analysis based on this initial analysis.",
+    "indicator_text": "I will analyze each text snippet from my scratchpad according to the provided instructions.\n\n**Scratchpad Update:**\n\nText Snippet: \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n    Mechanics Found: None\n    Analysis: This snippet seems to imply a consequence for not completing the tutorial, which could be seen as \"withering\" or a negative experience caused by the game's design.\n\nDark Conditions:\n[1] withering: Yes - The phrase \"even if you dont get past the tutorial\" implies a consequence that players who fail will lose access to consumable items, which is similar to the concept of \"withering\" mentioned in the Dark Conditions.\n\n**Scratchpad Update (continued):**\n\nText Snippet: \"...feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp ...\"\n    Mechanics Found: Daily Quests\n    Analysis: Daily Quests are mentioned, which is a common mechanic in many games like Throne And Liberty. Since Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest, the pattern is definitely present.\n\nDark Conditions:\n[1] withering: Yes - As previously mentioned, Daily Quests are mentioned and Throne And Liberty has 'Co-Op Dungeons' as a fitting example of a Daily Quest. The 'Mechanics Table' also underlines this with its 'Match'.\n\n**Scratchpad Update (continued):**\n\nText Snippet: \"...world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance, ...\"\n    Mechanics Found: World Boss\n    Analysis: World Boss is mentioned, which is referenced in the 'Mechanics Table' as an 'Alternative Names' for 'Field Bosses'. Field Bosses spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. Additionally according to the Mechanics Table column Match the pattern is definitely present.\n\nDark Conditions:\n[1] withering: Yes - World Boss is mentioned which is an alternate name for the mechanic 'Field Bosses'. They spawn at a specific time and the chance of loot is 'withered' if the player doesn't attend. According to the Mechanics Table column Match, the pattern is definitely present.\n\n**Scratchpad Update (continued):**\n\nText Snippet: \"...Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n    Mechanics Found: None\n    Analysis: The player expresses frustration with a newly added feature called 'Party Matchmake'. This feature is part of the List Of No Inclusion -> 'group issues' and therefore must not be included in the analysis.\n\nDark Conditions:\n[1] withering: No - As mentioned, this snippet falls under the List Of No Inclusion -> 'group issues', which means it cannot be considered as a potential match for the 'withering' Dark Condition.\n\n**Scratchpad Update (continued):**\n\nText Snippet: \"...The loot drop for newer T2 items is so low...\"\n    Mechanics Found: None\n    Analysis: A low drop rate alone has no connection to the pattern, no specific date or a withering is mentioned.\n\nDark Conditions:\n[1] withering: No - As previously explained, a low drop rate alone has no connection to the 'withering' Dark Condition."
+  }
+]

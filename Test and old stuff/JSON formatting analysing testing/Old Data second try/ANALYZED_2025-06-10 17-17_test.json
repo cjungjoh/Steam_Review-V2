@@ -1,0 +1,46 @@
+[
+  {
+    "id": "175826499",
+    "matches": []
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "- I love junk (140ish hours in.). - Complete junk of a game. 180+ hours",
+        "explanation": "The review mentions the reviewer spending hundreds of hours playing the game, which is an example of grinding."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "Although not explicitly stated, it can be inferred that the reviewer felt pressured to continue playing at a certain pace (i.e., 'appointment') due to their significant investment of time (>100 hours)."
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "There's nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review is highlighting how the game's outdated combat mechanics can be frustratingly repetitive and tedious, making it a form of grinding"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Unfortunately, I cannot recommend it in its current state. If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.",
+        "explanation": "The review implies that the game's poor state makes it necessary to wait for changes (modernization) before playing, which matches the definition of Playing By Appointment"
+      }
+    ]
+  }
+]

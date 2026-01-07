@@ -1,0 +1,57 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "The player's expectation of being able to easily refund is significantly at odds with the actual time required (i.e., the process of not allowing refunds takes up more time than expected), making them feel like they 'wasted their time'."
+      }
+    ]
+  },
+  {
+    "id": 175826573,
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer spent more time than expected to play the game, which is a temporal dark pattern. They had initially thought it was 'junk' but ended up spending over 100 hours playing it."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "2060ti down... somehow fan bearing went bad - 140ish hours in.",
+        "explanation": "The reviewer spent more time than expected to play the game, which is a temporal dark pattern. They had thought they would not spend that much time but ended up playing for over 140 hours."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer spent more time than expected to play the game, which is a temporal dark pattern. They had initially thought it was 'junk' but ended up spending over 180 hours playing it."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "240+ hours - Dungeon system is actually terrible...",
+        "explanation": "The reviewer spent more time than expected to play the game, which is a temporal dark pattern. They had thought they would not spend that much time but ended up playing for over 240 hours."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "800+ Hours later Game has melted my mind.",
+        "explanation": "The reviewer spent more time than expected to play the game, which is a temporal dark pattern. They had initially thought they would not spend that much time but ended up playing for over 800 hours."
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review mentions that the game's combat mechanics take more time than expected (i.e., it takes longer to play) and are outdated compared to other modern games, which is a characteristic of Temporal Dark Patterns."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Until then, it feels like a beautiful world with a missed opportunity at its core.",
+        "explanation": "The review implies that players may feel like they have wasted their time playing the game due to its outdated combat mechanics, which is another characteristic of Temporal Dark Patterns."
+      }
+    ]
+  }
+]

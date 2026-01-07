@@ -1,0 +1,55 @@
+[
+  {
+    "id": "175826499",
+    "matches": []
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The review mentions spending 180+ hours in the game, which is a repetitive and tedious task, matching the definition of Grinding"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "I love playing hot junk",
+        "explanation": "The review doesn't explicitly state 'playing at specific times (and or dates)', but the phrase 'hot junk' implies that the reviewer feels forced to play the game, which is a characteristic of Playing By Appointment"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The game requires the player to perform repetitive and tedious mechanics (daily quests) in order to make progress, which is a classic example of Grinding"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "must be done or you will get owned in pvp",
+        "explanation": "The game requires the player to complete daily quests at specific times or dates, and losing progress if they don't attend, which matches the definition of Playing By Appointment"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the sole purpose of extending the game's duration and also tends to take advantage of player's competitive nature.",
+        "explanation": "The review does not explicitly mention grinding, but it implies that the combat system is outdated and may be a reason for players to spend more time in the game, potentially taking advantage of their competitive nature."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "There’s nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review does not explicitly mention 'Playing By Appointment', but it implies that the game's outdated combat system may require players to spend specific times in the game to progress, as newer games offer more engaging systems."
+      }
+    ]
+  }
+]

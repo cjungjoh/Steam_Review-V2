@@ -1,0 +1,86 @@
+[
+  {
+    "id": "<REVIEW_ID>",
+    "matches": [
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "The review mentions that the game won't allow refunds, implying that players are required to play at specific times or dates to make progress in the game.",
+        "indicator": "definitly"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer mentions spending over 100 hours playing the game and feeling like it's still 'junk', indicating that they're experiencing a sense of fatigue due to repetitive gameplay, which is characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "180+ hours",
+        "explanation": "The reviewer mentions playing for 180 hours and still feeling like the game is 'Complete junk', reinforcing the idea that they're experiencing Grinding fatigue.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "240+ hours",
+        "explanation": "The reviewer mentions playing for 240 hours and initially expressing frustration with the game, but later mentioning that the Dungeon system is 'actually terrible', indicating that they're still experiencing Grinding fatigue.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "800+ Hours later Game has melted my mind.",
+        "explanation": "Although the reviewer mentions that the game can be enjoyable after a very long time, they also mention that it's a 'P2W' (Pay-to-Win) game, suggesting that the Grinding mechanics might be driving their continued playtime.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "<REVIEW_ID>",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "No grinding mechanics are mentioned in this review.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "This pattern is present because the reviewer was forced to spend time on the game despite its poor design, and losing progress due to in-game purchases is a common consequence of this pattern.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions the need to perform repetitive tasks (keeping track of multiple currencies and completing daily quests) to progress in the game, which indicates a strong emphasis on grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The review mentions that players are expected to play at specific times (in this case, to be a certain type of class) in order to make progress in the game, which indicates the presence of 'Playing By Appointment'.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I cannot recommend it in its current state. If the developers can modernize the combatâperhaps by making it more action-oriented or providing players with greater control over their attacks and abilitiesâ[b]Throne and Liberty[/b] could truly stand out in a crowded genre.",
+        "explanation": "This review suggests that the game's mechanics are tedious, implying grinding, which would needlessly spend time in the game for the sole purpose of extending its duration."
+      }
+    ]
+  }
+]

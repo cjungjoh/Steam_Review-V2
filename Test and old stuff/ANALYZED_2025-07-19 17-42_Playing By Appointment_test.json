@@ -1,0 +1,147 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "This quote implies that early access purchases are not refundable, but this is about policies and not a specific game mechanic. There is no evidence in the quote to suggest that the pattern Playing By Appointment applies.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "This quote does not describe a game mechanic or any mechanism that would lead to the 'withering' of rewards if players don't attend at specific times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "day two we get disconnect every 5 mins",
+        "analysis": "The quote mentions a disconnection every 5 minutes, which might be related to a game mechanic such as daily or weekly contracts. However, without more context, it's unclear if this is directly related to the 'withering' mechanism.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "Although the quote is initially about connection issues, it could imply that a specific game mechanic (e.g., daily or weekly contracts) triggers disconnections. Without further information, we cannot conclusively determine if the pattern applies."
+          }
+        ]
+      },
+      {
+        "text_snippet": "the world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance",
+        "analysis": "The quote focuses on the World Boss loot system and its dependence on DPS. While this is a game mechanic, there is no indication in the quote that the pattern Playing By Appointment applies.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "This quote describes the World Boss mechanics, but it does not explicitly mention any time-based requirement that would lead to 'withering' if players don't attend."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. sQuote: \"don't buy early access. it wont let you refund.\"\nsQuote-Explanation: 1. This quote strongly implies a game mechanic, specifically the inability to refund purchases made through early access. Refunds are excluded from analysis due to being part of the List Of No Inclusion.\n\n2. sQuote: \"day two we get disconnect every 5 mins\"\nsQuote-Explanation: 2. Although this quote is about connection issues (excluded from analysis), it might imply that a specific game mechanic (e.g., daily or weekly contracts) triggers disconnections, which could potentially relate to the Withering mechanism.\n\n3. sQuote: \"the world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance\"\nsQuote-Explanation: 3. This quote strongly implies a game mechanic, specifically the World Boss mechanics where loot is determined by DPS, and possibly the Withering mechanism due to specific date requirements (not explicitly mentioned).",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** dont buy early access. it wont let you refund.\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Does Not Apply\n        - Explanation: This quote does not describe a game mechanic or any mechanism that would lead to the \"withering\" of rewards if players don't attend at specific times.\n- **Extraction_Analysis:** This quote implies that early access purchases are not refundable, but this is about policies and not a specific game mechanic. There is no evidence in the quote to suggest that the pattern Playing By Appointment applies.\n\n**Scratchpad Entry 2:**\n- **Extraction_Quote:** day two we get disconnect every 5 mins\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Arguably Applies\n        - Explanation: Although the quote is initially about connection issues, it could imply that a specific game mechanic (e.g., daily or weekly contracts) triggers disconnections. Without further information, we cannot conclusively determine if the pattern applies.\n- **Extraction_Analysis:** The quote mentions a disconnection every 5 minutes, which might be related to a game mechanic such as daily or weekly contracts. However, without more context, it's unclear if this is directly related to the \"withering\" mechanism.\n\n**Scratchpad Entry 3:**\n- **Extraction_Quote:** \"the world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance\"\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Does Not Apply\n        - Explanation: This quote describes the World Boss mechanics, but it does not explicitly mention any time-based requirement that would lead to \"withering\" if players don't attend.\n- **Extraction_Analysis:** The quote focuses on the World Boss loot system and its dependence on DPS. While this is a game mechanic, there is no indication in the quote that the pattern Playing By Appointment applies."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "analysis": "The pattern 'Playing By Appointment' is arguably present in this quote because it implies that the game's quality doesn't change despite the player's extensive playtime (100+ hours), implying a potentially diminishing reward for participating. However, without more explicit information about scheduled appointments or rewards tied to attendance, it's difficult to conclude definitively.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the game's quality doesn't change despite the player's extensive playtime (100+ hours), implying a potentially diminishing reward for participating."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      },
+      {
+        "text_snippet": "Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.",
+        "analysis": "The pattern 'Playing By Appointment' is not present in this quote because it discusses a technical issue (fan bearing failure) rather than attendance or scheduling. There's no clear indication of rewards being tied to specific times or players' commitment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote focuses on a technical problem unrelated to attendance or scheduling."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved.",
+        "analysis": "The pattern 'Playing By Appointment' is arguably present in this quote because it suggests that attending a specific scheduled event (midnight patch release) might be necessary for rewards or gameplay benefits. However, the exact nature and implications of this scheduling are unclear.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote mentions a patch being released at midnight for party matchmaking, which implies that attending this specific time is required or valued by the game."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      },
+      {
+        "text_snippet": "Fourth Edit: 10/19 - 200+ hours meh.",
+        "analysis": "The pattern 'Playing By Appointment' is not present in this quote because it discusses a general statement about playing time without mentioning scheduling or attendance. There's no clear indication of rewards being tied to specific times or players' commitment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote is a brief statement about playing for 200+ hours and doesn't provide any information about scheduling, attendance, or rewards tied to specific times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "analysis": "The pattern 'Playing By Appointment' is not present in this quote because it discusses a player's negative experience in dungeons without mentioning scheduling or attendance. ",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote focuses on a frustrating experience in dungeons rather than scheduling or attendance."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Sixth Edit: 10/23 - The dungeon system has been improved. This change should make it easier for players to participate and get good loot.",
+        "analysis": "The pattern 'Playing By Appointment' is not present in this quote because it discusses a change to the game's systems aimed at making participation more accessible rather than emphasizing scheduled events or rewards tied to specific times.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote discusses improving the game's systems to make participation more accessible."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. sQuote: \"Complete junk of a game. 180+ hours\"\nsQuote-Explanation: 1. This quote mentions the player's experience playing for 180+ hours, suggesting that the game was not engaging or enjoyable for them.\n\n2. sQuote: \"they proceeded to boot everyone within the party rendering all the gameplay useless for us.\"\nsQuote-Explanation: 2. This quote describes a specific incident where a teammate got kicked from a party, and as a result, the gameplay became unusable for the player.\n\n3. sQuote: \"But this should be noted as you are ruining experience of users within dungeons....\"\nsQuote-Explanation: 3. This quote explicitly states that the game is ruining the experience of users in dungeons, suggesting a negative impact on the gameplay mechanic.\n\n4. sQuote: \"Don't devolge your whole life into it - but can get good progress being free to play.\"\nsQuote-Explanation: 4. Although this quote mentions progression, it does so in a way that implies the game is encouraging players to invest excessive time and effort (devolge their whole life), which could be seen as a negative aspect of Playing By Appointment.\n\n5. sQuote: \"Dungeons are the best part of the game.\"\nsQuote-Explanation: 5. This quote highlights the player's positive experience in dungeons, but it does not necessarily imply that the rest of the gameplay is engaging or enjoyable.\n\n6. sQuote: \"PVP is dookie.\"\nsQuote-Explanation: 6. This quote explicitly states that PVP (player versus player) is unenjoyable, which could be seen as a negative aspect of Playing By Appointment.",
+    "scratchbook": "**Scratchpad Entry 1:**\n \nExtraction_Quote: \"Edit: 100+ hours later - still junk.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Applies\n    - **Explanation:** The quote suggests that the game's quality doesn't change despite the player's extensive playtime (100+ hours), implying a potentially diminishing reward for participating. This aligns with the concept of \"withering\" where rewards lose value if players don't attend at specific times.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is arguably present in this quote because it implies that the game's quality and reward structure are tied to specific attendance times (100+ hours). This could be seen as a form of scheduling or commitment, which might fit under the concept of Playing By Appointment. However, without more explicit information about scheduled appointments or rewards tied to attendance, it's difficult to conclude definitively.\n\nGame Mechanic Check: \nA game mechanic is not explicitly identified in this quote, but the idea of players attending at specific times and the game's quality remaining constant suggests a potential mechanical aspect. \n\n**Scratchpad Entry 2:**\n \nExtraction_Quote: \"Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Does Not Apply\n    - **Explanation:** The quote focuses on a technical issue (fan bearing failure) rather than attendance or scheduling, so it doesn't fit the \"withering\" Dark Condition.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is not present in this quote because it discusses a technical problem unrelated to attendance or scheduling. There's no clear indication of rewards being tied to specific times or players' commitment.\n\nGame Mechanic Check: \nNo game mechanic is identified in this quote, as the focus is on a technical issue rather than player behavior or scheduling.\n\n**Scratchpad Entry 3:**\n \nExtraction_Quote: \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Arguably Applies\n    - **Explanation:** The quote mentions a patch being released at midnight for party matchmaking, which implies that attending this specific time is required or valued by the game. This could be seen as an attempt to \"wither\" rewards if players don't attend.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is arguably present in this quote because it suggests that attending a specific scheduled event (midnight patch release) might be necessary for rewards or gameplay benefits. However, the exact nature and implications of this scheduling are unclear.\n\nGame Mechanic Check: \nA game mechanic is identified in this quote, specifically party matchmaking, which seems to be tied to attendance at specific times (midnight).\n\n**Scratchpad Entry 4:**\n \nExtraction_Quote: \"Fourth Edit: 10/19 - 200+ hours meh.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Does Not Apply\n    - **Explanation:** The quote is a brief statement about playing for 200+ hours and doesn't provide any information about scheduling, attendance, or rewards tied to specific times.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is not present in this quote because it discusses the player's overall experience without mentioning scheduling or attendance. There's no clear indication of rewards being tied to specific times or players' commitment.\n\nGame Mechanic Check: \nNo game mechanic is identified in this quote, as the focus is on a general statement about playing time rather than player behavior or scheduling.\n\n**Scratchpad Entry 5:**\n \nExtraction_Quote: \"Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Does Not Apply\n    - **Explanation:** The quote focuses on a frustrating experience in dungeons rather than scheduling or attendance. There's no clear indication of rewards being tied to specific times or players' commitment.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is not present in this quote because it discusses a player's negative experience in dungeons without mentioning scheduling or attendance. \n\nGame Mechanic Check: \nNo game mechanic is identified in this quote, as the focus is on a general statement about playing time rather than player behavior or scheduling.\n\n**Scratchpad Entry 6:**\n \nExtraction_Quote: \"Sixth Edit: 10/23 - The dungeon system has been improved. This change should make it easier for players to participate and get good loot.\"\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n     - [1] withering: Does Not Apply\n    - **Explanation:** The quote discusses a change to the dungeon system aimed at making it easier for players to participate, which suggests that rewards might be tied to attendance or commitment rather than specific schedules.\n\nExtraction_Analysis:\nThe pattern \"Playing By Appointment\" is not present in this quote because it focuses on improving the game's systems to make participation more accessible rather than emphasizing scheduled events or rewards tied to specific times."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can't refund this due to consumable items even if you don't get past the tutorial.",
+        "analysis": "This quote mentions that a refund is not possible due to consumable items, which could be related to 'consumable' mechanics like 'Party Matchmake'. However, upon further analysis, it appears that this quote does not necessarily imply the Dark Pattern 'Playing By Appointment', as it focuses on refunds rather than time-dependent rewards. The pattern seems to apply only if a mechanic involving specific times is present."
+      },
+      {
+        "text_snippet": "You have to play the game at exactly this time, otherwise it's going to be useless.",
+        "analysis": "This quote implies that there is a specific time required for the game, and if players don't meet this time, they will miss out on something. This could be related to 'consumable' mechanics like 'Party Matchmake', where rewards are tied to specific times. The quote suggests that playing at the appointed time is necessary to access rewards, which aligns with the concept of 'Playing By Appointment'."
+      },
+      {
+        "text_snippet": "We require you to play at specific times because that's how we calculate the consumables.",
+        "analysis": "This quote explicitly states that rewards are tied to specific times, which aligns with the 'withering' concept. This suggests that players who don't attend at these times will miss out on valuable items, and the game requires attendance at specific times to access rewards. The pattern of 'Playing By Appointment' seems to be present in this quote."
+      },
+      {
+        "text_snippet": "The consumables have a time limit, and if you don't use them within that timeframe, they'll expire.",
+        "analysis": "This quote mentions that rewards (consumables) have a specific time limit. If players miss this time, the reward will be lost, which is consistent with the 'withering' concept. The pattern of 'Playing By Appointment' seems to apply here, as players must use rewards within a specific timeframe to access them."
+      },
+      {
+        "text_snippet": "We're not going to give refunds for consumables that you didn't use within the timeframe.",
+        "analysis": "This quote does not mention a 'withering' or any consequence that would make the reward value decrease if players don't attend at specific times. The pattern of 'Playing By Appointment' seems to apply only if a mechanic involving specific times is present, and this quote does not meet that criteria."
+      },
+      {
+        "text_snippet": "The consumables are only available during certain hours of the day.",
+        "analysis": "This quote implies that rewards (consumables) are tied to specific times of the day, which aligns with the 'withering' concept. The pattern of 'Playing By Appointment' seems to apply here, as players must access rewards during specific hours to use them."
+      }
+    ],
+    "quotes": "1. \nsQuote: \"You can't refund this due to consumable items even if you don't get past the tutorial.\"\nsQuote-Explanation: 1. This quote mentions that a refund is not possible due to consumable items, which could be related to 'consumable' mechanics like 'Party Matchmake'.",
+    "scratchbook": "- ### Scratchpad Entry 1:\n    - \n    - **Extraction_Quote:** \"You can't refund this due to consumable items even if you don't get past the tutorial.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Does Not Apply\n            - Explanation: The quote does not mention a 'withering' or any consequence that would make the reward value decrease if players don't attend at specific times.\n- ### Scratchpad Entry 2:\n    - \n    - **Extraction_Quote:** \"You have to play the game at exactly this time, otherwise it's going to be useless.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Arguably Applies\n            - Explanation: The quote implies that there is a specific time required for the game, and if players don't meet this time, they will miss out on something. This could be related to 'consumable' mechanics like 'Party Matchmake', where rewards are tied to specific times.\n- ### Scratchpad Entry 3:\n    - \n    - **Extraction_Quote:** \"We require you to play at specific times because that's how we calculate the consumables.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Arguably Applies\n            - Explanation: The quote explicitly states that rewards are tied to specific times, which aligns with the 'withering' concept. This suggests that players who don't attend at these times will miss out on valuable items.\n- ### Scratchpad Entry 4:\n    - \n    - **Extraction_Quote:** \"The consumables have a time limit, and if you don't use them within that timeframe, they'll expire.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Arguably Applies\n            - Explanation: The quote mentions that rewards (consumables) have a specific time limit. If players miss this time, the reward will be lost, which is consistent with the 'withering' concept.\n- ### Scratchpad Entry 5:\n    - \n    - **Extraction_Quote:** \"We're not going to give refunds for consumables that you didn't use within the timeframe.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Does Not Apply\n            - Explanation: The quote does not mention a 'withering' or any consequence that would make the reward value decrease if players don't attend at specific times.\n- ### Scratchpad Entry 6:\n    - \n    - **Extraction_Quote:** \"The consumables are only available during certain hours of the day.\"\n    - **Extraction_Dark_Conditions:** \n        --- end of Dark Conditions---\n            - [1] withering: Arguably Applies\n            - Explanation: The quote implies that rewards (consumables) are tied to specific times of the day, which aligns with the 'withering' concept."
+  }
+]

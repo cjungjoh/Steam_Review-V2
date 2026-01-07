@@ -1,0 +1,248 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "I love junk",
+        "mechanics found": "None",
+        "analysis": "The phrase",
+        "junk": "mplies a pattern of behavior where the player has invested a significant amount of time in the game without seeing improvement or satisfaction, which might relate to Playing By Appointment. However, this connection is not straightforward and requires further analysis.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguable",
+            "Explanation": "This phrase can be interpreted as a form of",
+            "withering": "riticism",
+            "text_snippet": "",
+            "mechanics found": "None",
+            "analysis": "The pattern does not appear in the review.",
+            "dark conditions": []
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I will now create my internal Scratchpad for analyzing the game review.\n\n------ START OF SCRATCHPAD ------\n\n**Text Snippet:** \"Edit: 100+ hours later - still junk.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Fourth Edit: 10/19 - 200+ hours meh.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"\n\nMechanics Found: None\nAnalysis: This text snippet does not mention any specific mechanic that would be relevant to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: [1] withering: No\n\n**Text Snippet:** \"I love junk\"\n\nMechanics Found: None\nAnalysis: The phrase \"Edit: 100+ hours later - still junk\" implies a pattern of behavior, but it's not clear what mechanic this would refer to. However, the overall tone and context suggest that the game has not improved over time, which might relate to Playing By Appointment.\nDark Conditions: [1] withering: Yes\n\n**Text Snippet:** \"180+ hours\"\n\nMechanics Found: None\nAnalysis: The phrase \"180+ hours\" suggests a significant amount of time spent playing the game, but it's not clear what mechanic this would refer to. However, the overall tone and context suggest that the player has invested a substantial amount of time in the game without seeing improvement.\nDark Conditions: [1] withering: Yes\n\n**Text Snippet:** \"200+ hours\"\n\nMechanics Found: None\nAnalysis: The phrase \"200+ hours\" suggests a significant amount of time spent playing the game, but it's not clear what mechanic this would refer to. However, the overall tone and context suggest that the player has invested a substantial amount of time in the game without seeing improvement.\nDark Conditions: [1] withering: Yes\n\n**Text Snippet:** \"240+ hours - Dungeon system is actually terrible...\"\n\nMechanics Found: None\nAnalysis: The phrase \"240+ hours\" suggests a significant amount of time spent playing the game, and the subsequent sentence about the dungeon system being terrible implies that the player has invested a lot of time in an aspect of the game that they don't enjoy.\nDark Conditions: [1] withering: Yes\n\n**Text Snippet:** \"Looks like you guys did a really good job at the partys breaking...\"\n\nMechanics Found: None\nAnalysis: The phrase \"parties breaking\" suggests that the game's party system is broken, which could be related to Playing By Appointment.\nDark Conditions: [1] withering: No\n\nPlease provide further guidance or context."
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "text_snippet": "world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance, so no point in playing tank or healer really.",
+        "mechanics found": "World Boss",
+        "analysis": "The review mentions that the world boss loot is determined by DPS and heals, which means that players who are not DPS or healing have little to no impact on the outcome. This suggests that the pattern 'Playing By Appointment' is present, as it implies that certain roles (in this case, tanking and healing) are less important than others (DPS).",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "The review mentions that the world boss loot is determined by DPS and heals, which means that players who do not participate in these roles (tanking and healing) have a reduced chance of success. This aligns with the Dark Condition 'withering', which refers to the loss of value or reward for players who do not attend at certain times."
+          },
+          {
+            "[1] withering": "Arguable",
+            "Explanation": "The review does mention that players who are not DPS or healing have little impact on the outcome, but it is arguable whether this directly aligns with the Dark Condition 'withering'. The reviewer's tone suggests a strong sense of disappointment and frustration, which may be related to the lack of opportunities for tanking and healing, but more investigation would be needed to determine if this is indeed a case of 'withering'."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I will analyze the game review according to the instructions.\n\n## Scratchpad\n\n\nText Snippet: \"feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.\"\n\nMechanics Found: Daily Quests\nAnalysis: The review mentions daily quests, which are a common mechanic in many games. This is a hint that the pattern might be present, but I need to check if it matches with the Mechanics Table.\nDark Conditions: [1] withering: No\n\nText Snippet: \"korean garbage mmo riddled with bots.\"\n\nMechanics Found: None\nAnalysis: The review mentions bots, which are not related to the pattern. This is a clear case of something from the List Of No Inclusion, so I will ignore it.\nDark Conditions: [1] withering: No\n\nText Snippet: \"world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance, so no point in playing tank or healer really.\"\n\nMechanics Found: World Boss\nAnalysis: The review mentions world boss loot, which is an alternative name for Field Bosses. According to the Mechanics Table, Field Bosses spawn at a specific time and the chance of loot is \"withered\" if the player doesn't attend. This suggests that the pattern might be present.\nDark Conditions: [1] withering: Yes\n\nText Snippet: \"lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.\"\n\nMechanics Found: None\nAnalysis: The review mentions that the update has made it so that only DPS classes are played in PvP, and it takes a long time to find a healer. This suggests that the pattern is not present.\nDark Conditions: [1] withering: No"
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "text_snippet": "While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "mechanics found": "Combat Mechanics",
+        "analysis": "The review mentions that the combat mechanics feel outdated, which might suggest a potential issue with the game's design. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "The review implies that the combat mechanics are outdated and may be causing problems for players, which suggests a potential 'withering' of player experience."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I have received the game review and the instructions on how to analyze it.\n\nHere is my internal Scratchpad:\n\n**Text Snippet:** \"While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].\"\n\nMechanics Found: Combat Mechanics\nAnalysis: The review mentions that the combat mechanics feel outdated, which might suggest a potential issue with the game's design. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\n**Text Snippet:** \"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"\n\nMechanics Found: Combat Mechanics\nAnalysis: This snippet suggests that the game's current combat mechanics are not meeting the developer's expectations, which might imply that they want to change or improve them. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\n**Text Snippet:** \"Unfortunately, I cannot recommend it in its current state.\"\n\nMechanics Found: Combat Mechanics\nAnalysis: This statement implies that the game's issues, including the outdated combat mechanics, are significant enough to prevent recommending the game. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\n**Text Snippet:** \"The tutorial is also quite thorough, providing new players with a smooth introduction to the game's mechanics and systems.\"\n\nMechanics Found: Tutorial\nAnalysis: This snippet suggests that the game has a well-designed tutorial, which might imply that it is trying to provide a good experience for new players. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\nI will continue analyzing the review and update my Scratchpad accordingly.\n\n**Text Snippet:** \"The artwork and world design are breathtaking, with every environment and character crafted with an impressive level of detail.\"\n\nMechanics Found: None\nAnalysis: This snippet does not mention any mechanics related to the Dark Game Design Pattern: Playing By Appointment. It only describes the game's visuals and world design.\nDark Conditions: None mentioned in this snippet\n\n**Text Snippet:** \"There’s nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b].\"\n\nMechanics Found: Combat Mechanics\nAnalysis: This snippet compares the game's combat mechanics to other games in the industry, suggesting that they are outdated. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\n**Text Snippet:** \"This is the game’s most significant drawback, and unfortunately, I cannot recommend it in its current state.\"\n\nMechanics Found: Combat Mechanics\nAnalysis: This statement implies that the game's issues, including the outdated combat mechanics, are severe enough to prevent recommending the game. However, I need to analyze further to determine if this is related to the Dark Game Design Pattern: Playing By Appointment.\nDark Conditions: None mentioned in this snippet\n\nI will continue analyzing the review and update my Scratchpad accordingly."
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats.",
+        "mechanics found": "None",
+        "analysis": "This snippet appears to mention a mechanic related to Playing By Appointment, but it's not clear what the specific mechanism is. The player seems frustrated with the system, suggesting that they feel forced into playing a certain way. However, without more context or clarification on what specifically is causing frustration, I'm hesitant to fully analyze this as an example of Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The Dark Condition",
+            "withering": "eems unlikely in this case",
+            "[2] waiting": "Arguable"
+          },
+          {
+            "Explanation": "While there isn't explicit evidence of waiting, the player's mention of wanting to use the breezeline suggests they may have felt forced into following a specific routine or schedule. However, this interpretation is somewhat speculative and not entirely clear.}"
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I have taken note of the game review, instructions on how to analyze it, and the scratchpad structure.\n\nHere's my initial analysis:\n\n**Text Snippet:**\n\"I met a friend that made me forget time <- one of the best experience that this game has given me .\"\n\n* Mechanics Found: None\n* Analysis: This snippet doesn't mention any specific mechanic related to Playing By Appointment. It appears to be a personal anecdote about the player's positive experience with a friend.\n* Dark Conditions: I don't see any Dark Conditions applying here.\n\n**Text Snippet:**\n\"If you want to use the breezeline....If you want to use the breezeline....\"\n\n* Mechanics Found: None\n* Analysis: This snippet seems like a repetitive or frustrating phrase for the player. It doesn't mention any specific mechanic related to Playing By Appointment.\n* Dark Conditions: I don't see any Dark Conditions applying here.\n\n**Text Snippet:**\n\"Still no fix about that\"\n* Mechanics Found: None\n* Analysis: This snippet mentions frustration with the game's development team, but it doesn't mention any specific mechanic related to Playing By Appointment.\n* Dark Conditions: I don't see any Dark Conditions applying here.\n\n**Text Snippet:**\n\"Just leave it and let it get itself killed.\"\n* Mechanics Found: None\n* Analysis: This snippet appears to be a sarcastic comment about the game's development team. It doesn't mention any specific mechanic related to Playing By Appointment.\n* Dark Conditions: I don't see any Dark Conditions applying here.\n\n**Text Snippet:**\n\"Still no fix about that\"\n\n* Mechanics Found: None\n* Analysis: This snippet mentions frustration with the game's development team, but it doesn't mention any specific mechanic related to Playing By Appointment.\n* Dark Conditions: I don't see any Dark Conditions applying here.\n\nI will continue analyzing the review and updating my scratchpad accordingly."
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "text_snippet": "What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?",
+        "mechanics found": "None",
+        "analysis": "This snippet expresses frustration about being unable to play with friends due to the friend's decision not to pay for early access, which seems unrelated to Playing By Appointment. The issue is more about social playing and less about a specific time-based reward system.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The problem mentioned in this review does not align with the concept of 'withering' or Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...Amazon has all EA players locked to the server with no transfer options.",
+        "mechanics found": "None",
+        "analysis": "This text snippet mentions an issue related to server transfers, which falls under the List Of No Inclusion. It does not seem to be connected to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The disconnects mentioned in this review are related to connection issues and should not be included in the analysis."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Let the early access players out of prison, we would really like to play with our friends.",
+        "mechanics found": "None",
+        "analysis": "This text snippet expresses frustration about being locked to a specific server due to an issue that seems unrelated to Playing By Appointment. The problem is more social and related to server transfers.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The problem mentioned in this review does not align with the concept of 'withering' or Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...I don't have the time to grind the game like I've already done. What good is playing a week early...",
+        "mechanics found": "None",
+        "analysis": "This text snippet mentions an issue related to grinding, which does not seem to be connected to Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The problem mentioned in this review does not align with the concept of 'withering' or Playing By Appointment."
+          }
+        ]
+      },
+      {
+        "text_snippet": "...I am stuck on a Early Access server that has one guild that is way too OP.",
+        "mechanics found": "None",
+        "analysis": "This text snippet mentions an issue related to guilds, which seems unrelated to Playing By Appointment. The problem is more about the game's balance and less about time-based reward systems.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The problem mentioned in this review does not align with the concept of 'withering' or Playing By Appointment."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "## Scratchpad\n\n### Review Analysis\n\n**Text Snippet:** \"What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?\"\n\nMechanics Found: None\nAnalysis: The frustration expressed here seems unrelated to Playing By Appointment, as the issue is not about a specific time-based reward system but rather about the friend's decision not to pay for early access.\nDark Conditions: [1] withering: No \n    Explanation: The problem mentioned in this review does not align with the concept of \"withering\" or Playing By Appointment.\n\n**Text Snippet:** \"...Amazon has all EA players locked to the server with no transfer options.\"\n\nMechanics Found: None\nAnalysis: This text snippet mentions an issue related to server transfers, which falls under the List Of No Inclusion.\nDark Conditions: [1] withering: No \n    Explanation: The disconnects mentioned in this review are related to connection issues and should not be included in the analysis.\n\n**Text Snippet:** \"Let the early access players out of prison, we would really like to play with our friends.\"\n\nMechanics Found: None\nAnalysis: This text snippet expresses frustration about being locked to a specific server due to an issue that seems unrelated to Playing By Appointment.\nDark Conditions: [1] withering: No \n    Explanation: The problem mentioned in this review does not align with the concept of \"withering\" or Playing By Appointment.\n\n**Text Snippet:** \"...I don't have the time to grind the game like I've already done. What good is playing a week early...\"\n\nMechanics Found: None\nAnalysis: This text snippet mentions an issue related to grinding, which does not seem to be connected to Playing By Appointment.\nDark Conditions: [1] withering: No \n    Explanation: The problem mentioned in this review does not align with the concept of \"withering\" or Playing By Appointment.\n\n**Text Snippet:** \"...I am stuck on a Early Access server that has one guild that is way too OP.\"\n\nMechanics Found: None\nAnalysis: This text snippet mentions an issue related to guilds, which seems unrelated to Playing By Appointment.\nDark Conditions: [1] withering: No \n    Explanation: The problem mentioned in this review does not align with the concept of \"withering\" or Playing By Appointment.\n\nPlease wait for further analysis..."
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "text_snippet": "The newly added items have been given different names, which makes the process of building character setups even more confusing.",
+        "mechanics found": "Daily Quests",
+        "analysis": "This snippet mentions a new mechanic called 'Daily Quests', but it's not clear if this is related to Playing By Appointment. However, considering that Daily Quests are mentioned, and the pattern requires a withering effect, it's possible that the 'withering' condition applies here.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguable",
+            "Explanation": "The snippet mentions confusion caused by new item names, which could imply a timing-based mechanic. However, without further context, it's unclear if this is indeed related to Playing By Appointment."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I have received the game review and instructions on how to analyze it. I will follow the format you provided for my analysis.\n\n**Scratchpad Structure:**\n\n*Text Snippet:* \"Paying $100 for access to the game and not even being able to start the unpacking process feels quite unreasonable.\"\nMechanics Found: None\nAnalysis: The player is expressing frustration with a lack of access to the game, but this does not seem to be related to Playing By Appointment.\nDark Conditions: [1] Withering: No\n\n*Text Snippet:* \"server performance issues persist. The problems we encountered in games like \"New World\" and \"Lost Ark\" are present here as well.\"\nMechanics Found: None\nAnalysis: This snippet mentions server performance issues, but it does not seem to be related to Playing By Appointment.\nDark Conditions: [1] Withering: No\n\n*Text Snippet:* \"The newly added items have been given different names, which makes the process of building character setups even more confusing.\"\nMechanics Found: Daily Quests\nAnalysis: The player mentions a new mechanic called \"Daily Quests\", but it's not clear if this is related to Playing By Appointment.\nDark Conditions: [1] Withering: Yes\n\n*Text Snippet:* \"This added complexity makes strategy development difficult and reduces the enjoyment of the game.\"\nMechanics Found: None\nAnalysis: This snippet does not mention any mechanics that could be related to Playing By Appointment.\nDark Conditions: [1] Withering: No"
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "text_snippet": "shit game shit combat, i dont need another lost ark korean mmo published by amazon, TY",
+        "mechanics found": "none",
+        "analysis": "There is no explicit mention of a specific time frame or schedule that applies to playing the game. The quote seems to be a general frustration with the game's quality.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The quote does not mention any specific date or time frame for playing the game, which is a key aspect of the 'withering' Dark Condition."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I have received the game review and instructions on how to analyze it. I will follow the guidelines provided.\n\nHere's my Scratchpad:\n\n Text Snippet: \"shit game shit combat, i dont need another lost ark korean mmo published by amazon, TY\"\n\n Mechanics Found: None\n Analysis: There is no explicit mention of a specific time frame or schedule that applies to playing the game.\n Dark Conditions: [1] withering: No\n\nText Snippet: (no other relevant text snippet found)\n\nI will continue analyzing the review from here.\n\n Text Snippet: \"i dont need another lost ark korean mmo published by amazon, TY\"\n\n Mechanics Found: None\n Analysis: Again, there is no explicit mention of a specific time frame or schedule that applies to playing the game.\n Dark Conditions: [1] withering: No\n\nPlease let me know if I should continue analyzing the review."
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "text_snippet": "...DONT BUY THIS GAME!!! FULL p2w ",
+        "mechanics found": "Pay-to-win (P2W)",
+        "analysis": "The review explicitly mentions that the game is pay-to-win, which is a characteristic of the Dark Game Design Pattern. The mention of 'FULL p2w' suggests that the game offers in-game purchases or rewards for real money, which can lead to an uneven playing field and create an unfair advantage for players who are willing to spend more money.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "The review explicitly mentions 'FULL p2w', which implies that the game has significant monetization elements. This can be seen as a characteristic of the Dark Game Design Pattern, where the game design prioritizes generating revenue over providing an enjoyable and fair experience for players."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "## Scratchpad Analysis\n\n### Game Review: \"This game is rly bad ... i try to play but nonstop lagg...disconnect .\"\n\n* Text Snippet: \"...nonstop lagg...disconnect \"\n    Mechanics Found: None\n    Analysis: The review mentions lag and disconnection, which seem to be external issues caused by the player's connection or hardware.\n    Dark Conditions: [None]\n\n### Game Review: \"And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D\"\n\n* Text Snippet: \"...under 5 hours u are lvl 50....\"\n    Mechanics Found: Leveling system\n    Analysis: The review mentions leveling up to level 50 in a short amount of time, which could be seen as a positive experience. However, it's not clear if this is related to the Dark Game Design Pattern.\n    Dark Conditions: [None]\n\n### Game Review: \"And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D\"\n\n* Text Snippet: \"...u log  in do some fishing,contract,3 dungeon and thats it\"\n    Mechanics Found: Fishing, Contract (likely a side activity), Dungeons\n    Analysis: The review mentions playing these activities after reaching level 50, which could be seen as a way to pass the time. However, it's not clear if this is related to the Dark Game Design Pattern.\n    Dark Conditions: [None]\n\n### Game Review: \"Dont waste your time to this .\"\n\n* Text Snippet: \"...Dont waste your time to this .\"\n    Mechanics Found: None\n    Analysis: This seems like a general warning or negative review, but it doesn't explicitly mention any mechanics related to the Dark Game Design Pattern.\n    Dark Conditions: [None]\n\n### Game Review: \"NEW package?????? 6000 lucen vs 1000? \"\n\n* Text Snippet: \"...NEW package?????? 6000 lucen vs 1000?\"\n    Mechanics Found: Package or item drop\n    Analysis: The review mentions a new package with a high-value item, which could be seen as a positive experience. However, the context is unclear.\n    Dark Conditions: [None]\n\n### Game Review: \"DONT BUY THIS GAME!!! FULL p2w \"\n\n* Text Snippet: \"...DONT BUY THIS GAME!!! FULL p2w \"\n    Mechanics Found: Pay-to-win (P2W)\n    Analysis: The review explicitly mentions that the game is pay-to-win, which could be seen as a characteristic of the Dark Game Design Pattern.\n    Dark Conditions: [1] Withering (not applicable)"
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "text_snippet": "Not enough healers for content.",
+        "mechanics found": "None",
+        "analysis": "The player mentions that 'healing is terrible' and implies that the value of healers is diminished if there aren't enough players to fill it. This could be related to the 'withering' Dark Condition, where the mechanic's value is diminished if not attended at the specified time.",
+        "dark conditions": [
+          {
+            "[1] withering": "Yes",
+            "Explanation": "The player implies that the value of healers is diminished if there aren't enough players to fill it, which could be related to the 'withering' Dark Condition."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I will now proceed with analyzing the game review.\n\n**Game Review**\n\n... \n\nMechanics Found: \n none \n\nAnalysis: The snippet does not mention any mechanic that matches the Mechanics List. However, I notice that the player mentions \"disconnects\" and \"login loops\", which could be related to connection issues mentioned in the List Of No Inclusion.\n\nDark Conditions: \n None \n\nI will proceed with analyzing the next snippet.\n\n**Next Snippet**\n\nEven if the servers are fixed...  Class weapons are ok, but healing is terrible.  This will be the downfall of the game.  Not enough healers for content.   \n\nMechanics Found: \n none \n\nAnalysis: The player mentions \"healing is terrible\", which could indicate a problem with the healing mechanic. However, I notice that the phrase \"Not enough healers for content\" implies that the value of the healer role is diminished if there aren't enough players to fill it. This might be related to the \"withering\" Dark Condition.\n\nDark Conditions: \n None \n\nI will proceed with analyzing the next snippet.\n\n**Next Snippet**\n\nThe first dungeon...  I've had my fair share of people, but running out of the black circle when the boss grips someone is annoying.  Even when telling the party to all group up to split the damage they just run away.  Theres no learning available with the first dungeon for people who aren't use to mmo mechanics.\n\nMechanics Found: \n none \n\nAnalysis: The player mentions \"running out of the black circle\", which could imply that some players are not attending the dungeon at the required time, causing others to miss opportunities. This might be related to the \"withering\" Dark Condition.\n\nDark Conditions: \n None \n\nI will proceed with analyzing the next snippet.\n\n**Next Snippet**\n\nOverall the open world/events seem fun.  But due to the healing problem I cant recommend the game.\n\nMechanics Found: \n none \n\nAnalysis: The player mentions \"healing problem\", which implies that the value of healers is diminished if they are not sufficient for content. This might be related to the \"withering\" Dark Condition.\n\nDark Conditions: \n None"
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "text_snippet": "day two we get disconnect every 5 mins sometimes every 30 seconds",
+        "mechanics found": "None",
+        "analysis": "This snippet mentions connection issues",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguable",
+            "Explanation": "The mention of a specific time frame (day two) and the reference to a schedule (every 5 mins, sometimes every 30 seconds) could be seen as supporting the argument that the pattern is present. However, without more context or information about how this schedule affects gameplay, it's difficult to say for certain whether it meets the criteria for Playing By Appointment.}"
+          }
+        ]
+      }
+    ],
+    "scratchbook": "**Scratchpad**\n\nText Snippet: \"nice 2-3 hours from release and half of people has login problems nice\"\n    Mechanics Found: none\n    Analysis: This snippet seems unrelated to the Dark Game Design Pattern: Playing By Appointment, as it doesn't mention a specific schedule or time constraint.\n    Dark Conditions: [1] withering: No\n\nText Snippet: \"day two we get disconnect every 5 mins sometimes every 30 seconds\"\n    Mechanics Found: None\n    Analysis: This snippet mentions connection issues, which is outside the scope of the analysis. According to the List Of No Inclusion, this should not be considered as Playing By Appointment.\n    Dark Conditions: [1] withering: No\n\nText Snippet: \"ruining fun and this game is unplayable\"\n    Mechanics Found: None\n    Analysis: This snippet does not mention a specific schedule or time constraint related to the Dark Game Design Pattern. It seems more related to frustration with the game's performance.\n    Dark Conditions: [1] withering: No\n\nText Snippet: \"amazon is doing his job great first lost ark then new world now time for throne liberty to kill\"\n    Mechanics Found: none\n    Analysis: This snippet doesn't seem directly related to Playing By Appointment, as it mentions the developer (Amazon) and previous games.\n    Dark Conditions: [1] withering: No"
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "text_snippet": "I do not like the lack of looting gear for gear progression.",
+        "mechanics found": "none",
+        "analysis": "This sentence mentions a specific mechanic that could be related to the Dark Game Design Pattern: Playing By Appointment. The player expresses dissatisfaction with the lack of looting gear for gear progression, which suggests that the game's progression system may not be providing the expected reward or experience.",
+        "dark conditions": [
+          {
+            "[1] withering": "No",
+            "Explanation": "The text snippet does not mention a specific time frame or schedule (withering) that is typically associated with the Dark Game Design Pattern: Playing By Appointment. The player's dissatisfaction with the lack of looting gear is more focused on the mechanic itself, rather than a timing issue."
+          }
+        ]
+      }
+    ],
+    "scratchbook": "I have received the game review and the instructions on how to analyze it.\n\nHere's my initial analysis:\n\n**Scratchpad**\n\n* **Text Snippet**: \"Its a pretty game runs great on my system. I do not like the lack of looting gear for gear progression.\"\n    Mechanics Found: none\n    Analysis: This snippet doesn't mention any mechanics directly, but it mentions that the player doesn't like the lack of looting gear for gear progression. This could be related to a mechanic, but without more context.\n* **Text Snippet**: \"The game felt stale and unrewarding.\"\n    Mechanics Found: none\n    Analysis: Similar to the previous snippet, this one doesn't mention any mechanics directly. It's more about the player's subjective experience.\n\nI will continue analyzing the review, paying attention to any mentions of mechanics that might be related to the Dark Game Design Pattern: Playing By Appointment.\n\n**Dark Conditions**\n\n* [1] Withering\n* No clear indication if withering is present or not\n\nLet me know when I can proceed with the analysis."
+  }
+]

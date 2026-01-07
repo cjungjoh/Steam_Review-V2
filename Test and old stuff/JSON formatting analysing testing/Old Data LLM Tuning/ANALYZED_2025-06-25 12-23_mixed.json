@@ -1,0 +1,255 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "This pattern matches because the player spent an excessive amount of time playing the game (over 100 hours) and mentions that it is still 'junk'.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.",
+        "explanation": "This pattern matches because the player spent another significant amount of time playing the game (over 140 hours) and mentions that it is still 'junk'.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 180+ hours Complete junk of a game.",
+        "explanation": "This pattern matches because the player spent an excessive amount of time playing the game (over 180 hours) and describes it as 'complete junk'.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 200+ hours meh.",
+        "explanation": "This pattern matches because the player spent another significant amount of time playing the game (over 200 hours) and mentions that it is 'meh'. This implies frustration with the grind.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+        "explanation": "This pattern matches because the player spent an excessive amount of time playing the game (over 240 hours) and mentions that the dungeon system is 'terrible'.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.",
+        "explanation": "This pattern matches because the player spent an excessive amount of time playing the game (over some hours) and mentions that the party system is 'breaking'.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 10/22 - 240+ Hours later Game has melted my mind. IT is a P2W game.",
+        "explanation": "This pattern does not match because the player mentions that they enjoy playing, but focuses on the grind being 'enjoyable' rather than complaining about it.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.",
+        "explanation": "This pattern does not match because the player focuses on blaming the servers rather than complaining about the grind.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game.",
+        "explanation": "This pattern does not match because the player mentions that they enjoy playing, but focuses on the grind being 'enjoyable' rather than complaining about it.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "This matches because grinding is repetitive and tedious task emphasizing time invested over skill",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "This matches because players are spending unnecessary time to extend the game's duration and exploit competitive nature",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "[b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review criticizes the combat system as feeling like a repetitive task, which is characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Still no fix about that",
+        "explanation": "The review mentions a lack of improvement or resolution to an issue, which aligns with the definition of Grinding as repetitive and tedious tasks without a sense of progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Exploiting competitive nature",
+        "text_snippet": "Everyone plays an AOE Class and burst the shit out of you, thats no mass pvp for me, thats just a group of 6 players spamming aoe to get a bunch of kills.",
+        "explanation": "The review criticizes the game's mechanics as favoring aggressive playstyles over competitive ones, aligning with the definition of exploiting the competitive nature of players.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "The player expresses frustration with having to repeat tasks due to the lack of transfer options, indicating they feel forced to continue playing due to the competitive nature of the server.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "server performance issues persist.",
+        "explanation": "The review mentions that the game experiences problems similar to those in other games, implying a need for excessive time spent by players to fix these issues.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "having played in Korea for over two months and waited patiently, it's frustrating to see that the outcome is still disappointing.",
+        "explanation": "The review criticizes players for spending a significant amount of time waiting and playing the game despite the issues.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "There is no explicit mention of grinding as a mechanic in the review, so no match can be made for this pattern.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "shit game shit combat",
+        "explanation": "This pattern matches because the review states that the combat is bad, and grinding (repetitive tasks) is often a part of MMORPGs like the game mentioned. The use of negative language such as 'shit' suggests that the reviewer's experience was frustrating.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Exploiting competitive nature",
+        "text_snippet": "",
+        "explanation": "This pattern does not match because there is no mention of the game exploiting players' competitiveness or causing them to spend more time playing to compete.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "under 5 hours u are lvl 50.... best mmp experince!",
+        "explanation": "This matches the definition of Grinding as a mechanic that emphasizes time invested over skill, causing players to spend repetitive and tedious tasks.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Even if the servers are fixed.  Class weapons are ok, but healing is terrible.",
+        "explanation": "This quote suggests that grinding due to a frustrating mechanic (healing) would lead players to spend more time in the game, extending its duration.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Not enough healers for content.",
+        "explanation": "This quote implies that grinding is necessary due to insufficient healers, leading players to spend more time in the game to complete content.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The first dungeon.  I've had my fair share of people, but running out of the black circle when the boss grips someone is annoying.",
+        "explanation": "This quote suggests that grinding (in this case, navigating a dungeon) leads to frustration and annoyance.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Theres no learning available with the first dungeon for people who aren't use to mmo mechanics.",
+        "explanation": "This quote implies that grinding (in this case, navigating a dungeon) is necessary due to lack of learning opportunities, leading players to spend more time in the game to learn.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This pattern matches because the reviewer mentions that the frequent disconnections are ruining their fun, implying that they feel forced to play more than necessary due to the game's instability.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Exploiting Competitive Nature",
+        "text_snippet": "",
+        "explanation": "This pattern does not directly match because there is no mention of players feeling pressured to spend more time in the game due to competition with others.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I could be wrong but I leveled to 10 or 12 I cant remember.",
+        "explanation": "The player mentions they spent time leveling up, implying that this time was not rewarding and felt tedious.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

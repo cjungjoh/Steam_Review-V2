@@ -1,0 +1,250 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player mentions that they've spent over 100 hours playing and still finds the game 'junk', implying a sense of tedium and repetition.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The player discusses the numerous hours they've spent playing and still finds the game to be 'junk', reinforcing the notion that grinding is present.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk",
+        "explanation": "The player expresses frustration with the game's mechanics, specifically mentioning their time investment and how it doesn't seem to be translating to a better experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "5/10",
+        "explanation": "The player mentions that the daily quests will 'get you owned in pvp', implying that spending time to complete these tasks is necessary for success, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The player states that completing daily quests is necessary to avoid being 'owned' in PvP, implying a requirement to play at specific times to make progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "explanation": "This quote implies that the game's combat system is repetitive and tedious, making it grindy.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "No direct match found. However, the review does mention a limitation to progress due to a specific time constraint (",
+        "state.": "which could be interpreted as a",
+        "times.": "indicator\": \"arguable"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The loot drop for newer T2 items is so low...then archboss weapons -> Really op.",
+        "explanation": "The player feels that spending time on grinding to obtain new items is excessive and not rewarding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline.",
+        "explanation": "The repetition of this action is unnecessary and might be considered grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I had a bunch of toxic lying hypocritic friends, and im glad i threw them down the sink.",
+        "explanation": "The player feels that they spent too much time dealing with their toxic friends.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "This quote matches Grinding as it implies a repetitive and tedious task that emphasizes the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "Amazon has all EA players locked to the server with no transfer options.",
+        "explanation": "This quote matches Playing by Appointment as it implies that attending a specific time is required to make progress in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "it's frustrating to see that the outcome is still disappointing.",
+        "explanation": "This sentence implies that players were spending time playing the game, and their frustration with the disappointing experience suggests they invested a lot of time into it.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "shit game shit combat, i dont need another lost ark korean mmo published by amazon, TY",
+        "explanation": "The player is expressing frustration with the game's combat and implies that they are being forced to spend time in the game due to its poor design.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "And Guys...  under 5 hours u are lvl 50.... best mmp experince! :D",
+        "explanation": "This snippet suggests that grinding is a core mechanic of the game, where players can reach level 50 in under 5 hours.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D",
+        "explanation": "This snippet implies that the game's design encourages players to spend more time playing by rewarding them with new gear.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "NEW package?????? 6000 lucen vs 1000? ",
+        "explanation": "This snippet implies that the game requires players to log in at specific times to access new content or participate in events.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Login loops and disconnects over 40 times in 6 hours of game play.",
+        "explanation": "The review mentions multiple login attempts, which could be seen as a repetitive task emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "This will be the downfall of the game. Not enough healers for content.",
+        "explanation": "The reviewer states that the lack of healers is a problem, implying that players need to spend time in the game to compensate, which aligns with the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This matches the Grinding pattern because the player's experience is being made worse by the game mechanics, causing them to spend more time playing despite the frustration.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "No direct quote matches this pattern because there are no specific times or dates defined in the review that would affect gameplay progress.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Its much like Tanaris (or wahtever the wow knockoff is). I could be wrong but I leveled to 10 or 12 I cant remember.",
+        "explanation": "This matches because it implies that the game's design encourages repetitive play, as the reviewer mentions leveling up without remembering how they did so.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

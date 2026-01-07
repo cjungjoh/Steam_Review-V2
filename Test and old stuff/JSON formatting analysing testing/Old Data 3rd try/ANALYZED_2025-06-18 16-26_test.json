@@ -1,0 +1,93 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "The review implies that players are forced to spend time playing the game in order to get their money's worth, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The reviewer mentions that they have played the game for over 100 hours and are still not satisfied, indicating a repetitive and tedious experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fourth Edit: 10/19 - 200+ hours meh.",
+        "explanation": "The reviewer mentions that they have played for over 200 hours, which further reinforces the grinding aspect of the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+        "explanation": "The reviewer mentions that they have played for over 240 hours and are frustrated with the dungeon system, which suggests a grinding experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play.",
+        "explanation": "The reviewer mentions that they have played for over 800 hours and are still enjoying the game, indicating a grinding experience where players must invest significant time to make progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review implies that the player has spent time playing the game without making progress, possibly as a result of grinding, and feels forced into continuing despite not having fun or feeling satisfied with their progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The review mentions a daily quest system where players are forced to perform repetitive tasks every day, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "The review mentions that players are forced to repeat the same actions over and over again to gain experience levels, which is a key aspect of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "same shit as bdo kinda feels like a mobile game",
+        "explanation": "The review implies that the game's mechanics feel repetitive and grindy, with players forced to repeat actions over and over again.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "explanation": "This pattern matches because the review mentions that the combat system feels like a step backward and is comparable to an older game, suggesting that players may need to repeat certain actions (such as killing enemies) multiple times to progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "[b]This is the gameâs most significant drawback, and unfortunately, I cannot recommend it in its current state. If the developers can modernize the combatâperhaps by making it more action-oriented or providing players with greater control over their attacks and abilitiesâ[b]Throne and Liberty[/b] could truly stand out in a crowded genre. Until then, it feels like a beautiful world with a missed opportunity at its core.",
+        "explanation": "This pattern matches because the review implies that the game's limitations (specifically, the outdated combat mechanics) force players to play according to the developer's schedule rather than their personal desires, which is a characteristic of the 'Playing By Appointment' dark pattern.",
+        "indicator": "debatable"
+      }
+    ]
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review does not contain any information about grinding.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "The review does not contain any information about the game requiring specific times or dates to make progress. In fact, it mentions that players can't get a refund if they don't buy early access.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer mentions that they have spent a significant amount of time playing the game, indicating that the repetitive gameplay mechanics are likely grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no explicit mention of this pattern in the review. The game's schedule and expectations seem to be player-defined, rather than forced by the game itself.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "<Review_ID>",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review mentions that players will lose progress in a game (in this case, consuming consumable items) if they don't play the game for a certain amount of time, which is a characteristic of Grinding."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions daily quests, which suggests a repetitive task that the player needs to perform regularly, fitting the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no direct mention of the game requiring players to play at specific times to make progress in this review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Unfortunately, the gameâs current state makes it a chore to play, with a grinding system that feels like a never-ending cycle of repetition.",
+        "explanation": "The review implies that the game's mechanics can be tedious and repetitive, which aligns with the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

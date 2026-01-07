@@ -1,0 +1,414 @@
+[
+  {
+    "id": "176390322",
+    "matches": []
+  },
+  {
+    "id": "176160281",
+    "matches": [
+      {
+        "quote": "The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List] (1 Time extension: Applies - best loot acquired by doing this tasks over and over) as well as exploiting players for competitive purposes (2 Exploit Competitive: Applies - Loot is mandatory for PvP).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Crafting is terribly boring and tedious, one of the main value points for many players.",
+        "analysis": "This quote implies that crafting is repetitive and time-consuming, which can be considered Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.",
+        "analysis": "This quote suggests that farming is a repetitive and time-consuming task with diminishing returns, implying Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The Bot problem is up front and center, and it's tough not to feel that this may be a feature than bug of the eco-system.",
+        "analysis": "The Bot problem implies exploitation for competitive purposes (2 Exploit Competitive).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "With the farming process taking so long, players may begin to feel obligated to resort to bots to remain competitive, which in turn provides a much greater market for third-party sellers and just ruins the whole purpose of playing the game.",
+        "analysis": "This quote implies that the game encourages exploitation for competitive purposes (2 Exploit Competitive).",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "177975908",
+    "matches": []
+  },
+  {
+    "id": "176077375",
+    "matches": []
+  },
+  {
+    "id": "175986620",
+    "matches": []
+  },
+  {
+    "id": "184977526",
+    "matches": []
+  },
+  {
+    "id": "187349195",
+    "matches": []
+  },
+  {
+    "id": "177118535",
+    "matches": []
+  },
+  {
+    "id": "175976574",
+    "matches": []
+  },
+  {
+    "id": "176073206",
+    "matches": []
+  },
+  {
+    "id": "179238636",
+    "matches": []
+  },
+  {
+    "id": "177656884",
+    "matches": []
+  },
+  {
+    "id": "182745214",
+    "matches": []
+  },
+  {
+    "id": "176461940",
+    "matches": []
+  },
+  {
+    "id": "176225067",
+    "matches": []
+  },
+  {
+    "id": "176057486",
+    "matches": []
+  },
+  {
+    "id": "176305792",
+    "matches": []
+  },
+  {
+    "id": "176948130",
+    "matches": []
+  },
+  {
+    "id": "188838960",
+    "matches": []
+  },
+  {
+    "id": "176196818",
+    "matches": [
+      {
+        "quote": "Playing as a healer in this game sucks, plain and simple.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Co-Op Dungeons (with an emphasis on healing).",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Your less of a 'healer' and more of a 'stopgap'.",
+        "analysis": "This statement implies that the game's design makes healers less desirable than other roles, which aligns with the Pattern Explanation.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "...1 shield is a single target, the other is a single target \"Oh fuck, dont die\" shield that increases ur healing strength to them for a few seconds...",
+        "analysis": "This part of the quote highlights the limited options and repetitive nature of healing spells, which fits with the Pattern Explanation.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "...the problem is, if your support players aren't having fun/don't feel like their 'class' is fleshed out, nobody will play support...",
+        "analysis": "This quote implies that the game's design encourages competitive pressure and rewards players who participate in PvP over those who don't, which aligns with [Dark Conditions] 2 Exploit Competitive.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Flesh out the healing class. give us more options to heal and sustain our party...",
+        "analysis": "This quote suggests that the game's design makes healers feel underutilized or unimpactful, which aligns with [Dark Conditions] 2 Exploit Competitive.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Lean INTO the holy trinity, remove other class abilities for self sustain, give healers more tools...",
+        "analysis": "This quote explicitly emphasizes the exploitation of players who participate in PvP as a means to keep them engaged, which aligns with [Dark Conditions] 2 Exploit Competitive.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Im tired of these games thinking of healers as an after thought, rather than its own unique system to incorporate as an integral part of the game.",
+        "analysis": "This quote implies that the game's design neglects the healing class and treats them as secondary, which aligns with [Dark Conditions] 2 Exploit Competitive.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "As a healer main, i cannot recommend.",
+        "analysis": "The conclusion of the review directly addresses the issues mentioned earlier, implying that Grinding (as described in this context) is present and problematic.",
+        "conclusion": "Present"
+      }
+    ]
+  },
+  {
+    "id": "176920000",
+    "matches": [
+      {
+        "quote": "Is this game worth playing... why not, Its Free!",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Most of the bashing about the game is comical.. and is absolutely nick picking.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I have played thousands of hours in all the MMORPG's that have ever come out over the past 25 years, starting with Asheron's Call.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "This game is by far not a bad game and very acceptable as it is.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The game is very (PVE) player Friendly.. most of the areas are PVE and you can just wait for the right times to do areas or events in peace that are in conflict, the PVP events are Zerg fests but can be very fun even for PVE players seeing you don't drop loot or take durability damage.",
+        "analysis": "This quote mentions repetitive tasks (PVE) and competition (PVP), which might imply Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The one thing this game is amazing at, is how this huge open world never has any load screens with fluid transfer from quest cut screens to the real world, even teleport is instant without load screens, even the mass groups of players on the screen at once doing events has next to no server lag.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The story and quests are very well done and most are voice acted with cut scenes, I think most of bad reviews on this topic had skipped all the story to speed level.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The progression to lvl gear and skills are well done and in-depth, and are very flexible to your play style.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The dungeons and bosses are very well done and not just tank and spank.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "There are events all day long that are like competitive sports to compete in.",
+        "analysis": "This quote implies competition and potentially Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The P2W topic is a very opinion based subject, with the Auction house being cash shop only currency that you can earn with selling in game loot items on the auction house.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "There are no cash shop only P2W items lock behind a paywall.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I am not one to leave reviews but I think this game deserves more praise and has been a very enjoying experience so far.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "176580079",
+    "matches": []
+  },
+  {
+    "id": "176513878",
+    "matches": []
+  },
+  {
+    "id": "177443407",
+    "matches": []
+  },
+  {
+    "id": "190071844",
+    "matches": [
+      {
+        "quote": "the game is designed to push players toward spending money rather than actually playing.",
+        "analysis": "This quote mentions the dark condition [1] Time extension, as it implies that time invested by players is emphasized over skill.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Lockouts — which limit how much content you can enjoy each day or week — are one of the most glaring issues. It’s frustrating to hit a wall after a few hours of play, knowing that if you want to progress further or access certain features, you’ll need to wait for reset timers or, worse, pay to skip the wait.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List], specifically Co-Op Dungeons (with a nuanced application of Time Extension).",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "the game takes it a step too far by offering powerful in-game advantages behind paywalls. From pay-to-skip timers to buying the best gear, it becomes clear that the game is more interested in your wallet than your time.",
+        "analysis": "This quote mentions the dark condition [2] Exploit competitive, as it implies that players are exploited for spending money.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Instead of designing engaging content that rewards skill, strategy, and time invested, the game constantly pushes players into a cycle of either paying to skip tedious elements or being locked out of progress.",
+        "analysis": "This quote implies that the main part of the quote fits [Pattern Explanation] at least arguably, as it describes repetitive tasks (tedious elements) and emphasizes time spent in the game.",
+        "conclusion": "Present"
+      }
+    ]
+  },
+  {
+    "id": "176159442",
+    "matches": []
+  },
+  {
+    "id": "175832114",
+    "matches": []
+  },
+  {
+    "id": "176179863",
+    "matches": []
+  },
+  {
+    "id": "177456117",
+    "matches": []
+  },
+  {
+    "id": "176292343",
+    "matches": []
+  },
+  {
+    "id": "176530180",
+    "matches": []
+  },
+  {
+    "id": "176514692",
+    "matches": []
+  },
+  {
+    "id": "187899134",
+    "matches": []
+  },
+  {
+    "id": "176329899",
+    "matches": [
+      {
+        "quote": "Resources are rare and there's 400 mechanics to keep track of.",
+        "analysis": "This quote mentions a high number of mechanics, which could be related to Grinding. It implies that players must navigate through multiple options and potentially spend time doing so.",
+        "conclusion": "Arguably Present"
+      },
+      {
+        "quote": "To be fair, I switched weapon sets 3 or 4 times. Pick something and stick with it is my best advice.",
+        "analysis": "This quote suggests that the game might encourage Grinding due to the large number of mechanics and potential benefits from switching between them.",
+        "conclusion": "Arguably Present"
+      }
+    ]
+  },
+  {
+    "id": "179812188",
+    "matches": [
+      {
+        "quote": "\"Mehh\" (Translation: Average rating)",
+        "analysis": "Although this is a rating and not a direct quote from the game review itself, it implies that the game's mechanics might be somewhat average or neutral.",
+        "conclusion": "Arguably present"
+      },
+      {
+        "quote": "Just don't",
+        "analysis": "Similar to quote 5, this statement implies that the game might have some problematic aspects without providing further explanation. This could potentially be associated with Grinding if we assume it is implied in the review but still needs confirmation.",
+        "conclusion": "Arguably present"
+      },
+      {
+        "quote": "Too much grind",
+        "analysis": "The direct quote of \"Too much grind\" clearly indicates that Grinding might be problematic in this game.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "You‘ll need a second life for grinding",
+        "analysis": "This statement directly references Grinding and implies that it is a challenging or time-consuming aspect of the game, which fits [Mechanic List]. Additionally, the mention of Grinding as an activity that can be time-consuming suggests that [Dark Conditions] might apply.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Too much grind",
+        "analysis": "This repeated mention of \"grind\" and the associated criticism implies that Grinding could be an issue with this game.",
+        "conclusion": "Arguably present"
+      }
+    ]
+  },
+  {
+    "id": "179253376",
+    "matches": []
+  },
+  {
+    "id": "176068948",
+    "matches": []
+  },
+  {
+    "id": "176786992",
+    "matches": []
+  },
+  {
+    "id": "177552389",
+    "matches": []
+  },
+  {
+    "id": "189663194",
+    "matches": []
+  },
+  {
+    "id": "175982635",
+    "matches": []
+  },
+  {
+    "id": "176066364",
+    "matches": []
+  },
+  {
+    "id": "192451336",
+    "matches": [
+      {
+        "quote": "but they will let a buggy npc spam its voice lines for weeks on end.",
+        "analysis": "This quote mentions an issue that is not part of the [List Of No Inclusion] and fits [Pattern Explanation], as it implies that players are forced to spend time on repetitive tasks.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Many of the bigger guilds are taking loot from players that don't know any better",
+        "analysis": "This quote mentions an issue that is not part of the [List Of No Inclusion] and fits [Pattern Explanation], as it implies that players are forced to spend time on repetitive tasks.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "and gearing up friends or selling the gear to whales that don't know any better.",
+        "analysis": "This quote mentions an issue that is not part of the [List Of No Inclusion] and fits [Pattern Explanation], as it implies that players are forced to spend time on repetitive tasks.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Play for the fun and then quit when you feel like spending $ because ITS A WASTE",
+        "analysis": "This quote mentions an issue that is not part of the [List Of No Inclusion] and fits [Pattern Explanation], as it implies that players are forced to spend time on repetitive tasks.",
+        "conclusion": "Present"
+      }
+    ]
+  },
+  {
+    "id": "175964453",
+    "matches": []
+  },
+  {
+    "id": "175835624",
+    "matches": []
+  },
+  {
+    "id": "176252770",
+    "matches": []
+  },
+  {
+    "id": "191872243",
+    "matches": []
+  },
+  {
+    "id": "185933005",
+    "matches": []
+  },
+  {
+    "id": "178699830",
+    "matches": []
+  },
+  {
+    "id": "194233301",
+    "matches": []
+  }
+]

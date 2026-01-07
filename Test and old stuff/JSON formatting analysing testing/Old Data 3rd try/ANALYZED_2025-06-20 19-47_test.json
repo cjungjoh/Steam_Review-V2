@@ -1,0 +1,98 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "This quote matches because it implies that buying early access would result in players spending more time than necessary, which is a characteristic of the Grinding pattern.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "This pattern does not appear in the review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The text implies that grinding is repetitive and tedious, as it takes a long time to not have any change in the player's experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "180+ hours Complete junk of a game.",
+        "explanation": "This text snippet implies that the game is too grindy, as it takes hundreds of hours to still not have any progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+        "explanation": "This text snippet implies that grinding can be frustrating and demotivating, as it leads to negative experiences like being expelled from a party.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "There is no direct quote from the review that supports this match. The game does not have a specific requirement for players to play at certain times or dates.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The player is forced to spend time on repetitive tasks (not getting past the tutorial) without a clear reward or skill gain, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "This pattern is present because the player feels forced to spend time on daily quests to avoid being 'owned' in PvP, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This pattern is present because the player mentions grinding, which implies repetitive tasks for the sake of progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch",
+        "explanation": "This pattern is present because the player feels forced to play at specific times (i.e., when finding a healer) in order to make progress in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The reviewer mentions that the combat mechanics feel outdated and tedious, as if players are forced to repeat the same actions over and over to gain experience levels."
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

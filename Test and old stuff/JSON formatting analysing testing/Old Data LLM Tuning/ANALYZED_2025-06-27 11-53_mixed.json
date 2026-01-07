@@ -1,0 +1,135 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer mentions they spent a large amount of time playing the game, implying that the repetitive nature of gameplay was frustrating and not enjoyable.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "This quote matches the pattern because it describes a repetitive task (daily quests) that is emphasized over skill and is necessary to progress in PvP.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "explanation": "This matches because the review describes repetitive and tedious tasks (outdated combat mechanics) that a player must complete to succeed, which is characteristic of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The loot drop for newer T2 items is so low... then archboss weapons -> Really op.",
+        "explanation": "This quote matches because it describes a repetitive and tedious task (loot dropping) that emphasizes the time invested over skill, which are general criteria of grinding. Additionally, it also implies that players need to spend time to extend the game's duration (through collecting low drop rate items) by exploiting their competitive nature.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "While mages and crossbow users can one shot you. Whats the point here?... The PvP - Yes sure, you can allocate all your stats.",
+        "explanation": "This quote matches because it describes another repetitive and tedious task (PvP) that emphasizes the time invested over skill, which are general criteria of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "There is no point at all. The PvP - Yes sure, you can allocate all your stats.",
+        "explanation": "This quote matches because it describes a situation where players are forced to spend time on repetitive tasks (PvP) that don't provide any significant benefits or rewards, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "No, I don't want to. I don't have the time to grind the game like I've already done.",
+        "explanation": "This quote matches because grinding is a repetitive and tedious task that requires time investment, implying that players needlessly spend time just to extend the game's duration.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The newly added items have been given different names, which makes the process of building character setups even more confusing.",
+        "explanation": "This quote matches because it describes a repetitive and tedious task that is required to progress in the game (building character setups) without any apparent skill requirement.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... shit game shit combat, i dont need another lost ark korean mmo published by amazon, TY",
+        "explanation": "The review mentions 'daily quests' which are repetitive and boring tasks that a player must complete to succeed in PvP.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... under 5 hours u are lvl 50.... best mmp experince! :D ... log  in do some fishing,contract,3 dungeon and thats it :D",
+        "explanation": "This quote matches the pattern because it highlights repetitive tasks (fishing, contract, 3 dungeons) that a player must complete to achieve progress in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I'm honestly not looking forward to global launch.",
+        "explanation": "This quote implies that the reviewer will continue playing the game due to its repetitive nature, suggesting that grinding is a mechanic that encourages prolonged gameplay.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This quote matches the pattern because it describes a repetitive task (disconnecting) that players must do repeatedly to progress in the game, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... I do not like the lack of looting gear for gear progression.",
+        "explanation": "This quote matches the pattern because it describes a repetitive and tedious task (looting gear) that is emphasized over skill, which are general criteria of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

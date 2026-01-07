@@ -1,0 +1,62 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "it wont let you refund",
+        "explanation": "Players were expecting a certain time commitment, but the game didn't allow them to refund, wasting their time"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player expected a different outcome after investing 100+ hours, which did not match their expectations."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The player feels they have wasted their time playing the game for 180+ hours, which is at odds with their initial expectations."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "240+ hours - Dungeon system is actually terrible...",
+        "explanation": "The player expected a different outcome after investing 240+ hours, but the experience was not as enjoyable as they thought it would be, which is at odds with their initial expectations."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "800+ Hours later Game has melted my mind.",
+        "explanation": "The player feels that 800+ hours of playing the game have had a negative impact on their experience, which is at odds with their initial expectations."
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "even if you dont get past the tutorial.",
+        "explanation": "Players expected to be able to refund consumable items, but actual time required is significantly higher than expected, making players feel like they wasted their time."
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "It’s evident that a significant amount of care and effort has been invested in making the game world feel both immersive and approachable for newcomers.",
+        "explanation": "The player's expectations of the time commitment necessary to successfully play the game are not significantly at odds with the actual time required, but it seems like the game is designed to be engaging, which can lead to players feeling they 'wasted their time' if they don't find the gameplay enjoyable."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "This is the game’s most significant drawback, and unfortunately, I cannot recommend it in its current state.",
+        "explanation": "The player's expectations of the time commitment necessary to successfully play the game are significantly at odds with the actual time required (i.e., the time spent playing the game is not justified by the experience)."
+      }
+    ]
+  }
+]

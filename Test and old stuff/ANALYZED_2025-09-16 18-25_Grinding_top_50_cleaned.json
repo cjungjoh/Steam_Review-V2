@@ -1,0 +1,1023 @@
+[
+  {
+    "id": "176390322",
+    "matches": [
+      {
+        "quote": "WHY ARE YOU MAKING IT SO LOOT IS DPS BASED.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Time Extension and Exploit Competetive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT",
+        "analysis": "The quote implies that a repetitive and tedious task is being forced upon the player to acquire necessary loot for PvP. This fits [Pattern Explanation]: Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "None relevant.",
+        "analysis": "None",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "None relevant.",
+        "analysis": "None",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "None relevant.",
+        "analysis": "None",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## How to Analyze:\nFor your analysis lets think step by step:\n1. Check if the quote is **not** about topics of [List Of No Inclusion]\n2. Check if the quote clearly mentions a mechanic of [Mechanic List]\n3. Check if the main part of the quote fits [Pattern Explanation] at least arguably or is implied.\n4. Check if [Dark Conditions] apply\n5. Check if all previous analysis-steps are positive. If not, don't include the quote in your answer and analyse the next one\n6. Describe your thoughts about Grinding in the quote\n7. Based on the previous step, form your conclusion if Grinding is present, arguably present, or not present\n8. Re-Evaluate your analysis and conclusion to check if you are correct\n\n## Answer Format\nOnly use the following format for your answer and do not change it.\nAdd no additional flavor text or explanations.\n- Write down your analysis for each quote as follows:\n  Quote: \"<insert direct quote from the review>\"\n  Analysis: \"<your reasoning here>\"\n  Conclusion: \"<present | arguably present | not present>\"\n\n## Game Review\nGood game. Only complaint is: WHY ARE YOU MAKING IT SO LOOT IS DPS BASED. HEALERS/TANKS CAN NEVER GET ANY LOOT BECAUSE THEY CAN'T OUT DPS THE DPS CLASSES!!! Did you fall on your head when you made that system up?! FIX IT! \nQuote: \"WHY ARE YOU MAKING IT SO LOOT IS DPS BASED.\"\nAnalysis: The quote clearly mentions a mechanic of [Mechanic List]: Time Extension and Exploit Competetive.\nConclusion: arguably present\n\nAdded complaint after much frustration (1 day after review): WHY DO I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT (only an uncommon rarity cooking ingredient, btw) TO LVL COOKING, ARE YOU OUT OF YOUR MINDS?! \nQuote: \"I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT\"\nAnalysis: The quote implies that a repetitive and tedious task is being forced upon the player to acquire necessary loot for PvP. This fits [Pattern Explanation]: Grinding.\nConclusion: present\n\nEdit: Amazon said there is a bug with Lucents (premium paid currency). If you bought Lucents and it shows 0 Lucents (like me), they say they will fix it. I lost 2800+ bought Lucents, so I hope I get them back and FULL COMPENSATION for not being able to use what I bought. Anyways, don't buy anything until they fix this. \nQuote: None relevant.\nAnalysis: None\nConclusion: not present\n\nEdit 2: My Lucents are back, but the shop can potentially still be buggy. I don't recommend purchasing until they announce a permanent fix to this issue and hecc, if I was a healer/tank main, I wouldn't even spend on this game until they fix the drop system.\nQuote: None relevant.\nAnalysis: None\nConclusion: not present\n\nLike I said, it's a good game, but those issues can't be ignored and are honestly pathetic to see.\nQuote: None relevant.\nAnalysis: None\nConclusion: not present"
+  },
+  {
+    "id": "176160281",
+    "matches": [
+      {
+        "quote": "The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's mechanics can lead to a situation where players spend more time playing due to the need for progress.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.",
+        "analysis": "This quote mentions a repetitive and tedious task, which could fit the Pattern Explanation of Grinding. It also implies that this mechanic is designed to encourage spending.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The Bot problem is up front and center, and it's tough not to feel that this may be a feature than bug of the eco-system.",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's design might lead players to use bots, which could fit the Pattern Explanation of Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "At its most stripped down, Throne and Liberty is a very brazen cash grab that only pays lip service to the IDEA of being an MMORPG.",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's design is monetarily aggressive, which could fit the Pattern Explanation of Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "With the farming process taking so long, players may begin to feel obligated to resort to bots to remain competitive, which in turn provides a much greater market for third-party sellers.",
+        "analysis": "This quote implies that the game's design might lead players to use bots to remain competitive, which could fit the Pattern Explanation of Grinding.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's mechanics can lead to a situation where players spend more time playing due to the need for progress.\nConclusion: not present\n\n## [Game Review]\nQuote: \"You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.\"\nAnalysis: This quote mentions a repetitive and tedious task, which could fit the Pattern Explanation of Grinding. It also implies that this mechanic is designed to encourage spending.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"The Bot problem is up front and center, and it's tough not to feel that this may be a feature than bug of the eco-system.\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's design might lead players to use bots, which could fit the Pattern Explanation of Grinding.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"At its most stripped down, Throne and Liberty is a very brazen cash grab that only pays lip service to the IDEA of being an MMORPG.\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game's design is monetarily aggressive, which could fit the Pattern Explanation of Grinding.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"With the farming process taking so long, players may begin to feel obligated to resort to bots to remain competitive, which in turn provides a much greater market for third-party sellers.\"\nAnalysis: This quote implies that the game's design might lead players to use bots to remain competitive, which could fit the Pattern Explanation of Grinding.\nConclusion: arguably present"
+  },
+  {
+    "id": "177975908",
+    "matches": [
+      {
+        "quote": "I’ve spent real money and hundreds of hours in this game, only to get banned for something I didn’t even do.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "If you’re going to ban me, at least give me back the money I spent on this game!",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I contacted Steam support, and after investigating, they confirmed that I was hacked and even issued a refund.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"I’ve spent real money and hundreds of hours in this game, only to get banned for something I didn’t even do.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nClearly mentions a mechanic of Co-Op Dungeons (Dailies, Daily Quests).\nMain part of the quote fits Grinding as repetitive and tedious task that a player must complete to avoid a negative consequence.\nDark Conditions [1] Time Extension apply: the game encourages players to spend more time playing to maintain their progress.\nConclusion: present\n\n## [Game Review]\nQuote: \"If you’re going to ban me, at least give me back the money I spent on this game!\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nClearly mentions a mechanic of Co-Op Dungeons (Dailies, Daily Quests).\nMain part of the quote fits Grinding as repetitive and tedious task that a player must complete to avoid a negative consequence.\nDark Conditions [2] Exploit Competetive apply: the game exploits players' competitiveness to make them spend more time playing to achieve certain goals.\nConclusion: present\n\n## [Game Review]\nQuote: \"I contacted Steam support, and after investigating, they confirmed that I was hacked and even issued a refund.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nNot clearly mentioned as part of Grinding mechanism.\nConclusion: not present"
+  },
+  {
+    "id": "176077375",
+    "matches": [
+      {
+        "quote": "F2P is 100% viable",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List], specifically grinding, as it mentions getting around 1200 Lucent by grinding items and listing extracts on the AH. The main part of the quote implies that grinding is necessary to achieve progress in the game.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You will always get progress towards your gear, it's just reliant on luck and time spent",
+        "analysis": "The quote fits [Pattern Explanation] as it implies that grinding is a necessary aspect of progression in the game. However, the Dark Conditions do not apply as there is no exploitation of competitiveness or extension of gameplay duration.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The swiping for power aspect of this game is very prevalent",
+        "analysis": "The quote mentions grinding as it implies that players must spend time and effort to acquire powerful traits. However, the Dark Conditions do not apply as there is no clear exploitation of competitiveness or extension of gameplay duration.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "grinded hours equating to a visible reward path",
+        "analysis": "The quote clearly mentions grinding as it implies that players must spend time to achieve progress in the game. However, the Dark Conditions do not apply as there is no clear exploitation of competitiveness or extension of gameplay duration.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "No item booming, no loss of upgrade levels",
+        "analysis": "The quote does not clearly mention grinding or fit [Pattern Explanation]. There are no indications that the game exploits players' competitiveness to encourage them to spend more time playing.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"F2P is 100% viable\"\nAnalysis: The quote clearly mentions a mechanic of [Mechanic List], specifically grinding, as it mentions getting around 1200 Lucent by grinding items and listing extracts on the AH. The main part of the quote implies that grinding is necessary to achieve progress in the game.\nConclusion: present\n\n## [Game Review]\nQuote: \"You will always get progress towards your gear, it's just reliant on luck and time spent\"\nAnalysis: The quote fits [Pattern Explanation] as it implies that grinding is a necessary aspect of progression in the game. However, the Dark Conditions do not apply as there is no exploitation of competitiveness or extension of gameplay duration.\nConclusion: present\n\n## [Game Review]\nQuote: \"The swiping for power aspect of this game is very prevalent\"\nAnalysis: The quote mentions grinding as it implies that players must spend time and effort to acquire powerful traits. However, the Dark Conditions do not apply as there is no clear exploitation of competitiveness or extension of gameplay duration.\nConclusion: present\n\n## [Game Review]\nQuote: \"grinded hours equating to a visible reward path\"\nAnalysis: The quote clearly mentions grinding as it implies that players must spend time to achieve progress in the game. However, the Dark Conditions do not apply as there is no clear exploitation of competitiveness or extension of gameplay duration.\nConclusion: present\n\n## [Game Review]\nQuote: \"No item booming, no loss of upgrade levels\"\nAnalysis: The quote does not clearly mention grinding or fit [Pattern Explanation]. There are no indications that the game exploits players' competitiveness to encourage them to spend more time playing.\nConclusion: not present"
+  },
+  {
+    "id": "175986620",
+    "matches": [
+      {
+        "quote": "i hate the drip feeder system.",
+        "analysis": "This quote is not about topics of [List Of No Inclusion] because it's a complaint about a game mechanic rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "maybe do some contracts or a open world dungeon, limited amount per day.",
+        "analysis": "This quote is not about topics of [List Of No Inclusion] because it's a comment on the game mechanics rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Everything in the game is on this time-gated type system.",
+        "analysis": "This quote is not about topics of [List Of No Inclusion] because it's a comment on the game mechanics rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"i hate the drip feeder system.\"\nAnalysis: This quote is not about topics of [List Of No Inclusion] because it's a complaint about a game mechanic rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.\nMechanic List Mechanic: Drip Feeder System, Open World Dungeon, Contracts\nPattern Explanation Grinding is implied as the quote discusses the limitations of getting loot in the game.\nDark Conditions [1] Time Extension: The drip feeder system requires players to spend more time playing to get limited opportunities to participate, which can be frustrating.\nConclusion: present\n\nQuote: \"maybe do some contracts or a open world dungeon, limited amount per day.\"\nAnalysis: This quote is not about topics of [List Of No Inclusion] because it's a comment on the game mechanics rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.\nMechanic List Mechanic: Contracts, Open World Dungeon\nPattern Explanation Grinding is implied as the quote discusses the limitations of getting loot in the game.\nDark Conditions [1] Time Extension: The limited amount per day suggests that players need to spend more time playing to get sufficient opportunities to participate.\nConclusion: present\n\nQuote: \"Everything in the game is on this time-gated type system.\"\nAnalysis: This quote is not about topics of [List Of No Inclusion] because it's a comment on the game mechanics rather than a refund, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.\nPattern Explanation Grinding is implied as the quote discusses the time-gated nature of various game elements.\nConclusion: arguably present"
+  },
+  {
+    "id": "184977526",
+    "matches": [],
+    "raw_answers": "- massive amount of abandoned servers killed by obnoxious losers\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present\n\n- a very unwelcoming and openly toxic community, if you haven't been playing since the start like most of us then there is absolutely zero reason to even try now as you will be kicked from almost every random group and never be able to join a top guild\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present\n\n- \"rich get richer\" sums up basically everything in this game, if you aren't part of the \"rich\" you only exist to be eaten and stepped on until eventually everyone gets tired of it and quits\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where wealth disparity is inevitable.\n    Conclusion: arguably present\n\n- in game market requires you to use lucent (paid currency) to use, this sounds awesome at first when you consider you can simply play the game to earn lucent but with continuous bad design choices and rampant botting, the market has been fucked to unrecoverable levels and it is nearly impossible to make any sort of meaningful profit as a weaker f2p player\n    Analysis: Quote clearly mentions a mechanic of [Mechanic List], namely \"market\" and \"lucent\".\n    Conclusion: present\n\n- time gated content because you need \"tokens\" to do anything, but soon you realize all of the content that you're spending these tokens for give worthless rewards anyways due to the market crash and only exists to keep you enslaved with its daily/weekly system\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that time gated content creates an environment where players feel trapped.\n    Conclusion: arguably present\n\n- game intensely caters to NEETs that play 24/7 to get anywhere on the rankings, seriously don't even try to get a meaningful place on the ladder if you're a normal functioning member of society\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design rewards excessive playtime.\n    Conclusion: arguably present\n\n- no meaningful content for someone not in a massive guild and devs have clearly stated and shown that they want to push the idea of massive guilds and alliances as the focus for their content\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where small guilds are insignificant.\n    Conclusion: arguably present\n\n- meaningful progress at end game is insanely tedious without spending if you are not in the top alliance of your server, good luck even trying to get an archboss weapon without swiping if you aren't in the top alliance monopolizing the server drops each week\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where spending is necessary for progress.\n    Conclusion: arguably present\n\n- unironically uses evasion as a base defensive stat in pvp, yes you will miss 80% of your hits on someone geared against your damage type and it's about as fun as you can imagine\n    Analysis: Quote clearly mentions a mechanic of [Mechanic List], namely \"pvp\" and \"damage type\".\n    Conclusion: present\n\n- crowd control can last anywhere from 2 seconds to over 10 if it gets stacked on you\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present\n\n- item that provides your global cleanse is NOT free and does not do much regarding diminishing returns\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where items are less effective.\n    Conclusion: arguably present\n\n- no matter how much money or time you put into your character, you will always lose to certain players, not because of skill but because that's how the game works\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where skill is less relevant.\n    Conclusion: arguably present\n\n- pvp ends up being massive zergfests that the devs get a massive boner thinking about because sure, 100v100 on paper sounds cool but in practice it just ends up being a complete shitshow\n    Analysis: Quote clearly mentions a mechanic of [Mechanic List], namely \"pvp\".\n    Conclusion: present\n\n- it all only gets worse because this game hands down has the worst targeting system in the world, the result is large scale is completely unplayable and is why people rely on simply spamming long range aoes without even trying to think about who they're hitting\n    Analysis: Main part of quote fits [Pattern Explanation] arguably, as it implies that the game design creates an environment where mechanics are flawed.\n    Conclusion: arguably present\n\n- almost every patch is disastrous and breaks something, as expected when they rely on indians to bug fix for them\n    Analysis: Quote clearly mentions a mechanic of [Mechanic List], namely \"patch\".\n    Conclusion: present\n\n- some of the ugliest cosmetics ever, at this point it has to be intentional sabotage considering they could simply have had copied other games or followed popular tropes, it's uncanny how bad some of them are considering it's a korean game\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present\n\n- no matter how much money or time you put into your character, you will always lose to certain players, not because of skill but because that's how the game works\n    Analysis: Same as above.\n    Conclusion: arguably present\n\n- f2p + pvp = latinos everywhere\n    Analysis: Quote clearly mentions a mechanic of [Mechanic List], namely \"f2p\" and \"pvp\".\n    Conclusion: present\n\n- there is simply no excuse for a game to be so bad with how much gaming has come along as a whole\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present\n\n- never trust NCSOFT or amazon to respect your time and intelligence\n    Analysis: Not about topics of [List Of No Inclusion]\n    Conclusion: present"
+  },
+  {
+    "id": "187349195",
+    "matches": [],
+    "raw_answers": "Quote: \"The amount of FOMO is insane. The amount of chores. You need to do your 10 contracts a day, your three one star dungeons, your two two star dungeons, go to world bosses, do the bi hourly events, do night time pvp, do your weekly pvp arena wins, burn your abyssal tokens, do your rune dungeons, etc etc\"\n\nAnalysis: The quote mentions repetitive tasks such as doing 10 contracts a day, 3 one-star dungeons, and 2 two-star dungeons. These tasks are part of the game's mechanics.\n\nConclusion: present"
+  },
+  {
+    "id": "177118535",
+    "matches": [
+      {
+        "quote": "Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.",
+        "analysis": "The quote mentions a daily requirement for buying certain items, which suggests a mechanic that encourages players to spend time playing the game. Analysis fits [Pattern Explanation] at least arguably.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Wanna do a world boss... too bad that's on a timer.",
+        "analysis": "The quote implies that the timer forces players to play in a way that they might not have chosen, which could be seen as an example of [Dark Conditions] [1] Time Extension.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Wanna do a dungeon? Too bad, better make sure you have dimensional tokens to spin for loot or else it's a complete waste of time.",
+        "analysis": "The quote suggests that the game has created a system where players must spend time acquiring tokens in order to access certain content. Analysis fits [Pattern Explanation] at least arguably.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Also better do contracts because you haven't for the past couple days and they are stacking up.",
+        "analysis": "The quote implies that the game's contract system encourages players to play regularly, even if it means spending time on tasks that might not be enjoyable. Analysis fits [Pattern Explanation] at least arguably.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Better check you're open world dungeon contract tokens cuz those have been building up, better go run that and spend them before they cap out and are wasted.",
+        "analysis": "The quote suggests that the game's system is designed to encourage players to spend time playing in order to avoid wasting resources. Analysis fits [Pattern Explanation] at least arguably.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "SOOOOOO MANY TIMERS TELLING ME WHAT TO DO AND WHEN!",
+        "analysis": "The quote implies that the game has created a system where it is constantly telling the player what to do and when, which could be seen as an example of [Dark Conditions] [2] Exploit Competetive.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Why can't a game just let me log in and think 'hmmm... what do I WANT TO DO?' And then go do that... and be rewarded for doing what the player wants to do.",
+        "analysis": "The quote suggests that the game's design is too restrictive, limiting players' ability to play freely. Analysis does not fit [Pattern Explanation] at least arguably.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.\"\nAnalysis: The quote mentions a daily requirement for buying certain items, which suggests a mechanic that encourages players to spend time playing the game. Analysis fits [Pattern Explanation] at least arguably.\nConclusion: present\n\nQuote: \"Wanna do a world boss... too bad that's on a timer.\"\nAnalysis: The quote implies that the timer forces players to play in a way that they might not have chosen, which could be seen as an example of [Dark Conditions] [1] Time Extension.\nConclusion: present\n\nQuote: \"Wanna do a dungeon? Too bad, better make sure you have dimensional tokens to spin for loot or else it's a complete waste of time.\"\nAnalysis: The quote suggests that the game has created a system where players must spend time acquiring tokens in order to access certain content. Analysis fits [Pattern Explanation] at least arguably.\nConclusion: present\n\nQuote: \"Also better do contracts because you haven't for the past couple days and they are stacking up.\"\nAnalysis: The quote implies that the game's contract system encourages players to play regularly, even if it means spending time on tasks that might not be enjoyable. Analysis fits [Pattern Explanation] at least arguably.\nConclusion: present\n\nQuote: \"Better check you're open world dungeon contract tokens cuz those have been building up, better go run that and spend them before they cap out and are wasted.\"\nAnalysis: The quote suggests that the game's system is designed to encourage players to spend time playing in order to avoid wasting resources. Analysis fits [Pattern Explanation] at least arguably.\nConclusion: present\n\nQuote: \"SOOOOOO MANY TIMERS TELLING ME WHAT TO DO AND WHEN!\"\nAnalysis: The quote implies that the game has created a system where it is constantly telling the player what to do and when, which could be seen as an example of [Dark Conditions] [2] Exploit Competetive.\nConclusion: present\n\nQuote: \"Why can't a game just let me log in and think 'hmmm... what do I WANT TO DO?' And then go do that... and be rewarded for doing what the player wants to do.\"\nAnalysis: The quote suggests that the game's design is too restrictive, limiting players' ability to play freely. Analysis does not fit [Pattern Explanation] at least arguably.\nConclusion: not present"
+  },
+  {
+    "id": "175976574",
+    "matches": [],
+    "raw_answers": "## [Game Review]\n\n### Quote 1:\nEdit: I don't care how far a company leans away from P2W. This is one of the least egregious P2W titles that has ever come out of Korea exclusively because its designed in a way where the Whales in the game are funneling currency into other players instead of a void.\n\n### Analysis:\nNot about topics of [List Of No Inclusion]\nClearly mentions a mechanic of [Mechanic List]: Funnelling currency into other players\nMain part of the quote fits [Pattern Explanation] arguably: The game has a monetization scheme that prioritizes time invested over player skill\n[Dark Conditions] apply: 2. Exploit Competitive\n\n### Conclusion:\narguably present\n\n### Quote 2:\nBut I will NEVER recommend a game built on p2w philosophies until said philosophies are completely and utterly extracted from it.\n\n### Analysis:\nNot about topics of [List Of No Inclusion]\nClearly mentions a mechanic of [Mechanic List]: Pay-to-Win (P2W) philosophies\nMain part of the quote fits [Pattern Explanation] arguably: The game has P2W mechanics that prioritize time invested over player skill\n[Dark Conditions] apply: 1. Time Extension and 2. Exploit Competitive\n\n### Conclusion:\narguably present\n\n### Quote 3:\nThe Battle pass on its own throws its purchasers over a MONTH of a F2P players daily limit for resource farming, just for doing everything you'd be doing anyway.\n\n### Analysis:\nNot about topics of [List Of No Inclusion]\nClearly mentions a mechanic of [Mechanic List]: Daily limits and Battle Pass\nMain part of the quote fits [Pattern Explanation] arguably: The game has mechanics that funnel players into spending money\n[Dark Conditions] apply: 1. Time Extension\n\n### Conclusion:\narguably present\n\n### Quote 4:\nRemoving ANY of their monetization mechanics would DIRECTLY improve the game in every single instance.\n\n### Analysis:\nNot about topics of [List Of No Inclusion]\nClearly mentions a mechanic of [Mechanic List]: Monetization mechanics\nMain part of the quote fits [Pattern Explanation] arguably: The game has P2W mechanics that prioritize time invested over player skill\n[Dark Conditions] apply: 1. Time Extension and 2. Exploit Competitive\n\n### Conclusion:\narguably present\n\n### Quote 5:\nThe ONLY reason these mechanics exists are to drive people to giving them money. Not to make the game fun or improve the experience.\n\n### Analysis:\nNot about topics of [List Of No Inclusion]\nClearly mentions a mechanic of [Mechanic List]: Monetization mechanics\nMain part of the quote fits [Pattern Explanation] arguably: The game has P2W mechanics that prioritize time invested over player skill\n[Dark Conditions] apply: 1. Time Extension and 2. Exploit Competitive\n\n### Conclusion:\narguably present"
+  },
+  {
+    "id": "176073206",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nit is actually obscene how pay to win this is\nif it's an item in the game, you can get it with real money. you can get the best gear with real money. you can enhance your abilities with money. attaining the highest mount speeds requires money.\n\nAnalysis: Quote does not clearly mention a mechanic of [Mechanic List]. However, it mentions \"pay to win\", which implies that players have access to items or abilities through real money.\n\nConclusion: not present\n\n## [Game Review]\nand before you go 'lol its free to play tho' it's only free to play until you get to endgame, where you realize that the best content involves non-avoidable open world pvp against massive guild alliances full of top-geared players. when the game forces you to pvp, and has pay to win, it doesn't matter that it's free. it's bad.\n\nAnalysis: Quote does not clearly mention a mechanic of [Mechanic List]. However, it implies that the game encourages or pressures players into PvP with \"non-avoidable open world pvp\" which can be seen as forcing the player to spend time on grinding.\n\nConclusion: arguably present"
+  },
+  {
+    "id": "179238636",
+    "matches": [],
+    "raw_answers": "## [Game Review]\n- Quote:\n \nAnalysis: The quote does not clearly mention a mechanic of [Mechanic List] and is not about Grinding as it does not mention repetitive or tedious tasks.\n\nConclusion: Not present\n\n## [Game Review]\n- Quote:\n\"AGS is a ridiculous company, its not the first game and it will not be the last one...\"\n\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List] and is not about Grinding as it does not mention repetitive or tedious tasks.\n\nConclusion: Not present\n\n## [Game Review]\n- Quote:\n\"speaking of stuck inside players ... once in PvP, you have a physical block from players, like you cant move  through them.\"\n\nAnalysis: This quote clearly mentions a mechanic of [Mechanic List], specifically \"Co-Op Dungeons\" with the Dark Condition [2] Exploit Competitive applying.\n\nConclusion: Arguably present\n\n## [Game Review]\n- Quote:\n\"The main defensive stat is evasion (for now as later in the game other stats will be slightly better). Literally a dice roll if you die or not.\"\n\nAnalysis: This quote clearly mentions a mechanic of [Mechanic List], specifically \"Resistance Contracts\" with the Dark Condition [2] Exploit Competitive applying.\n\nConclusion: Arguably present\n\n## [Game Review]\n- Quote:\n\"While this is not a new system, this is, in my opinion, a lazy design. Putting a system or random dodge that can save your life or kill you depending on how lucky you are should never be something in a MMORPG...\"\n\nAnalysis: This quote clearly mentions a mechanic of [Mechanic List], specifically \"Field Bosses\" with the Dark Condition [2] Exploit Competitive applying.\n\nConclusion: Arguably present\n\n## [Game Review]\n- Quote:\n\"Literally a dice roll if you die or not. While this is not a new system, this is, in my opinion, a lazy design.\"\n\nAnalysis: This quote clearly mentions a mechanic of [Mechanic List], specifically \"Resistance Contracts\" with the Dark Condition [2] Exploit Competitive applying.\n\nConclusion: Arguably present\n\n## [Game Review]\n- Quote:\n\"Whaling is a huge part. While this is true that you can play and be in the top 10 or even 5 guilds without spending any money, this is still extremely bad to play against someone that just swiped more than you in arena since there is no balancing around CP (power level).\"\n\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List] and is not about Grinding as it does not mention repetitive or tedious tasks.\n\nConclusion: Not present\n\n## [Game Review]\n- Quote:\n\"Castle siege is a mess. While the idea is fun, having the whole server fighting each others to try to take the castle while the dominating guild can just wait and sip some cocktails inside the castle and keep their lead is ridiculous.\"\n\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List] and is not about Grinding as it does not mention repetitive or tedious tasks.\n\nConclusion: Not present\n\n## [Game Review]\n- Quote:\n\"Overall I like the game, I really do ... but it feels so bad to play it with all these server issues and human exploitation.\"\n\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List] and is not about Grinding as it does not mention repetitive or tedious tasks.\n\nConclusion: Not present"
+  },
+  {
+    "id": "177656884",
+    "matches": [
+      {
+        "quote": "The game is now becoming just what other mobile games are.",
+        "analysis": "The context provided mentions that Grinding often means being similar to other mobile games, but this quote's meaning can be unclear, making it arguable if Grinding applies.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "... gearing up presents several horizontal alternatives, as opposed to the 'item level go up' approach.",
+        "analysis": "This mechanic clearly mentions a gear system with randomization and crafting. Checking if [Mechanic List] matches this mechanism.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"The game is now becoming just what other mobile games are.\"\nAnalysis: The context provided mentions that Grinding often means being similar to other mobile games, but this quote's meaning can be unclear, making it arguable if Grinding applies.\nConclusion: arguably present\n\nQuote: \"... gearing up presents several horizontal alternatives, as opposed to the 'item level go up' approach.\"\nAnalysis: This mechanic clearly mentions a gear system with randomization and crafting. Checking if [Mechanic List] matches this mechanism.\n[Mechanic List] has:\n- Alias: Open World Dungeons\n- Dark Conditions Apply:\n  - [1] Time Extension: Applies - Random Loot Chance\n  - [2] Exploit Competetive: Applies - Loot is mandatory for PvP\n\nAnalysis: This mechanic seems to match the [Mechanic List].\nConclusion: present"
+  },
+  {
+    "id": "182745214",
+    "matches": [
+      {
+        "quote": "This is a very well done money grab.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": ""
+      },
+      {
+        "quote": "It uses the mechanics in the game to drive you toward purchasing ingame items with real money",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": ""
+      },
+      {
+        "quote": "Unless you join a big alliance you won't have access to all aspects of the game.",
+        "analysis": "Not about topics of [List Of No Inclusion]",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## Analysis for each quote\n### Quote: \"This is a very well done money grab.\"\nAnalysis: Not about topics of [List Of No Inclusion]\nMechanic List not mentioned\nPattern Explanation: Grinding implied\nDark Conditions: None apply\n\nConclusion: not present\n\n### Quote: \"It uses the mechanics in the game to drive you toward purchasing ingame items with real money\"\nAnalysis: Not about topics of [List Of No Inclusion]\nMechanic List mentioned (Grinding implied)\nPattern Explanation: Grinding explained\nDark Conditions: [1] Time Extension and [2] Exploit Competitive apply\n\nConclusion: present\n\n### Quote: \"Unless you join a big alliance you won't have access to all aspects of the game.\"\nAnalysis: Not about topics of [List Of No Inclusion]\nMechanic List not mentioned\nPattern Explanation: Grinding implied\nDark Conditions: None apply\n\nConclusion: not present"
+  },
+  {
+    "id": "176461940",
+    "matches": [],
+    "raw_answers": "Quote: \"the game is like a inbred baby of lost ark and new world,typical average asian rpg with 92 currencies , i personally thank amazon for destroying the genre back to back 3 times\"\n\nAnalysis: This quote does not discuss any mechanics or topics that match [List Of No Inclusion]. The reviewer's tone suggests they are criticizing the game and the genre, but this is not a direct description of a mechanic.\n\nConclusion: not present\n\nQuote: None\n\nSince all analysis steps were negative, I did not find any quotes that meet the criteria for Grinding. Therefore, I do not have a positive conclusion to provide."
+  },
+  {
+    "id": "176225067",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nQuote: \"Well, a lesser, deformed version that's a mashup of competing Korean and American ideals, anyway.\"\n\nAnalysis: Not about topics of [List Of No Inclusion]\n\nQuote: \"...try it out now before this one billionth tab target WoW iteration ends up going the way of the Dodo like all its predecessors...\"\n\nAnalysis: Not about topics of [List Of No Inclusion]\n\nQuote: \"Go into Settings -> Gameplay -> Controls Make sure to checkmark the following: ... Toggle Aimed Skills\"\n\nAnalysis: Clearly mentions a mechanic of [Mechanic List]: Taedal's Tower Contracts (Toggle Aimed Skills is related to this mechanic)\n\nConclusion: present\n\n## [Game Review]\nQuote: \"Go into Gameplay -> Target Auto Target Nearest Enemy when Attacking without a Target\"\n\nAnalysis: Clearly mentions a mechanic of [Mechanic List]: Co-Op Dungeons (Auto Target Nearest Enemy when Attacking without a Target is related to this mechanic)\n\nConclusion: present\n\n## [Game Review]\nQuote: \"...helpful on your wrists\"\n\nAnalysis: Not about topics of [List Of No Inclusion]\n\nQuote: \"Go into Gameplay -> Controls Make sure to checkmark the following: ... Toggle Charge Skills\"\n\nAnalysis: Clearly mentions a mechanic of [Mechanic List]: Taedal's Tower Contracts (Toggle Charge Skills is related to this mechanic)\n\nConclusion: arguably present"
+  },
+  {
+    "id": "176057486",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nGrinding is not mentioned.\n\n## Analysis\nQuote: \"The game wasn't designed to pull folks in to play a fun game, and then spend money on that fun game, it's designed for people to spend money on the game to have fun.\"\n\nAnalysis: Not about topics of List Of No Inclusion. Mechanics are not clearly mentioned. Main part of the quote fits Pattern Explanation as it implies Grinding is present. [Dark Conditions] apply.\n\n## Conclusion\nnot present\n\n## Analysis\nQuote: \"Want to change a name, appearance, or something else?  Costs money.\"\n\nAnalysis: Not about topics of List Of No Inclusion. Mechanics are not clearly mentioned. Main part of the quote fits Pattern Explanation as it implies Grinding is present. [Dark Conditions] apply.\n\n## Conclusion\nnot present\n\n## Analysis\nQuote: \"Want to place 1st in a world event?  Pay for the best gear.\"\n\nAnalysis: Not about topics of List Of No Inclusion. Mechanics are not clearly mentioned. Main part of the quote fits Pattern Explanation as it implies Grinding is present. [Dark Conditions] apply.\n\n## Conclusion\nnot present\n\n## Analysis\nQuote: \"Want the best guild?  Everyone better pay money for it.\"\n\nAnalysis: Not about topics of List Of No Inclusion. Mechanics are not clearly mentioned. Main part of the quote fits Pattern Explanation as it implies Grinding is present. [Dark Conditions] apply.\n\n## Conclusion\nnot present"
+  },
+  {
+    "id": "176305792",
+    "matches": [],
+    "raw_answers": "## [Game Review]\n\nQuote: \"The problem is the lack of...soul? There's no sense of exploration or feeling of 'adventure'. You'll never stumble upon a side quest or a treasure chest or a surprise puzzle because they're already listed for you to target farm. The story is shallow and uninteresting with no environmental storytelling or memorable characters.\"\n\nAnalysis: \nList Of No Inclusion: excluded, as the quote does not mention refunds.\nMechanic List: \"Target Farming\", which is mentioned in the [Mechanic List] as a mechanic.\nPattern Explanation: Grinding, as it emphasizes repetitive tasks to achieve goals.\nDark Conditions:\n- [1] Time Extension: The game design encourages players to spend more time playing to farm and target specific rewards.\n- [2] Exploit Competetive: The game takes advantage of players' competitiveness by making them compete for better gear through grinding.\n\nConclusion: present\n\nQuote: \"Itemization is boring. You'll never find that one cool weapon or helmet from defeating a boss or doing a quest due to the nature of the game's design philosophy.\"\n\nAnalysis:\nList Of No Inclusion: excluded, as the quote does not mention refunds.\nMechanic List: Not directly mentioned, but similar to Target Farming, which is present in the list.\nPattern Explanation: Grinding, as it emphasizes repetitive tasks to achieve goals.\nDark Conditions:\n- [1] Time Extension: The game design encourages players to spend more time playing to farm and target specific rewards.\n- [2] Exploit Competetive: The game takes advantage of players' competitiveness by making them compete for better gear through grinding.\n\nConclusion: present\n\nQuote: \"The leveling system. Skills and items are upgraded with increments of evermore rare or expensive materials.\"\n\nAnalysis:\nList Of No Inclusion: excluded, as the quote does not mention refunds.\nMechanic List: Not directly mentioned, but similar to Target Farming and itemization, which are present in the list.\nPattern Explanation: Grinding, as it emphasizes repetitive tasks to achieve goals.\nDark Conditions:\n- [1] Time Extension: The game design encourages players to spend more time playing to farm and target specific rewards.\n- [2] Exploit Competitive: The game takes advantage of players' competitiveness by making them compete for better gear through grinding.\n\nConclusion: present\n\nQuote: \"This isn't a time friendly game. It's a matter of grinding for 1000 hours or buying something in a second with actual money.\"\n\nAnalysis:\nList Of No Inclusion: excluded, as the quote does not mention refunds.\nMechanic List: Not directly mentioned, but similar to Target Farming and itemization, which are present in the list.\nPattern Explanation: Grinding, as it emphasizes repetitive tasks to achieve goals.\nDark Conditions:\n- [1] Time Extension: The game design encourages players to spend more time playing to farm and target specific rewards.\n- [2] Exploit Competitive: The game takes advantage of players' competitiveness by making them compete for better gear through grinding.\n\nConclusion: present"
+  },
+  {
+    "id": "176948130",
+    "matches": [
+      {
+        "quote": "Reaching endgame, the 'fun' disappeared and you get what other MMO's have, DAILIES.",
+        "analysis": "This quote implies the presence of a repetitive task, specifically daily quests.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Using up open world dungeon tokens, and attending world boss events(some of which are pvp contested).",
+        "analysis": "This quote mentions the use of tokens and participating in world boss events, indicating a structured system that players need to participate in.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "PvP is hot garbage in this game. Gear+Build > Skills, doesn't matter how good you are at your class, if you aren't playing meta builds with the best and maxed out gear, you aren't beating others who are meta and have better gear.",
+        "analysis": "This quote implies that players need to constantly progress and upgrade their gear to be competitive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "You can use your daily contracts for things like parchment or crafting stones instead of weapon/armor growth stones, since you can buy those materials with real money...",
+        "analysis": "This quote highlights the use of daily contracts as a means to acquire items more efficiently through purchasing them with real money.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "To all the P2W deniers, this is a PvP game with PvE content, and unless you as someone who doesn't spend money can beat a 3100 CP player with video proof - you're in denial.",
+        "analysis": "This quote emphasizes that players need to invest money to have a chance at competing.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## Game Review Analysis\n\n\n## [List Of No Inclusion]\n \n## Mechanic List\n- Time Extension: Applies - Random Loot Chance\n- Exploit Competetive: Applies - Loot is mandatory for PvP\n- Time Extension: Applies - mandatory for best loot so player has to do other tasks to aquire them\n- Exploit Competetive: Applies - Loot is mandatory for PvP and only with tokens\n- Time Extension: Applies - best loot aquired by doing this tasks over and over\n- Exploit Competitive: Applies - Loot is mandatory for PvP and progression\n- Time Extension: Arguably Applies - multiple runs needed but task is not boring per se\n- Exploit Competitive: Applies - Loot is mandatory for PvP\n\n## Pattern Explanation \nGrinding refers to repetitive and tedious game mechanics that prioritize time invested over player skill.\n\n## Dark Conditions\n\n[1] Time extension: If game mechanics are implemented in such a way that players needlessly spend time just to extend the game's duration.\n[2] Exploit competitive: Exploiting the competitive nature of players so that they spend more time in the game in order to compete.\n\n\nQuote: \"Reaching endgame, the 'fun' disappeared and you get what other MMO's have, DAILIES.\"\nAnalysis: This quote implies the presence of a repetitive task, specifically daily quests.\nConclusion: arguably present\n\nQuote: \"Using up open world dungeon tokens, and attending world boss events(some of which are pvp contested).\"\nAnalysis: This quote mentions the use of tokens and participating in world boss events, indicating a structured system that players need to participate in.\nConclusion: arguably present\n\n\nQuote: \"PvP is hot garbage in this game. Gear+Build > Skills, doesn't matter how good you are at your class, if you aren't playing meta builds with the best and maxed out gear, you aren't beating others who are meta and have better gear.\"\nAnalysis: This quote implies that players need to constantly progress and upgrade their gear to be competitive.\nConclusion: arguably present\n\nQuote: \"You can use your daily contracts for things like parchment or crafting stones instead of weapon/armor growth stones, since you can buy those materials with real money...\"\nAnalysis: This quote highlights the use of daily contracts as a means to acquire items more efficiently through purchasing them with real money.\nConclusion: arguably present\n\n\nQuote: \"To all the P2W deniers, this is a PvP game with PvE content, and unless you as someone who doesn't spend money can beat a 3100 CP player with video proof - you're in denial.\"\nAnalysis: This quote emphasizes that players need to invest money to have a chance at competing.\nConclusion: arguably present"
+  },
+  {
+    "id": "188838960",
+    "matches": [
+      {
+        "quote": "All you do is grind the same 5 dungeons forever, and do the same daily quests, that's it.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List], specifically Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes the repetitive nature of the game mechanics.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The headstart and organization prior to release gave them firm control over everything early, and they made sure nobody could get the rewards that they didn't even need.",
+        "analysis": "The quote implies [Dark Conditions] [1] Time Extension as the players were forced to spend more time playing to acquire necessary rewards.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The community was complete dogsheet. Worst community of any MMO I've played.",
+        "analysis": "This quote does not clearly mention a mechanic or fit [Pattern Explanation], and it is outside the scope of [List Of No Inclusion].",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## Analysis for Quote 1\nQuote: \"All you do is grind the same 5 dungeons forever, and do the same daily quests, that's it.\"\nAnalysis: The quote clearly mentions a mechanic of [Mechanic List], specifically Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes the repetitive nature of the game mechanics.\nConclusion: present\n\n## Analysis for Quote 2\nQuote: \"The headstart and organization prior to release gave them firm control over everything early, and they made sure nobody could get the rewards that they didn't even need.\"\nAnalysis: The quote implies [Dark Conditions] [1] Time Extension as the players were forced to spend more time playing to acquire necessary rewards.\nConclusion: present\n\n## Analysis for Quote 3\nQuote: \"The community was complete dogsheet. Worst community of any MMO I've played.\"\nAnalysis: This quote does not clearly mention a mechanic or fit [Pattern Explanation], and it is outside the scope of [List Of No Inclusion].\nConclusion: not present"
+  },
+  {
+    "id": "176196818",
+    "matches": [],
+    "raw_answers": "## Game Review Analysis\n### Analysis for Quote 1:\nQuote: \"Playing as a healer in this game sucks, plain and simple.\"\nAnalysis: This quote mentions playing as a healer but does not clearly mention a mechanic of [Mechanic List].\nConclusion: Not Present\n\n### Analysis for Quote 2:\nQuote: \"Your less of a 'healer' and more of a 'stopgap'. \"\nAnalysis: This quote mentions the type of role healer is in, but it's unclear if it implies Grinding as a pattern.\nConclusion: Arguably Present\n\n### Analysis for Quote 3:\nQuote: \"You have 2 healing spells, and two shields. 1 is a single target, low impact 'swift' heal, the other is an AOE with a little bit of more impact.\"\nAnalysis: This quote clearly mentions mechanics (healing spells and shields) but does not explicitly imply Grinding.\nConclusion: Not Present\n\n### Analysis for Quote 4:\nQuote: \"the writing on the wall, it looks like group content will need a healer. The problem is, if your support players aren't having fun/don't feel like their 'class' is fleshed out, nobody will play support, and group content (if healing is needed) will die.\"\nAnalysis: This quote implies that the game may require more time investment from healers to meet group content needs but does not explicitly mention Grinding.\nConclusion: Arguably Present\n\n### Analysis for Quote 5:\nQuote: \"In other MMO's, you heal and weave in some DMG, in this, u do DMG and weave in some healing.\"\nAnalysis: This quote implies that the game mechanics are out of balance or unusual compared to other games but does not explicitly mention Grinding.\nConclusion: Not Present\n\n### Analysis for Quote 6:\nQuote: \"Flesh out the healing class. give us more options to heal and sustain our party and for the love of god, stop making single player 'MMO's'. pick one, either single player OR MMO, not both.\"\nAnalysis: This quote mentions needing more tools or options for the healer but does not explicitly imply Grinding.\nConclusion: Not Present\n\n### Analysis for Quote 7:\nQuote: \"Lean INTO the holy trinity, remove other class abilities for self sustain, give healers more tools, and allow healers to actually be NEEDED and WANTED and for them to actually have an IMPACT.\"\nAnalysis: This quote implies a desire for more emphasis on healer role but does not explicitly mention Grinding.\nConclusion: Not Present\n\n### Analysis for Quote 8:\nQuote: \"Im tired of these games thinking of healers as an after thought, rather than its own unique system to incorporate as an integral part of the game.\"\nAnalysis: This quote mentions a negative feeling towards the game's handling of healers but does not explicitly imply Grinding.\nConclusion: Not Present\n\n### Analysis for Quote 9:\nQuote: \"As a healer main, i cannot recommend.\"\nAnalysis: This quote is a recommendation and does not contain any language about Grinding.\nConclusion: Not Present"
+  },
+  {
+    "id": "176920000",
+    "matches": [
+      {
+        "quote": "\"Is this game worth playing... why not, Its Free!",
+        "analysis": "No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "\"The progression to lvl gear and skills are well done and in-depth, and are very flexible to your play style.",
+        "analysis": "No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding or any of the Dark Conditions ([1] Time Extension or [2] Exploit Competitive).",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "\"There are events all day long that are like competitive sports to compete in.",
+        "analysis": "No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding or any of the Dark Conditions ([1] Time Extension or [2] Exploit Competitive).",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "Quote: \"Is this game worth playing... why not, Its Free! \nMost of the bashing about the game is comical.. and is absolutely nick picking. I have played thousands of hours in all the MMORPG's that have ever come out over the past 25 years, starting with Asheron's Call. \nThis game is by far not a bad game and very acceptable as it is.\nThis game is very well designed and absolutely beautiful.\nThe game is very (PVE) player Friendly.. most of the areas are PVE and you can just wait for the right times to do areas or events in peace that are in conflict, the PVP events are Zerg fests but can be very fun even for PVE players seeing you don't drop loot or take durability damage.\nThe one thing this game is amazing at, is how this huge open world never has any load screens with fluid transfer from quest cut screens to the real world, even teleport is instant without load screens, even the mass groups of players on the screen at once doing events has next to no server lag.\"\nAnalysis: No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding.\nConclusion: not present\n\nQuote: \"The progression to lvl gear and skills are well done and in-depth, and are very flexible to your play style.\nThe dungeons and bosses are very well done and not just tank and spank.\"\nAnalysis: No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding or any of the Dark Conditions ([1] Time Extension or [2] Exploit Competitive).\nConclusion: not present\n\nQuote: \"There are events all day long that are like competitive sports to compete in.\nThe P2W topic is a very opinion based subject, with the Auction house being cash shop only currency that you can earn with selling in game loot items on the auction house.\"\nAnalysis: No direct mention of a mechanic from [Mechanic List]. The quote does not clearly discuss Grinding or any of the Dark Conditions ([1] Time Extension or [2] Exploit Competitive).\nConclusion: not present"
+  },
+  {
+    "id": "176580079",
+    "matches": [
+      {
+        "quote": "The environments are typical MMO fields with different ground colors, and the user interface is bland.",
+        "analysis": "This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's environments and user interface, which do not fit any listed mechanics. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "Want to change your skills or switch weapons? You either need to pay real money or spend dozens of hours grinding just to alter a single skill.",
+        "analysis": "This quote mentions grinding but seems to be about the consequences of it rather than a mechanic itself. Grinding is not present in this quote, but Dark Condition [2] Exploit Competitive might be applied. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "The auction house, for instance, only allows real-money transactions. Found a cool staff you want to give to your healer friend? Sorry, no direct trading allowed.",
+        "analysis": "This quote describes the auction house's mechanics and does not seem to fit [Pattern Explanation] or any listed mechanism directly. However, it implies Grinding due to its restrictive design. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "To upgrade anything, you need rarer and more expensive materials, and there’s no simple 'respec' option.",
+        "analysis": "This quote describes a mechanic of [Mechanic List], specifically the leveling system and item upgrades. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "If you plan on playing as a healer or support class, prepare for disappointment.",
+        "analysis": "This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's class restrictions, which do not fit any listed mechanisms. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "The game uses a player damage-based drop system, meaning healers often get little to no gear drops.",
+        "analysis": "This quote describes a mechanic of [Mechanic List], specifically the gear and class restrictions. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "One of the most disappointing aspects is the lack of co-op for main quests.",
+        "analysis": "This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes a game feature that does not fit any listed mechanisms. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "World boss fights are a chaotic mess.",
+        "analysis": "This quote describes a mechanic of [Mechanic List], specifically the world boss fights. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "The endgame, I felt no real drive to continue.",
+        "analysis": "This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's endgame experience, which does not fit any listed mechanisms. However, it implies Grinding due to its lack of motivation. Conclusion: Not Present",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "If you enjoy endless grinding and don’t mind paying to progress, this might be the game for you.",
+        "analysis": "This quote directly mentions Grinding as a characteristic of the game. It fits [Pattern Explanation] and implies Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present",
+        "conclusion": "Present"
+      }
+    ],
+    "raw_answers": "Quote: \"The environments are typical MMO fields with different ground colors, and the user interface is bland.\"\nAnalysis: This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's environments and user interface, which do not fit any listed mechanics. Conclusion: Not Present\n\nQuote: \"Want to change your skills or switch weapons? You either need to pay real money or spend dozens of hours grinding just to alter a single skill.\"\nAnalysis: This quote mentions grinding but seems to be about the consequences of it rather than a mechanic itself. Grinding is not present in this quote, but Dark Condition [2] Exploit Competitive might be applied. Conclusion: Not Present\n\nQuote: \"The auction house, for instance, only allows real-money transactions. Found a cool staff you want to give to your healer friend? Sorry, no direct trading allowed.\"\nAnalysis: This quote describes the auction house's mechanics and does not seem to fit [Pattern Explanation] or any listed mechanism directly. However, it implies Grinding due to its restrictive design. Conclusion: Not Present\n\nQuote: \"To upgrade anything, you need rarer and more expensive materials, and there’s no simple 'respec' option.\"\nAnalysis: This quote describes a mechanic of [Mechanic List], specifically the leveling system and item upgrades. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present\n\nQuote: \"If you plan on playing as a healer or support class, prepare for disappointment.\"\nAnalysis: This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's class restrictions, which do not fit any listed mechanisms. Conclusion: Not Present\n\nQuote: \"The game uses a player damage-based drop system, meaning healers often get little to no gear drops.\"\nAnalysis: This quote describes a mechanic of [Mechanic List], specifically the gear and class restrictions. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present\n\nQuote: \"One of the most disappointing aspects is the lack of co-op for main quests.\"\nAnalysis: This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes a game feature that does not fit any listed mechanisms. Conclusion: Not Present\n\nQuote: \"World boss fights are a chaotic mess.\"\nAnalysis: This quote describes a mechanic of [Mechanic List], specifically the world boss fights. It fits [Pattern Explanation] as it emphasizes the time invested over player skill. Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present\n\nQuote: \"The endgame, I felt no real drive to continue.\"\nAnalysis: This quote does not seem to be about a specific mechanic of [Mechanic List]. It describes the game's endgame experience, which does not fit any listed mechanisms. However, it implies Grinding due to its lack of motivation. Conclusion: Not Present\n\nQuote: \"If you enjoy endless grinding and don’t mind paying to progress, this might be the game for you.\"\nAnalysis: This quote directly mentions Grinding as a characteristic of the game. It fits [Pattern Explanation] and implies Dark Conditions [1] Time Extension and [2] Exploit Competitive apply. Conclusion: Present"
+  },
+  {
+    "id": "176513878",
+    "matches": [
+      {
+        "quote": "PVE Player taking it slow, love all the explorations, codex, graphics",
+        "analysis": "PVE Player taking it slow, love all the explorations, codex, graphics",
+        "conclusion": ""
+      },
+      {
+        "quote": "but in the meantime I enjoy it a great deal.",
+        "analysis": "but in the meantime I enjoy it a great deal.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## [Game Review]\n\n- Analysis: \"PVE Player taking it slow, love all the explorations, codex, graphics\"\n  Quote: \"PVE Player taking it slow, love all the explorations, codex, graphics\"\n\n- Conclusion: not present\n\n- Analysis: \"but in the meantime I enjoy it a great deal.\"\n  Quote: \"but in the meantime I enjoy it a great deal.\"\n\n- Conclusion: not present"
+  },
+  {
+    "id": "177443407",
+    "matches": [
+      {
+        "quote": "guilds with players willing to pay for progression end up stronger than most guilds quickly",
+        "analysis": "This quote implies a mechanic of [Mechanic List] which is Resistance Contracts, as it mentions paying for progression. The main part of the quote fits [Pattern Explanation] as it describes a situation where players who are willing to spend more time and money (paying for progression) have an advantage over others.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "when new content releases and no one in the server can access it besides the pay to win players, it kills the game",
+        "analysis": "This quote implies the same mechanic of [Mechanic List] which is Resistance Contracts. The main part of the quote fits [Pattern Explanation] as it describes a situation where players who are willing to spend more time and money (paying for progression) have an advantage over others.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "the way alliances work in the game should be revised",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List]. However, upon closer inspection, it implies that the current alliance system allows pay-to-win guilds to dominate and gatekeep content from other players. This fits [Pattern Explanation] as it describes a situation where the design encourages players to spend more time and money (paying for progression) to achieve certain goals.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## Game Review Analysis\n\n\n Quote: guilds with players willing to pay for progression end up stronger than most guilds quickly\nAnalysis: This quote implies a mechanic of [Mechanic List] which is Resistance Contracts, as it mentions paying for progression. The main part of the quote fits [Pattern Explanation] as it describes a situation where players who are willing to spend more time and money (paying for progression) have an advantage over others.\nConclusion: arguably present\n\n\n Quote: when new content releases and no one in the server can access it besides the pay to win players, it kills the game\nAnalysis: This quote implies the same mechanic of [Mechanic List] which is Resistance Contracts. The main part of the quote fits [Pattern Explanation] as it describes a situation where players who are willing to spend more time and money (paying for progression) have an advantage over others.\nConclusion: arguably present\n\n\n Quote: the way alliances work in the game should be revised\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List]. However, upon closer inspection, it implies that the current alliance system allows pay-to-win guilds to dominate and gatekeep content from other players. This fits [Pattern Explanation] as it describes a situation where the design encourages players to spend more time and money (paying for progression) to achieve certain goals.\nConclusion: arguably present"
+  },
+  {
+    "id": "190071844",
+    "matches": [],
+    "raw_answers": "## [Game Review]\n**Throne and Liberty Review: A Great MMO Ruined by Lockouts and P2W Mechanics**\n\n\"Let’s start with the gameplay itself. On paper, Throne and Liberty offers a world full of adventure.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates.\n\nConclusion: present\n\n\"Lockouts — which limit how much content you can enjoy each day or week — are one of the most glaring issues.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates. Clearly mentions a mechanic: Lockouts.\n\nConclusion: present\n\n\"From pay-to-skip timers to buying the best gear, it becomes clear that the game is more interested in your wallet than your time.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates. Clearly mentions a mechanic: Pay-to-Skip Timers.\n\nConclusion: present\n\n\"The most disappointing aspect, however, is that Throne and Liberty feels less like a game and more like a service designed to extract money from players.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates. However, implies mechanics that could be considered Grinding: Time Extension (artificially inflates playtime and limits how much fun can be had in a session) and Exploit Competitive (encourages players to spend more time playing due to financial incentives).\n\nConclusion: arguably present\n\n\"The game constantly pushes players into a cycle of either paying to skip tedious elements or being locked out of progress.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates. However, implies mechanics that could be considered Grinding: Time Extension (artificially inflates playtime and limits how much fun can be had in a session) and Exploit Competitive (encourages players to spend more time playing due to financial incentives).\n\nConclusion: arguably present\n\n\"Sadly, it seems like the developers are more focused on monetizing the experience than delivering a quality, player-first MMORPG.\"\n\nAnalysis: Not about topics of [List Of No Inclusion], does not mention any refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates. However, implies mechanics that could be considered Grinding: Time Extension (artificially inflates playtime and limits how much fun can be had in a session) and Exploit Competitive (encourages players to spend more time playing due to financial incentives).\n\nConclusion: arguably present"
+  },
+  {
+    "id": "176159442",
+    "matches": [],
+    "raw_answers": "## Game Review Analysis\n\n\n## [List Of No Inclusion] Constraint Check:\nNo quotes related to refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.\n\n\n## Mechanic List Check:\nQuote: \"The open-world dungeons are the most beautiful in terms of design. I hope there will be many more to come.\"\n\nAnalysis: This quote clearly mentions a mechanic of Open-World Dungeons.\n\n\n## Pattern Explanation Check:\nGrinding is repetitive and tedious game mechanics that emphasize time invested over player skill. The mention of Open-World Dungeons might fit this pattern, as it implies exploration and repetition in completing content.\n\n\n## Dark Conditions Check:\n\n[1] Time Extension: Arguably Applies - While the quote doesn't explicitly state a need to spend more time, it mentions \"partly very exhausting\" which could imply a need for extended play sessions.\n\n\n[2] Exploit Competitive: Not Applicable - There's no mention of competitive aspects or mechanics that take advantage of players' competitiveness.\n\n\n## Analysis and Conclusion:\n\nQuote: \"Coop dungeons are partly very exhausting not because of the difficulty but because if you run randomly people either don't understand the mechanics or rage quit\"\n\n\nAnalysis: This quote mentions a mechanic of Co-op Dungeons, which could be related to Grinding due to its repetitive nature.\n\n\nConclusion: arguably present"
+  },
+  {
+    "id": "175832114",
+    "matches": [
+      {
+        "quote": "Can't believe some people. they buy early access pack. Have some connection issues or something within 1-2 hours of servers opening and then putting negative review because of it.",
+        "analysis": "The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "Some people have just no brains and live with pink classes where everything always has to be perfect at launch.",
+        "analysis": "The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "that said... 10 minutes after servers opening. Logged on, created a character. Played for 2 hours straight and enjoyed every minute of it.",
+        "analysis": "The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "Don't listen to crybabies why just like to cry and have nothing else to do but to complain. They just Karens Of Gaming world.",
+        "analysis": "The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "analysis": "The quote is about connection issues (Connection Issues, a topic of [List Of No Inclusion]) rather than a game mechanic.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\n\nQuote: \"Can't believe some people. they buy early access pack. Have some connection issues or something within 1-2 hours of servers opening and then putting negative review because of it.\"\nAnalysis: The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.\nMechanic List: Not explicitly mentioned in this quote, but the context implies a game with early access and online features.\nPattern Explanation: Grinding is implied in the sense that players who experience connection issues are still expected to play for extended periods despite these problems.\nDark Conditions: [2] Exploit Competitive applies, as the design takes advantage of people's competitiveness by encouraging them to play despite potential issues.\n\nConclusion: present\n\nQuote: \"Some people have just no brains and live with pink classes where everything always has to be perfect at launch.\"\nAnalysis: The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.\nMechanic List: Not explicitly mentioned in this quote, but the context implies a game with microtransactions and progression systems.\nPattern Explanation: Grinding is implied in the sense that players who experience imperfections at launch are still expected to play and potentially spend more time adjusting to the game's state.\nDark Conditions: [2] Exploit Competitive applies, as the design takes advantage of people's competitiveness by encouraging them to play despite potential issues.\n\nConclusion: present\n\nQuote: \"that said... 10 minutes after servers opening. Logged on, created a character. Played for 2 hours straight and enjoyed every minute of it.\"\nAnalysis: The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.\nMechanic List: Co-Op Dungeons, Aliases: Dailies, Daily Quests are mentioned in this context.\nPattern Explanation: Grinding is present, as the quote clearly describes a repetitive and time-extending game mechanic (playing for 2 hours straight).\nDark Conditions: [1] Time Extension applies.\n\nConclusion: present\n\nQuote: \"Don't listen to crybabies why just like to cry and have nothing else to do but to complain. They just Karens Of Gaming world.\"\nAnalysis: The quote is not about topics of [List Of No Inclusion], as it does not mention refunds, beta testing, social frustration, group-only issues, performance issues, connection issues, or patches/updates/bugs.\nMechanic List: Not explicitly mentioned in this quote, but the context implies a game with community and social aspects.\nPattern Explanation: Grinding is implied in the sense that players who complain are still expected to play.\nDark Conditions: [2] Exploit Competitive applies.\n\nConclusion: arguably present\n\nQuote: \"... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\nAnalysis: The quote is about connection issues (Connection Issues, a topic of [List Of No Inclusion]) rather than a game mechanic.\nConclusion: not present"
+  },
+  {
+    "id": "176179863",
+    "matches": [],
+    "raw_answers": "## How to Analyse:\nFor your analysis lets think step by step:\n1. Check if the quote is **not** about topics of [List Of No Inclusion]\n2. Check if the quote clearly mentions a mechanic of [Mechanic List]\n3. Check if the main part of the quote fits [Pattern Explanation] at least arguably or is implied.\n4. Check if [Dark Conditions] apply\n5. Check if all previous analysis-steps are positive. If not, don't include the quote in your answer and analyse the next one\n6. Describe your thoughts about Grinding in the quote\n7. Based on the previous step, form your conclusion if Grinding is present, arguably present, or not present\n8. Re-Evaluate your analysis and conclusion to check if you are correct\n\n## Answer Format\nOnly use the following format for your answer and do not change it.\nAdd no additional flavor text or explanations.\n- Write down your analysis for each quote as follows:\n    Quote: \"<insert direct quote from the review>\"\n    Analysis: \"<your reasoning here>\"\n    Conclusion: \"<present | arguably present | not present>\"\n\n## [Game Review]\n[UPDATE] Oct 3, 2024\n\nQuote: \"The shills can just cope until the game dies. My point stands that this game is one of the most soulless experiences I've had in years.\"\n\nAnalysis: The quote mentions the existence of \"shills\" and their behavior, which implies that players are being encouraged to spend more time playing despite being aware that the game is not in their best interest.\n\nConclusion: arguably present\n\nQuote: \"Didn't spend a dime.\"\n\nAnalysis: This quote does not explicitly mention a mechanic or fit the pattern explanation. It appears to be a statement of the player's financial behavior.\n\nConclusion: not present\n\nQuote: \"Bland story, lack of memorable characters, lackluster quests, janky combat, Ubisoft-level interface with flashy lights + SFX to make you think you're making awesome progress until they hit you with the P2W monetization.\"\n\nAnalysis: This quote implies that the game's design encourages players to spend more time playing by using deceptive mechanics (e.g., \"flashing lights\" and SFX) to create a false sense of progress.\n\nConclusion: arguably present\n\nQuote: \"Out of 100 players, I guarantee 100 players are not reading any of the dialogue. Mash F to skip, just as we broke the G key last year.\"\n\nAnalysis: This quote implies that the game's design is encouraging players to spend more time playing by using shortcuts (e.g., mashing a button to skip dialogue).\n\nConclusion: arguably present\n\nQuote: \"Another yawn MMO of post-2020. Disappointed in my own country for being so money-hungry all the time and getting in bed with Amazon (AGAIN). /shrug\"\n\nAnalysis: This quote does not explicitly mention a mechanic or fit the pattern explanation. It appears to be a statement about the player's frustration with the game and the industry.\n\nConclusion: not present"
+  },
+  {
+    "id": "177456117",
+    "matches": [
+      {
+        "quote": "if you like taking screenshots this game can provide a lot of opportunities in the game world or cutscenes.",
+        "analysis": "This quote does not clearly mention a mechanic, and it is about taking screenshots, which is outside the scope of [List Of No Inclusion].",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "...the standard grind kill x and gather y ..",
+        "analysis": "The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] do not apply.",
+        "conclusion": "Arguably Present"
+      },
+      {
+        "quote": "I remember playing a lot of similar mmo in the past ,with time i'm surprised  how good this f2p games have become..only if i had this game 10 years ago.",
+        "analysis": "This quote does not clearly mention a mechanic, and it is about the reviewer's past experience.",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "The world  is pretty large and the world design is well done,with quest hubs and monster zones. Each zone has events and mini bosses with larger events starting at a specific time interval.",
+        "analysis": "This quote does not clearly mention a mechanic, and it is about the game's world design.",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "The Arena is also a great place where you can hone your skills and earn rewards.",
+        "analysis": "The main part of this quote fits [Pattern Explanation] as Grinding is implied. However, [Dark Conditions] do not apply.",
+        "conclusion": "Arguably Present"
+      },
+      {
+        "quote": "I'm still learning about the game and i'm confused about many things but from my experience i recommend playing this for the main questline and the great graphics.",
+        "analysis": "This quote does not clearly mention a mechanic, and it is about recommending the game.",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "In terms of content and endgame there is enough to keep you busy until they release more .. personally i really like co-op dungeons world bosses and events unfortunately i don't feel like i do enough progress and i'm stuck trying to get a drop with no alternatives other than keep trying.",
+        "analysis": "The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] apply ([1] Time Extension) because the reviewer mentions feeling stuck in grinding for hours.",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "THRONE AND LIBERTY offers a lot but it demands too, it really depends on what you expect from a game or what you're trying to achieve in it.",
+        "analysis": "This quote does not clearly mention a mechanic, and it is about the game's expectations.",
+        "conclusion": "Not Present"
+      },
+      {
+        "quote": "In conclusion if you search for a new mmo and a time sink as a f2p (with a lot of grind)  or another way to spend your money being p2w .. give this game a chance!",
+        "analysis": "The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] apply ([1] Time Extension and [2] Exploit Competitive) because the reviewer explicitly mentions grinding.",
+        "conclusion": "Present"
+      }
+    ],
+    "raw_answers": "## Game Review Analysis\n\n\n### Quote: \"if you like taking screenshots this game can provide a lot of opportunities in the game world or cutscenes.\"\nAnalysis: This quote does not clearly mention a mechanic, and it is about taking screenshots, which is outside the scope of [List Of No Inclusion].\nConclusion: Not Present\n\n\n### Quote: \"...the standard grind kill x and gather y ..\"\nAnalysis: The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] do not apply.\nConclusion: Arguably Present\n\n\n### Quote: \"I remember playing a lot of similar mmo in the past ,with time i'm surprised  how good this f2p games have become..only if i had this game 10 years ago.\"\nAnalysis: This quote does not clearly mention a mechanic, and it is about the reviewer's past experience.\nConclusion: Not Present\n\n\n### Quote: \"The world  is pretty large and the world design is well done,with quest hubs and monster zones. Each zone has events and mini bosses with larger events starting at a specific time interval.\"\nAnalysis: This quote does not clearly mention a mechanic, and it is about the game's world design.\nConclusion: Not Present\n\n\n### Quote: \"The Arena is also a great place where you can hone your skills and earn rewards.\"\nAnalysis: The main part of this quote fits [Pattern Explanation] as Grinding is implied. However, [Dark Conditions] do not apply.\nConclusion: Arguably Present\n\n\n### Quote: \"I'm still learning about the game and i'm confused about many things but from my experience i recommend playing this for the main questline and the great graphics.\"\nAnalysis: This quote does not clearly mention a mechanic, and it is about recommending the game.\nConclusion: Not Present\n\n\n### Quote: \"In terms of content and endgame there is enough to keep you busy until they release more .. personally i really like co-op dungeons world bosses and events unfortunately i don't feel like i do enough progress and i'm stuck trying to get a drop with no alternatives other than keep trying.\"\nAnalysis: The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] apply ([1] Time Extension) because the reviewer mentions feeling stuck in grinding for hours.\nConclusion: Present\n\n\n### Quote: \"THRONE AND LIBERTY offers a lot but it demands too, it really depends on what you expect from a game or what you're trying to achieve in it.\"\nAnalysis: This quote does not clearly mention a mechanic, and it is about the game's expectations.\nConclusion: Not Present\n\n\n### Quote: \"In conclusion if you search for a new mmo and a time sink as a f2p (with a lot of grind)  or another way to spend your money being p2w .. give this game a chance!\"\nAnalysis: The main part of this quote fits [Pattern Explanation] as Grinding is mentioned. However, [Dark Conditions] apply ([1] Time Extension and [2] Exploit Competitive) because the reviewer explicitly mentions grinding.\nConclusion: Present"
+  },
+  {
+    "id": "176292343",
+    "matches": [
+      {
+        "quote": "<insert direct quote from the review>",
+        "analysis": "<your reasoning here>",
+        "conclusion": "<present | arguably present | not present>"
+      },
+      {
+        "quote": "Throne and Liberty, while visually impressive, offers a shallow, unimaginative gameplay experience.",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] (e.g., refunds, beta testing, other players) and mentions a mechanic that could fit into the [Mechanic List], such as grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Its beautiful environments and MMO-like atmosphere are overshadowed by repetitive combat...",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] but clearly mentions a mechanic (repetitive combat) that could imply Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "...a hyper-monetized array of conflicting upgrade systems with little impact on actual gameplay.",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion], but the mention of conflicting upgrade systems implies grinding, and the lack of meaningful upgrades might make it tedious or repetitive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "...a boring storyline...",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] and mentions Grinding (boring repetition) implicitly by describing a storyline as \"boring\".",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Throne and Liberty, while visually impressive, offers a shallow, unimaginative gameplay experience.",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] (e.g., refunds, beta testing, other players) and mentions a mechanic that could fit into the [Mechanic List], such as grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Its beautiful environments and MMO-like atmosphere are overshadowed by repetitive combat...",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] but clearly mentions a mechanic (repetitive combat) that could imply Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "...a hyper-monetized array of conflicting upgrade systems with little impact on actual gameplay.",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion], but the mention of conflicting upgrade systems implies grinding, and the lack of meaningful upgrades might make it tedious or repetitive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "...a boring storyline...",
+        "analysis": "This quote does not relate to topics of [List Of No Inclusion] and mentions Grinding (boring repetition) implicitly by describing a storyline as \"boring\".",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## How to Analyse:\nFor your analysis lets think step by step:\n1. Check if the quote is **not** about topics of [List Of No Inclusion]\n2. Check if the quote clearly mentions a mechanic of [Mechanic List]\n3. Check if the main part of the quote fits [Pattern Explanation] at least arguably or is implied.\n4. Check if [Dark Conditions] apply\n5. Check if all previous analysis-steps are positive. If not, don't include the quote in your answer and analyse the next one\n6. Describe your thoughts about Grinding in the quote\n7. Based on the previous step, form your conclusion if Grinding is present, arguably present, or not present\n8. Re-Evaluate your analysis and conclusion to check if you are correct\n\n#### Answer Format\nQuote: \"<insert direct quote from the review>\"\nAnalysis: \"<your reasoning here>\"\nConclusion: \"<present | arguably present | not present>\"\n\n## Analysis\nQuote: \"Throne and Liberty, while visually impressive, offers a shallow, unimaginative gameplay experience.\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] (e.g., refunds, beta testing, other players) and mentions a mechanic that could fit into the [Mechanic List], such as grinding.\nConclusion: present\n\nQuote: \"Its beautiful environments and MMO-like atmosphere are overshadowed by repetitive combat...\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] but clearly mentions a mechanic (repetitive combat) that could imply Grinding.\nConclusion: arguably present\n\nQuote: \"...a hyper-monetized array of conflicting upgrade systems with little impact on actual gameplay.\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion], but the mention of conflicting upgrade systems implies grinding, and the lack of meaningful upgrades might make it tedious or repetitive.\nConclusion: arguably present\n\nQuote: \"...a boring storyline...\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] and mentions Grinding (boring repetition) implicitly by describing a storyline as \"boring\".\nConclusion: arguably present\n\n## Conclusion\nGrinding is likely present in this review, with each quoted sentence potentially indicating Grinding. However, the conclusion that Grinding is indeed present should be cautiously made due to the ambiguous nature of some quotes and potential misinterpretation.\n\nRe-Evaluation:\nUpon re-evaluation, it seems that all the mentioned sentences (repetitive combat, conflicting upgrade systems, boring storyline) could imply Grinding. Therefore, a more definitive answer would be:\n\nQuote: \"Throne and Liberty, while visually impressive, offers a shallow, unimaginative gameplay experience.\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] (e.g., refunds, beta testing, other players) and mentions a mechanic that could fit into the [Mechanic List], such as grinding.\nConclusion: present\n\nQuote: \"Its beautiful environments and MMO-like atmosphere are overshadowed by repetitive combat...\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] but clearly mentions a mechanic (repetitive combat) that could imply Grinding.\nConclusion: arguably present\n\nQuote: \"...a hyper-monetized array of conflicting upgrade systems with little impact on actual gameplay.\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion], but the mention of conflicting upgrade systems implies grinding, and the lack of meaningful upgrades might make it tedious or repetitive.\nConclusion: arguably present\n\nQuote: \"...a boring storyline...\"\nAnalysis: This quote does not relate to topics of [List Of No Inclusion] and mentions Grinding (boring repetition) implicitly by describing a storyline as \"boring\".\nConclusion: arguably present"
+  },
+  {
+    "id": "176530180",
+    "matches": [
+      {
+        "quote": "This game is plagued with toxic players, microtransactions, the auction house is real money transfers only, and the game is heavily censored.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "Getting loot is a nightmare, and the game is designed so the rich get richer.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "Only Whales or no lifers who are already geared out from early access launch get any of the world boss drops at all.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": ""
+      },
+      {
+        "quote": "I gave this game a shot, but man is it unbalanced and designed to suck every last coin out of people's wallets.",
+        "analysis": "Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## Game Review\nQuote: \"This game is plagued with toxic players, microtransactions, the auction house is real money transfers only, and the game is heavily censored.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nMechanic: None mentioned explicitly, but implies a monetization system.\nPattern Explanation: Grinding as a repetitive and tedious mechanic that prioritizes time invested over player skill is present in this review.\nDark Conditions: [2] Exploit Competetive applies, as the game's design exploits players' competitiveness to encourage them to spend more money on microtransactions and gear.\n\nConclusion: arguably present\n\nQuote: \"Getting loot is a nightmare, and the game is designed so the rich get richer.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nMechanic: None mentioned explicitly, but implies an economy system where gear can only be acquired through certain means.\nPattern Explanation: Grinding as a repetitive and tedious mechanic that prioritizes time invested over player skill is present in this review.\nDark Conditions: [1] Time Extension applies, as the game's design encourages players to spend more time playing to acquire rare loot.\n\nConclusion: arguably present\n\nQuote: \"Only Whales or no lifers who are already geared out from early access launch get any of the world boss drops at all.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nMechanic: None mentioned explicitly, but implies a system where certain players have an advantage due to early access.\nPattern Explanation: Grinding as a repetitive and tedious mechanic that prioritizes time invested over player skill is present in this review.\nDark Conditions: [2] Exploit Competetive applies, as the game's design exploits players' competitiveness to encourage them to spend more money on microtransactions and gear.\n\nConclusion: arguably present\n\nQuote: \"I gave this game a shot, but man is it unbalanced and designed to suck every last coin out of people's wallets.\"\nAnalysis: Not about Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs.\nMechanic: None mentioned explicitly, but implies a system where the game is designed to extract as much money from players as possible.\nPattern Explanation: Grinding as a repetitive and tedious mechanic that prioritizes time invested over player skill is present in this review.\nDark Conditions: [1] Time Extension applies, as the game's design encourages players to spend more time playing to acquire certain rewards.\n\nConclusion: arguably present"
+  },
+  {
+    "id": "176514692",
+    "matches": [],
+    "raw_answers": "## Analysis\nQuote: \"Aside from the top-tier technical aspects of the game, such as the graphics, load times, and sheer amount of players/enemies on screen at any given time, nothing about this game was able to grab my interest because it's all the same things you've played before without anything to make it truly stand out.\"\n\nAnalysis: The quote mentions repetitive and tedious gameplay (e.g., \"boring quest objective\", \"run from the city to the next waypoint, kill some stuff\"), which may be considered Grinding. However, the context suggests that the player's lack of interest is due to the game being unoriginal and lacking unique features.\n\nConclusion: not present"
+  },
+  {
+    "id": "187899134",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nQuote: \"I was never properly informed about the rules, yet I have been punished twice, leaving me with a -55K Lucent balance.\"\n\nAnalysis: The quote is **not** related to topics of [List Of No Inclusion] (Refunds, Beta Testing, Social Frustration, Group-Only Issues, Performance Issues, Connection Issues, or Patches/Updates/Bugs).\n\n## [Game Review]\nQuote: \"Due to this sanction, I am unable to: Earn profit from interserver bosses/events (0 profit in Sollant and Lucent).\"\n\nAnalysis: The quote clearly mentions a mechanic of [Mechanic List] (Grinding), as it is about repetitive tasks leading to negative consequences.\n\nConclusion: present\n\n## [Game Review]\nQuote: \"TL said 'Players may choose to make new Lucent purchases to restore previous account status, but must get their balance above zero to remove all restrictions' how many remove negative lucent -55k over 1000 euro what do i have to buy again?\"\n\nAnalysis: The main part of the quote implies [Pattern Explanation] Grinding, as it describes repetitive tasks (making new Lucent purchases) leading to restrictive consequences (being unable to sell items in the auction house or gain rewards from castle sieges).\n\n## [Game Review]\nQuote: \"This punishment feels excessive and unjust.\"\n\nAnalysis: Checking if [Dark Conditions] apply, I see that this quote does not explicitly mention Time Extension or Exploit Competitive nature.\n\nConclusion: not present\n\n## [Game Review]\nQuote: \"I request a full review of my case and reconsideration of my restrictions.\"\n\nAnalysis: The quote implies [Pattern Explanation] Grinding, as it describes the repetitive task of trying to resolve a situation (requesting a full review) that is being used as leverage for restrictive consequences.\n\nConclusion: arguably present"
+  },
+  {
+    "id": "176329899",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nQuote: \"It's free 2 play, and has some of the ick that comes with that.\"\n\nAnalysis: This quote does not clearly mention a mechanic from the Mechanic List.\nConclusion: not present\n\n## [Game Review]\nQuote: \"So far, resources are rare and there's 400 mechanics to keep track of.\"\n\nAnalysis: This quote clearly mentions a mechanic from the Mechanic List (Co-Op Dungeons). However, it seems that this is just an observation about the game's complexity rather than encouraging repetitive gameplay.\nConclusion: not present\n\n## [Game Review]\nQuote: \"To be fair, I switched weapon sets 3 or 4 times. Pick something and stick with it is my best advice.\"\n\nAnalysis: This quote suggests a potential application of the [2] Exploit Competitive Dark Condition, as it implies that players should switch between mechanics to stay competitive.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"Graphics, dungeons, PVP, everything feels super polished and great. It's a ton of fun, with no barrier for entry.\"\n\nAnalysis: This quote does not clearly mention a mechanic from the Mechanic List that would fit the Grinding pattern.\nConclusion: not present"
+  },
+  {
+    "id": "179812188",
+    "matches": [
+      {
+        "quote": "☑️ You‘ll need a second life for grinding",
+        "analysis": "The quote mentions a comparison of grinding to needing a second life, implying that grinding is extremely tedious and might be frustrating for players. This fits the Pattern Explanation as Grinding emphasizes time invested over player skill.",
+        "conclusion": "present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\n### Grinding\n- Quote: \"☑️ You‘ll need a second life for grinding\"\n- Analysis: The quote mentions a comparison of grinding to needing a second life, implying that grinding is extremely tedious and might be frustrating for players. This fits the Pattern Explanation as Grinding emphasizes time invested over player skill.\n- Conclusion: present"
+  },
+  {
+    "id": "179253376",
+    "matches": [
+      {
+        "quote": "Developers of this game do not have brains.",
+        "analysis": "The quote does not mention a mechanic related to [Mechanic List]. The list does not include Developer or Player Skill, but rather focuses on game mechanics that are part of the game. This quote is about the developers and their abilities, so it's outside the scope of [List Of No Inclusion].",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "Pay to win and already ahead players join the top 3 guilds.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. The list includes Co-Op Dungeons as an example of a potentially exploitative mechanic, but it does not explicitly mention Pay-to-Win. However, this quote is closely related to the concept.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Top 3 guilds ally with eachother.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of an exploit competitive mechanic, as the top guilds are collaborating and gaining advantages due to their alliance.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "They then do not allow any player outside of the top 3 guilds to obtain the chance for the best drop gear in the game.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are forced to spend more time and effort to acquire the desired gear.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You cannot get a drop without doing enough damage to the boss, and even if youve done enough in the short time alive.. if you die you lose like 70% of your contribution to the boss each time you die.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are penalized for dying and their progress is significantly reduced.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "So no drops for anyone outside of the top guilds. So the server stays stagnant and no one can compete with the top guilds due to not being able to have access to the same loot chances.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are discouraged from joining or competing with other players due to unequal loot chances.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "This is the essence of the game at the moment with no sign of change.",
+        "analysis": "The quote does not mention a mechanic related to [Mechanic List]. This quote seems to be more about the overall design and progression of the game rather than specific mechanics.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "a large group of the most loser players to ever touch video games gather together to abuse the developers disgusting method of obtaining the top gear",
+        "analysis": "The quote does not mention a mechanic related to [Mechanic List]. This quote is more about player behavior and social interactions rather than game mechanics.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "Even though they already bought/obtained it already and are just collecting the in game currency made from selling that gear to keep them vastly ahead of the server in every way.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players who have already acquired top gear continue to gain advantages due to their existing inventory.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "This game has no balancing, has no fairness, and rewards players for behaving like worms.",
+        "analysis": "The quote does not mention a mechanic related to [Mechanic List]. This quote is more about the overall design and balance of the game rather than specific mechanics.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "The only way to even participate in any pvp content outside of the 3v3 arenas is to join them and just steamroll the server with zero effort.",
+        "analysis": "The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of exploit competitive, as players are incentivized to join top guilds to gain advantages in PvP.",
+        "conclusion": "present"
+      }
+    ],
+    "raw_answers": "## Game Review Analysis\n\n\nQuote: \"Developers of this game do not have brains.\"\nAnalysis: The quote does not mention a mechanic related to [Mechanic List]. The list does not include Developer or Player Skill, but rather focuses on game mechanics that are part of the game. This quote is about the developers and their abilities, so it's outside the scope of [List Of No Inclusion].\nConclusion: not present\n\n\nQuote: \"Pay to win and already ahead players join the top 3 guilds.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. The list includes Co-Op Dungeons as an example of a potentially exploitative mechanic, but it does not explicitly mention Pay-to-Win. However, this quote is closely related to the concept.\nConclusion: arguably present\n\n\nQuote: \"Top 3 guilds ally with eachother.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of an exploit competitive mechanic, as the top guilds are collaborating and gaining advantages due to their alliance.\nConclusion: present\n\n\nQuote: \"They then do not allow any player outside of the top 3 guilds to obtain the chance for the best drop gear in the game.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are forced to spend more time and effort to acquire the desired gear.\nConclusion: present\n\n\nQuote: \"You cannot get a drop without doing enough damage to the boss, and even if youve done enough in the short time alive.. if you die you lose like 70% of your contribution to the boss each time you die.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are penalized for dying and their progress is significantly reduced.\nConclusion: present\n\n\nQuote: \"So no drops for anyone outside of the top guilds. So the server stays stagnant and no one can compete with the top guilds due to not being able to have access to the same loot chances.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players are discouraged from joining or competing with other players due to unequal loot chances.\nConclusion: present\n\n\nQuote: \"This is the essence of the game at the moment with no sign of change.\"\nAnalysis: The quote does not mention a mechanic related to [Mechanic List]. This quote seems to be more about the overall design and progression of the game rather than specific mechanics.\nConclusion: not present\n\n\nQuote: \"a large group of the most loser players to ever touch video games gather together to abuse the developers disgusting method of obtaining the top gear\"\nAnalysis: The quote does not mention a mechanic related to [Mechanic List]. This quote is more about player behavior and social interactions rather than game mechanics.\nConclusion: not present\n\n\nQuote: \"Even though they already bought/obtained it already and are just collecting the in game currency made from selling that gear to keep them vastly ahead of the server in every way.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of time extension, as players who have already acquired top gear continue to gain advantages due to their existing inventory.\nConclusion: present\n\n\nQuote: \"This game has no balancing, has no fairness, and rewards players for behaving like worms.\"\nAnalysis: The quote does not mention a mechanic related to [Mechanic List]. This quote is more about the overall design and balance of the game rather than specific mechanics.\nConclusion: not present\n\n\nQuote: \"The only way to even participate in any pvp content outside of the 3v3 arenas is to join them and just steamroll the server with zero effort.\"\nAnalysis: The quote clearly mentions a mechanic related to [Mechanic List]. This seems to be an example of exploit competitive, as players are incentivized to join top guilds to gain advantages in PvP.\nConclusion: present"
+  },
+  {
+    "id": "176068948",
+    "matches": [],
+    "raw_answers": "## Game Review Analysis\n\n\n## How to Analyze:\nFor your analysis lets think step by step:\n1. Check if the quote is **not** about topics of [List Of No Inclusion]\n2. Check if the quote clearly mentions a mechanic of [Mechanic List]\n3. Check if the main part of the quote fits [Pattern Explanation] at least arguably or is implied.\n4. Check if [Dark Conditions] apply\n5. Check if all previous analysis-steps are positive. If not, don't include the quote in your answer and analyse the next one\n6. Describe your thoughts about Grinding in the quote\n7. Based on the previous step, form your conclusion if Grinding is present, arguably present, or not present\n8. Re-Evaluate your analysis and conclusion to check if you are correct\n\n## Answer Format\nOnly use the following format for your answer and do not change it.\nAdd no additional flavor text or explanations.\n- Write down your analysis for each quote as follows:\n    Quote: \"<insert direct quote from the review>\"\n    Analysis: \"<your reasoning here>\"\n    Conclusion: \"<present | arguably present | not present>\"\n\n\n## Game Review\nQuote: \"The PVP is dominated by zergs, making it difficult for the average player to enjoy\"\nAnalysis: \nNot about [List Of No Inclusion] (Disconnects)\nClearly mentions a mechanic of [Mechanic List]: Co-Op Dungeons\nFits [Pattern Explanation]: Grinding as repetitive and boring tasks that a player must complete\n[Dark Conditions] apply: [2] Exploit Competetive (Dominated by zergs encourages players to spend more time playing for competition)\n\nConclusion: present\n\n\n## Game Review\nQuote: \"This pay-to-win mechanic is a huge turn-off, discouraging casual players and creating an unfair playing field for PVP\"\nAnalysis: \nNot about [List Of No Inclusion] (Disconnects)\nClearly mentions a mechanic of [Mechanic List]: Abyssal Contract Tokens\nFits [Pattern Explanation]: Grinding as repetitive and boring tasks that a player must complete to acquire necessary loot for PvP\n[Dark Conditions] apply: [2] Exploit Competetive (Pay-to-win mechanic encourages players to spend more time playing)\n\nConclusion: present"
+  },
+  {
+    "id": "176786992",
+    "matches": [
+      {
+        "quote": "I hit 50, ran through the tower, healed some 50 dungeons, farmed abyss dungeons/contracts a bit..joined a guild early on...",
+        "analysis": "Not about topics of [List Of No Inclusion] since it's a personal account of gameplay.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "For a serious MMO player I DO NOT recommend this game.",
+        "analysis": "Not about topics of [List Of No Inclusion] since it's a general recommendation for players.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "For everyone else I recommend jumping in to play for FREE...buy nothing, hit endgame and after a few days to a couple weeks you will likely bounce with no regrets other than wishing the game wasn't such a PITA to play.",
+        "analysis": "Not about topics of [List Of No Inclusion] since it's a general recommendation.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I repeat...Roll F2P there is no reason to put money into this game and as it stands it's longevity is seriously in question.",
+        "analysis": "Not about topics of [List Of No Inclusion] since it's a statement on the game's value.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "For a serious MMO player I DO NOT recommend this game.",
+        "analysis": "Same as before.",
+        "conclusion": "present"
+      }
+    ],
+    "raw_answers": "## Analysis of Grinding in the Game Review\n### Quote 1: \"I hit 50, ran through the tower, healed some 50 dungeons, farmed abyss dungeons/contracts a bit..joined a guild early on...\"\n\nQuote: \"I hit 50, ran through the tower, healed some 50 dungeons, farmed abyss dungeons/contracts a bit..joined a guild early on...\"\nAnalysis: Not about topics of [List Of No Inclusion] since it's a personal account of gameplay.\nMechanic List Mechanic not present.\nPattern Explanation The quote mentions farming and running through content, which implies repetition and time investment, fitting the Pattern Explanation.\nDark Conditions [1] Time Extension applies as the player is spending time on grinding to progress in the game.\nConclusion: present\n\n### Quote 2: \"For a serious MMO player I DO NOT recommend this game.\"\nAnalysis: Not about topics of [List Of No Inclusion] since it's a general recommendation for players.\nMechanic List Mechanic not present.\nPattern Explanation The quote implies that grinding is a significant aspect of the game, which can be off-putting to some players, fitting the Pattern Explanation.\nDark Conditions [2] Exploit Competitive applies as the game takes advantage of its competitive nature by making grinding a necessary part of progression.\nConclusion: present\n\n### Quote 3: \"For everyone else I recommend jumping in to play for FREE...buy nothing, hit endgame and after a few days to a couple weeks you will likely bounce with no regrets other than wishing the game wasn't such a PITA to play.\"\nAnalysis: Not about topics of [List Of No Inclusion] since it's a general recommendation.\nMechanic List Mechanic not present.\nPattern Explanation The quote implies that grinding is a necessary part of endgame progression, which fits the Pattern Explanation.\nDark Conditions [1] Time Extension and [2] Exploit Competitive apply as the player is encouraged to spend more time playing to reach endgame content.\nConclusion: present\n\n### Quote 4: \"I repeat...Roll F2P there is no reason to put money into this game and as it stands it's longevity is seriously in question.\"\nAnalysis: Not about topics of [List Of No Inclusion] since it's a statement on the game's value.\nMechanic List Mechanic not present.\nPattern Explanation The quote does not fit well with the Pattern Explanation, as it focuses more on the game's value and longevity rather than grinding itself.\nConclusion: not present\n\n### Quote 5: \"For a serious MMO player I DO NOT recommend this game.\"\nAnalysis: Same as before.\nMechanic List Mechanic not present.\nPattern Explanation Same as before.\nDark Conditions [2] Exploit Competitive applies as previously mentioned.\nConclusion: present"
+  },
+  {
+    "id": "177552389",
+    "matches": [
+      {
+        "quote": "Pay2Win (sorry if you don't like it, but it really is true). To make it worse, all the whales who are spending money on the game are also losing 20% of that they spend on in-game tax (who puts tax on a premium currency your customers pay actual cash for???)",
+        "analysis": "Not about Refunds",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Very limited solo content, End game requires an exorbitant amount of farming in order to get you and your friends properly geared up.",
+        "analysis": "Not about Refunds",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The biggest/baddest/alpha guild on each server will OWN all property (this is inevitable due to poor game-architecture).",
+        "analysis": "Not about Refunds",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"Pay2Win (sorry if you don't like it, but it really is true). To make it worse, all the whales who are spending money on the game are also losing 20% of that they spend on in-game tax (who puts tax on a premium currency your customers pay actual cash for???)\"\nAnalysis: Not about Refunds\nMechanic List not explicitly mentioned\nPattern Explanation Grinding emphasis time invested over player skill; competitive aspect implies repetitive task to progress.\nDark Conditions [1] Time Extension does not apply, but is implied by design choices (e.g., ZERG-mechanics and in-game tax).\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"Very limited solo content, End game requires an exorbitant amount of farming in order to get you and your friends properly geared up.\"\nAnalysis: Not about Refunds\nMechanic List Co-Op Dungeons is implied.\nPattern Explanation Grinding emphasis repetitive task for progression; competitive aspect implies need for grinding.\nDark Conditions [1] Time Extension applies; Exploit Competitive does not directly apply but is related to the design choice of ZERG-mechanics.\nConclusion: present\n\n## [Game Review]\nQuote: \"The biggest/baddest/alpha guild on each server will OWN all property (this is inevitable due to poor game-architecture).\"\nAnalysis: Not about Refunds\nMechanic List not explicitly mentioned\nPattern Explanation Grinding emphasis competitive aspect and power structure; repetitive task for progression implied.\nDark Conditions [2] Exploit Competitive applies.\nConclusion: arguably present"
+  },
+  {
+    "id": "189663194",
+    "matches": [],
+    "raw_answers": "## [Game Review]\nThe game was good when you first started exploring the world. But after that, it started feeling like a second full-time job.\n\nAnalysis: Not about topics of [List Of No Inclusion], Quote clearly mentions a mechanic of Co-Op Dungeons (Mechanic List).\nAnalysis: Main part of the quote fits Grinding (Pattern Explanation) at least arguably.\nConclusion: present\n\n## [Game Review]\nYou do an event for five minutes, then wait 15 minutes for the next one—just AFK.\n\nAnalysis: Not about topics of [List Of No Inclusion], Quote clearly mentions a mechanic of Weekly Contracts (Mechanic List).\nAnalysis: Main part of the quote fits Grinding (Pattern Explanation) at least arguably.\nConclusion: present\n\n## [Game Review]\nThen comes the bosses; you have to wait 35 minutes for them.\n\nAnalysis: Not about topics of [List Of No Inclusion], Quote clearly mentions a mechanic of Field Bosses (Mechanic List).\nAnalysis: Main part of the quote fits Grinding (Pattern Explanation) at least arguably.\nConclusion: present\n\n## [Game Review]\nNothing to do in between, just waiting and waiting.\n\nAnalysis: Not about topics of [List Of No Inclusion], Quote clearly mentions a mechanic of Co-Op Dungeons (Mechanic List).\nAnalysis: Main part of the quote fits Grinding (Pattern Explanation) at least arguably.\nConclusion: present\n\n## [Game Review]\nAfter bosses, guess what? Another event. And guess what? YOU HAVE TO WAIT AGAIN.\n\nAnalysis: Not about topics of [List Of No Inclusion], Quote clearly mentions a mechanic of Weekly Contracts (Mechanic List).\nAnalysis: Main part of the quote fits Grinding (Pattern Explanation) at least arguably.\nConclusion: present\n\n## [Game Review]\nFor me, this game is a big black mark on NCSoft's products. I spent years playing Lineage, Lineage 2, and Aion. I’ve gone through almost all the chronicles.\n\nAnalysis: Not relevant to Grinding.\nConclusion: not present\n\n## [Game Review]\nBut now, I’m leaving this game forever.\n\nAnalysis: Not relevant to Grinding.\nConclusion: not present"
+  },
+  {
+    "id": "175982635",
+    "matches": [
+      {
+        "quote": "pay to have currency to recover lost exp",
+        "analysis": "This quote is not about topics of [List Of No Inclusion].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "plays like Bless Online",
+        "analysis": "This quote is not about topics of [List Of No Inclusion].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "...pretty",
+        "analysis": "This quote does not contain any relevant information about Grinding.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "pay to do anything other than run around and bash mobs",
+        "analysis": "This quote is not about topics of [List Of No Inclusion].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "...WHO CARES that you had it in game if you no longer play the game",
+        "analysis": "This quote does not contain any relevant information about Grinding.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "...Stop bringing that asian mmo money scam crap...",
+        "analysis": "This quote does not contain any relevant information about Grinding.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\n- Unless you want to pay for advantage, pay to have currency to recover lost exp, pay to do anything other than run around and bash mobs....\nQuote: \"pay to have currency to recover lost exp\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nThe quote clearly mentions a mechanic of [Mechanic List]: Grinding (Doing repetetive and tedious game mechanics).\nThe main part of the quote fits [Pattern Explanation] as it emphasizes the time invested over player skill, which is Grinding.\n[Dark Conditions] apply: [1] Time Extension applies (players needlessly spend time to recover lost exp) and [2] Exploit Competitive applies (players are encouraged to spend more time playing to compete).\nConclusion: present\n\n## [Game Review]\n- Its \"free\" looks great, plays like Bless Online did before it was tweaked into the dirt by that dev and sold off to be reborn as Bless Unleashed or whatever....\nQuote: \"plays like Bless Online\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nThe quote clearly mentions a mechanic of [Mechanic List]: Grinding (Doing repetetive and tedious game mechanics).\nThe main part of the quote fits [Pattern Explanation] as it implies that the game requires repetitive tasks to be completed, which is Grinding.\n[Dark Conditions] apply: [1] Time Extension applies (players needlessly spend time playing) and [2] Exploit Competitive applies (players are encouraged to spend more time playing).\nConclusion: present\n\n## [Game Review]\n- It is pretty....\nQuote: \"...pretty\"\nAnalysis: This quote does not contain any relevant information about Grinding.\n[Dark Conditions] do not apply.\nConclusion: not present\n\n## [Game Review]\n- Unless you want to pay for advantage, pay to have currency to recover lost exp, pay to do anything other than run around and bash mobs....\nQuote: \"pay to do anything other than run around and bash mobs\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nThe quote clearly mentions a mechanic of [Mechanic List]: Grinding (Doing repetetive and tedious game mechanics).\nThe main part of the quote fits [Pattern Explanation] as it emphasizes the time invested over player skill, which is Grinding.\n[Dark Conditions] apply: [1] Time Extension applies (players needlessly spend time playing) and [2] Exploit Competitive applies (players are encouraged to spend more time playing).\nConclusion: present\n\n## [Game Review]\n- Don't like the game?  Can't refund it because there's \"consumable content\" attached to the preorders for EA to try it out, the content is shape shifts - that you use in game.....if you refund - WHO CARES that you had it in game if you no longer play the game.\nQuote: \"...WHO CARES that you had it in game if you no longer play the game\"\nAnalysis: This quote does not contain any relevant information about Grinding.\n[Dark Conditions] do not apply.\nConclusion: not present\n\n## [Game Review]\n- All around - very poor form from NC/Amazon.  Stop bringing that asian mmo money scam crap that is limited in their countries but isnt limited elsewhere....you're contributing to the negative in this world....be better.\nQuote: \"...Stop bringing that asian mmo money scam crap...\"\nAnalysis: This quote does not contain any relevant information about Grinding.\n[Dark Conditions] do not apply.\nConclusion: not present"
+  },
+  {
+    "id": "176066364",
+    "matches": [
+      {
+        "quote": "Leveling pace seems very quick and progression tends to outpace faster than you can mentally keep up.",
+        "analysis": "This quote does not mention a mechanic from the List Of No Inclusion, but it implies that the game's progression is too fast, making it difficult for players to keep up. This could be related to Grinding, as the player feels like they are being pulled away from their goals by the rapid pace of progression.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Side quests are a breeze and generally you find yourself cruising through each location without an afterthought.",
+        "analysis": "This quote mentions a side activity (side quests) that is repetitive and not engaging. While it does not explicitly mention Grinding, it suggests that the player feels like they are going through motions without any challenge or satisfaction.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Knowing full and well this is previously a Korean MMO, it has every staple of Korean MMO's - and more.",
+        "analysis": "This quote mentions collectibles, achievements, dailies, contracts, and multiple systems, which could be related to Grinding as they imply a high level of repetition and monotony.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "This game is truly an OCD players worst nightmare, as there are too many different mission generators to count, all arbitrary fillers without any connection to the heart of the game, which doesn't seem to have one.",
+        "analysis": "This quote explicitly mentions a problem with the number of mission generators, implying that they are repetitive and pointless. It suggests that Grinding is present in this review.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Not once have I experienced a \"Hook\" and everything felt like generic \"work\".",
+        "analysis": "This quote implies that the game lacks engagement and challenge, making it feel like work rather than fun. While not explicitly mentioning Grinding, it reinforces the idea that the game's repetitive mechanics are its downfall.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The combat itself is pretty standard, and doesn't do anything special to set itself apart.",
+        "analysis": "This quote mentions that the combat is standard and lacks any special features, which could be seen as a sign of Grinding as it implies that the player is not challenged or engaged by the gameplay.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The multi-class discipline feels messy and distracts from trinity based gameplay, and there are literally too many aspects to really appreciate a more smoother onboarding experience for any particular class.",
+        "analysis": "This quote mentions that the game has multiple systems, which could be related to Grinding as they imply a high level of complexity and repetition.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\n\nQuote: \"Leveling pace seems very quick and progression tends to outpace faster than you can mentally keep up.\"\nAnalysis: This quote does not mention a mechanic from the List Of No Inclusion, but it implies that the game's progression is too fast, making it difficult for players to keep up. This could be related to Grinding, as the player feels like they are being pulled away from their goals by the rapid pace of progression.\nConclusion: arguably present\n\nQuote: \"Side quests are a breeze and generally you find yourself cruising through each location without an afterthought.\"\nAnalysis: This quote mentions a side activity (side quests) that is repetitive and not engaging. While it does not explicitly mention Grinding, it suggests that the player feels like they are going through motions without any challenge or satisfaction.\nConclusion: arguably present\n\nQuote: \"Knowing full and well this is previously a Korean MMO, it has every staple of Korean MMO's - and more.\"\nAnalysis: This quote mentions collectibles, achievements, dailies, contracts, and multiple systems, which could be related to Grinding as they imply a high level of repetition and monotony.\nConclusion: arguably present\n\nQuote: \"This game is truly an OCD players worst nightmare, as there are too many different mission generators to count, all arbitrary fillers without any connection to the heart of the game, which doesn't seem to have one.\"\nAnalysis: This quote explicitly mentions a problem with the number of mission generators, implying that they are repetitive and pointless. It suggests that Grinding is present in this review.\nConclusion: present\n\nQuote: \"Not once have I experienced a \"Hook\" and everything felt like generic \"work\".\"\nAnalysis: This quote implies that the game lacks engagement and challenge, making it feel like work rather than fun. While not explicitly mentioning Grinding, it reinforces the idea that the game's repetitive mechanics are its downfall.\nConclusion: present\n\nQuote: \"The combat itself is pretty standard, and doesn't do anything special to set itself apart.\"\nAnalysis: This quote mentions that the combat is standard and lacks any special features, which could be seen as a sign of Grinding as it implies that the player is not challenged or engaged by the gameplay.\nConclusion: arguably present\n\nQuote: \"The multi-class discipline feels messy and distracts from trinity based gameplay, and there are literally too many aspects to really appreciate a more smoother onboarding experience for any particular class.\"\nAnalysis: This quote mentions that the game has multiple systems, which could be related to Grinding as they imply a high level of complexity and repetition.\nConclusion: arguably present"
+  },
+  {
+    "id": "192451336",
+    "matches": [
+      {
+        "quote": "The only big fixes/updates they do are only when their in-game market is at risk",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List], so it's excluded. However, the main part of the quote implies that players need to spend time and money to have any hope of seeing changes or updates.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "Many of the bigger guilds are taking loot from players that don't know any better",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List], but it implies that players are encouraged to spend time and money to acquire necessary items for PvP, which is a common trait of Grinding. However, it's not explicitly stated as a required or time-extended mechanic.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "the greed has ruined it",
+        "analysis": "This quote implies that the developers are prioritizing money over player experience, which is a common trait of Grinding. However, it's not explicitly stated as a mechanic or game design choice.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "dont play to be on top because you will be taken advantage of",
+        "analysis": "This quote does not clearly mention a mechanic of [Mechanic List], but it implies that players are encouraged to spend time and money to compete, which is a common trait of Grinding. However, it's not explicitly stated as a required or time-extended mechanic.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "None",
+        "analysis": "N/A",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## How to Analyze:\nFor your analysis lets think step by step:\n1. Check if the quote is **not** about topics of [List Of No Inclusion]\n2. Check if the quote clearly mentions a mechanic of [Mechanic List]\n3. Check if the main part of the quote fits [Pattern Explanation] at least arguably or is implied.\n4. Check if [Dark Conditions] apply\n5. Check if all previous analysis-steps are positive. If not, don't include the quote in your answer and analyse the next one\n6. Describe your thoughts about Grinding in the quote\n7. Based on the previous step, form your conclusion if Grinding is present, arguably present, or not present\n8. Re-Evaluate your analysis and conclusion to check if you are correct\n\n## Answer Format\n- Write down your analysis for each quote as follows:\n    Quote: \"<insert direct quote from the review>\"\n    Analysis: \"<your reasoning here>\"\n    Conclusion: \"<present | arguably present | not present>\"\n\n#### Important Constraints:\n- Only quote directly from the [Game Review].\n- **never invent** a Quote, Dark Conditions, Explanations, or List Of No Inclusion.\n- The **Conclusion must be** *exactly one* of the following, and nothing else:\n  - present\n  - arguably present\n  - not present\n- Do **not** use synonyms like \"possibly\", \"might be\", \"likely\", or any variations.\n\n## [Game Review]\nnearly 1500 hours, I gave this game so many chances to be better but the devs are all about money. The only big fixes/updates they do are only when their in-game market is at risk but they will let a buggy npc spam its voice lines for weeks on end.\nQuote: \"The only big fixes/updates they do are only when their in-game market is at risk\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List], so it's excluded. However, the main part of the quote implies that players need to spend time and money to have any hope of seeing changes or updates.\nConclusion: not present\n\n## [Game Review]\nMany of the bigger guilds are taking loot from players that don't know any better and gearing up friends or selling the gear to whales that don't know any better.\nQuote: \"Many of the bigger guilds are taking loot from players that don't know any better\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List], but it implies that players are encouraged to spend time and money to acquire necessary items for PvP, which is a common trait of Grinding. However, it's not explicitly stated as a required or time-extended mechanic.\nConclusion: arguably present\n\n## [Game Review]\nThis game could have been so much better but the greed has ruined it like the rest of the dead and dying mmos.\nQuote: \"the greed has ruined it\"\nAnalysis: This quote implies that the developers are prioritizing money over player experience, which is a common trait of Grinding. However, it's not explicitly stated as a mechanic or game design choice.\nConclusion: arguably present\n\n## [Game Review]\nPlay this game at your own risk, dont play to be on top because you will be taken advantage of.\nQuote: \"dont play to be on top because you will be taken advantage of\"\nAnalysis: This quote does not clearly mention a mechanic of [Mechanic List], but it implies that players are encouraged to spend time and money to compete, which is a common trait of Grinding. However, it's not explicitly stated as a required or time-extended mechanic.\nConclusion: arguably present\n\n## [Game Review]\n1500 day one player and I REGRET EVERY MOMENT on this game.\nQuote: None\nAnalysis: N/A\nConclusion: not present"
+  },
+  {
+    "id": "175964453",
+    "matches": [
+      {
+        "quote": "I am a casual gamer at best, and never have I managed to invest 22 hours in the first 2.5 days of playing a game... ever.",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "I'd like to at least state on this point that the mixed reviews and down votes on the game aren't a fair reflection of what the game has to offer and it's future...",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "I am NOT a PVP player generally, but it's a core mechanic if you want to get the most out of this game so I'm willing to learn for this game",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Hunting for loot, doing quests, PVP has all been fantastic.",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "where all other games have tried to implement these mechanics they have always made them feel boring and clunky or lacking - but in TL - well for some reason they have just nailed it.",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "I don't know why but where all other games have tried to implement these mechanics they have always made them feel boring and clunky or lacking -",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "Solid 8/10 game for me; I would give it a 9 or a 10 if the story was a little better beyond the trope of , dark evil overload world destroyer blah blah blah.",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "Otherwise, it'll be free to the public from the 2nd of October (be ready for the the free players flooding the servers)",
+        "analysis": "Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"I am a casual gamer at best, and never have I managed to invest 22 hours in the first 2.5 days of playing a game... ever.\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"I'd like to at least state on this point that the mixed reviews and down votes on the game aren't a fair reflection of what the game has to offer and it's future...\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.\nConclusion: not present\n\n## [Game Review]\nQuote: \"I am NOT a PVP player generally, but it's a core mechanic if you want to get the most out of this game so I'm willing to learn for this game\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"Hunting for loot, doing quests, PVP has all been fantastic.\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.\nConclusion: not present\n\n## [Game Review]\nQuote: \"where all other games have tried to implement these mechanics they have always made them feel boring and clunky or lacking - but in TL - well for some reason they have just nailed it.\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] arguably.\nConclusion: arguably present\n\n## [Game Review]\nQuote: \"I don't know why but where all other games have tried to implement these mechanics they have always made them feel boring and clunky or lacking -\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.\nConclusion: not present\n\n## [Game Review]\nQuote: \"Solid 8/10 game for me; I would give it a 9 or a 10 if the story was a little better beyond the trope of , dark evil overload world destroyer blah blah blah.\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.\nConclusion: not present\n\n## [Game Review]\nQuote: \"Otherwise, it'll be free to the public from the 2nd of October (be ready for the the free players flooding the servers)\"\nAnalysis: Not about topics of [List Of No Inclusion], quote clearly mentions a mechanic of [Mechanic List] (Grinding), main part of the quote fits [Pattern Explanation] not present.\nConclusion: not present"
+  },
+  {
+    "id": "175835624",
+    "matches": [
+      {
+        "quote": "Loving it so far! Alot of these Negative reviews saying that they can't access their skins or can't get into the game - Your skins show up in the Mirror Boutique for your Character and the morphs menu for your morph skins, Not in your storage or inventory :)",
+        "analysis": "This quote is not about topics of [List Of No Inclusion].",
+        "conclusion": "not present"
+      },
+      {
+        "quote": "All in all, It's a beautiful game, The gameplay is nice, It'll be free in a few days, Give it a proper chance before slamming it :)",
+        "analysis": "This quote mentions mechanics of [Mechanic List], specifically \"mirror boutique\" and \"morphs menu\", which are related to character customization.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## Analysis\nQuote: \"Loving it so far! Alot of these Negative reviews saying that they can't access their skins or can't get into the game - Your skins show up in the Mirror Boutique for your Character and the morphs menu for your morph skins, Not in your storage or inventory :)\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nQuote: \"People who can't get in the game - Give it time, Alot of people are trying to get in at once and servers WILL struggle as they will with any game.\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nQuote: \"I had no issues getting into the game immediately on launch or receiving my early access rewards.\"\nAnalysis: This quote is not about topics of [List Of No Inclusion].\nConclusion: not present\n\n## Analysis\nQuote: \"All in all, It's a beautiful game, The gameplay is nice, It'll be free in a few days, Give it a proper chance before slamming it :)\"\nAnalysis: This quote mentions mechanics of [Mechanic List], specifically \"mirror boutique\" and \"morphs menu\", which are related to character customization.\nQuote: This part of the quote fits [Pattern Explanation] as it implies that players must spend time customizing their characters, possibly leading to repetition.\nConclusion: arguably present"
+  },
+  {
+    "id": "176252770",
+    "matches": [
+      {
+        "quote": "Unless you consider wasted time as a cost.",
+        "analysis": "The quote mentions wasting time as a potential cost, implying that the game's mechanics could lead players to spend more time playing than necessary.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "...I don’t recommend the game. ...Limited guild size (70 members)...",
+        "analysis": "The mention of limited guild size suggests that the game is encouraging players to spend more time in the game by limiting their ability to form and participate in larger groups, which could be seen as a mechanic that encourages grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "...the game is completely free, so there’s no harm in giving it a try—",
+        "analysis": "This quote implies that the game's lack of monetary cost might lead players to spend more time playing without realizing the negative consequences of grinding.",
+        "conclusion": "present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"Unless you consider wasted time as a cost.\"\nAnalysis: The quote mentions wasting time as a potential cost, implying that the game's mechanics could lead players to spend more time playing than necessary.\nConclusion: present\n\nQuote: \"...I don’t recommend the game. ...Limited guild size (70 members)...\"\nAnalysis: The mention of limited guild size suggests that the game is encouraging players to spend more time in the game by limiting their ability to form and participate in larger groups, which could be seen as a mechanic that encourages grinding.\nConclusion: present\n\nQuote: \"...the game is completely free, so there’s no harm in giving it a try—\"\nAnalysis: This quote implies that the game's lack of monetary cost might lead players to spend more time playing without realizing the negative consequences of grinding.\nConclusion: present"
+  },
+  {
+    "id": "191872243",
+    "matches": [
+      {
+        "quote": "600 hours in, the balance is still as horrendous as during release, evasion builds just dominate small scale pvp and are still good in large scale",
+        "analysis": "The quote mentions that the game's balance remains poor even after 600 hours of playtime.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Even if you try to avoid RNG with the pity system or the market, you get 3 tokens per dungeon run and you need 320 for an accessory",
+        "analysis": "This sentence implies a repetitive task where players need to complete multiple dungeon runs to acquire a limited number of items (accessories), which suggests Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "On the market, so few items are actually viable we ended up with a regular boss weapon (Daigon staff) more expensive than the newest archboss weapon (don't remember the name, who cares)",
+        "analysis": "The quote highlights that in-game items have low rarity and value, making Grinding necessary to acquire better equipment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "there is only 20% chance to get t2 gear from dungeons so 80% of the time you get something to dismantle",
+        "analysis": "This sentence emphasizes a high level of RNG involved in acquiring rare items, which can lead to repetitive play to obtain desired results.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nQuote: \"600 hours in, the balance is still as horrendous as during release, evasion builds just dominate small scale pvp and are still good in large scale\"\nAnalysis: The quote mentions that the game's balance remains poor even after 600 hours of playtime.\nConclusion: present\n\nQuote: \"Even if you try to avoid RNG with the pity system or the market, you get 3 tokens per dungeon run and you need 320 for an accessory\"\nAnalysis: This sentence implies a repetitive task where players need to complete multiple dungeon runs to acquire a limited number of items (accessories), which suggests Grinding.\nConclusion: arguably present\n\nQuote: \"On the market, so few items are actually viable we ended up with a regular boss weapon (Daigon staff) more expensive than the newest archboss weapon (don't remember the name, who cares)\"\nAnalysis: The quote highlights that in-game items have low rarity and value, making Grinding necessary to acquire better equipment.\nConclusion: arguably present\n\nQuote: \"there is only 20% chance to get t2 gear from dungeons so 80% of the time you get something to dismantle\"\nAnalysis: This sentence emphasizes a high level of RNG involved in acquiring rare items, which can lead to repetitive play to obtain desired results.\nConclusion: arguably present"
+  },
+  {
+    "id": "185933005",
+    "matches": [],
+    "raw_answers": "## Game Review Analysis\n\n\n \nAnalysis: The quote clearly mentions a mechanic of [Mechanic List], specifically the daily list and contracts, which are repetitive tasks. The main part of the quote fits [Pattern Explanation] at least arguably or is implied as Grinding is present in the analysis.\nConclusion: present"
+  },
+  {
+    "id": "178699830",
+    "matches": [
+      {
+        "quote": "NC Soft - Amazon got us a grinding machine, a cluttered map, a terrible script and story.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List], specifically \"grinding machine\", which is present in the list.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "time consuming",
+        "analysis": "The word \"time consuming\" implies that the game's design encourages players to spend more time playing, which fits [Pattern Explanation] at least arguably.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "None",
+        "analysis": "This quote does not mention a mechanic or a topic from [List Of No Inclusion], but it does express a negative sentiment towards the game's design.",
+        "conclusion": "not present"
+      }
+    ],
+    "raw_answers": "## [Game Review]\nI've waited for 20 something years for the spiritual succesor of Linage 2.\n\nQuote: \"NC Soft - Amazon got us a grinding machine, a cluttered map, a terrible script and story.\"\nAnalysis: The quote clearly mentions a mechanic of [Mechanic List], specifically \"grinding machine\", which is present in the list.\nConclusion: present\n\n## [Game Review]\nMMORPGs like this are just money grabs and time consuming pieces of pseudo nostalgia.\n\nQuote: \"time consuming\"\nAnalysis: The word \"time consuming\" implies that the game's design encourages players to spend more time playing, which fits [Pattern Explanation] at least arguably.\nConclusion: present\n\n## [Game Review]\nStay away if you can\n\nQuote: None\nAnalysis: This quote does not mention a mechanic or a topic from [List Of No Inclusion], but it does express a negative sentiment towards the game's design.\nConclusion: not present\n\nNote: The first and second quotes indicate that Grinding is present in the review, while the third quote does not provide enough information to determine its presence."
+  },
+  {
+    "id": "194233301",
+    "matches": [
+      {
+        "quote": "The game feels like a chore or a responsibility.",
+        "analysis": "The quote clearly mentions a mechanic of Co-Op Dungeons (#5 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present, arguably. [1] Time Extension does not apply as there is no mention of time extension.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "For whatever reason this game has cultivated a pretty soft group of players, and they end up abusing exploits etc to further themselves and wonder why they are unhappy with how the game is going.",
+        "analysis": "The quote clearly mentions a mechanic of Resistance Contracts (#5 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present. [2] Exploit Competitive applies.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Free farmable drops working towards high tier powerful costly items are constantly nerfed, to artificially drive up the prices of said extremely valuable sought after items (archboss weapons)",
+        "analysis": "The quote clearly mentions a mechanic of Weekly Contracts (#4 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present. [1] Time Extension does not apply.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I could continue basically endlessly but you get the point.",
+        "analysis": "The quote clearly implies Grinding is present, arguably. No specific mechanic is mentioned, but the context suggests Grinding is present.",
+        "conclusion": "arguably present"
+      }
+    ],
+    "raw_answers": "## Game Review\nQuote: \"The game feels like a chore or a responsibility.\"\nAnalysis: The quote clearly mentions a mechanic of Co-Op Dungeons (#5 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present, arguably. [1] Time Extension does not apply as there is no mention of time extension.\nConclusion: arguably present\n\nQuote: \"For whatever reason this game has cultivated a pretty soft group of players, and they end up abusing exploits etc to further themselves and wonder why they are unhappy with how the game is going.\"\nAnalysis: The quote clearly mentions a mechanic of Resistance Contracts (#5 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present. [2] Exploit Competitive applies.\nConclusion: present\n\nQuote: \"Free farmable drops working towards high tier powerful costly items are constantly nerfed, to artificially drive up the prices of said extremely valuable sought after items (archboss weapons)\"\nAnalysis: The quote clearly mentions a mechanic of Weekly Contracts (#4 in [Mechanic List]), and it fits the Pattern Explanation as Grinding is present. [1] Time Extension does not apply.\nConclusion: present\n\nQuote: \"I could continue basically endlessly but you get the point.\"\nAnalysis: The quote clearly implies Grinding is present, arguably. No specific mechanic is mentioned, but the context suggests Grinding is present.\nConclusion: arguably present"
+  }
+]

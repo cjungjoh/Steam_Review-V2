@@ -1,0 +1,70 @@
+[
+  {
+    "matches": [
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "don",
+        "explanation": "The reviewer is warning players about the game's early access system, which requires a specific commitment to play at designated times, and if not played on time, they lose progress.",
+        "indicator": "definitely"
+      }
+    ],
+    "id": "175826499"
+  },
+  {
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer mentions that they have spent an excessive amount of time playing the game (100+ hours) and still finds it 'junk', indicating a sense of repetitive tedium that is characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no indication in the review that the game requires players to play at specific times or dates, so this pattern does not appear to be present.",
+        "indicator": ""
+      }
+    ],
+    "id": "175826573"
+  },
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "This matches because the review implies that the game requires players to spend time on repetitive tasks (in this case, consuming consumable items) without providing a clear alternative or refund option.",
+      "indicator": ": debatable"
+    }
+  ],
+  [
+    {
+      "matches": [
+        {
+          "pattern": "Grinding",
+          "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+          "explanation": "The reviewer mentions the need to spend time managing multiple currencies and completing daily quests to progress, indicating repetitive gameplay mechanics.",
+          "indicator": "definitely"
+        }
+      ]
+    },
+    {
+      "matches": []
+    }
+  ],
+  {
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "No explicit mention of grinding, but the review mentions that the combat mechanics are slow and clunky, which might encourage players to spend more time playing in order to make progress.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "No mention of specific times or dates required for progression, but the review does mention that if the developers can modernize the combat, the game could 'truly stand out in a crowded genre'. This implies that players may feel obligated to play regularly to experience the full potential of the game.",
+        "indicator": "debatable"
+      }
+    ],
+    "id": "175827076"
+  }
+]

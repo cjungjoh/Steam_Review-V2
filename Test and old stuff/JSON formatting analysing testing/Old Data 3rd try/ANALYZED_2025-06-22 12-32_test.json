@@ -1,0 +1,153 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game. He feels like he has a disadvantage if he doesn't do the repetetive daily quests.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "so its all dps classes for max loot chance, so no point in playing tank or healer really.",
+        "explanation": "Even tho the author mentions picking a certain class increases 'max loot chance' (which is an indicator for grinding), he complains here about the bad balancing of the game, since people are forced to pick a certain class for more efficient Grinding. This is mainly a sign of bad game design overall and should only be arguably a sign of grinding.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "took 45 min to find a healer for a dungeon",
+        "explanation": "Even if a time is mentioned, it relates to the party-finder system which does not need the player to play at a specific time. It is totally normal to wait for matchmaking and not avoidable.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "explanation": "The patch did indeed introduce a party matchmaking system, but the reviewer seems skeptical of its effectiveness.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer mentions grinding as part of their experience with the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "6th Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago. and blame the servers on it.",
+        "explanation": "The reviewer seems frustrated with the game's party system.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "- I love junk",
+        "explanation": "The reviewer seems to be joking about grinding.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "- I love junk",
+        "explanation": "The reviewer's tone suggests that they may have been grinding.",
+        "indicator": "arguable"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game. He feels like he has a disadvantage if he doesn't do the repetetive daily quests.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "so its all dps classes for max loot chance, so no point in playing tank or healer really.",
+        "explanation": "Even tho the author mentions picking a certain class increases 'max loot chance' (which is an indicator for grinding), he complains here about the bad balancing of the game, since people are forced to pick a certain class for more efficient Grinding. This is mainly a sign of bad game design overall and should only be arguably a sign of grinding.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "'to keep track of daily quests that must be done or you will get owned in pvp'",
+        "explanation": "The 'daily quests' is a form of grinding, especially in this case because the author mentioned the PvP aspect of the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

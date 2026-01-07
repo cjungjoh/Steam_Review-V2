@@ -1,0 +1,73 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Quote\": \"100+ hours later - still junk.\",",
+        "analysis": "No Dark Game Design Pattern mentioned, as it does not require players to play at specific times.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "\"Quote\": \"10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\",",
+        "analysis": "This quote mentions a mechanic from the List Of No Inclusion -> Group-Only Issues, as it discusses Party Matchmaking. Therefore, this quote does not meet the criteria.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "\"Quote\": \"240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.\",",
+        "analysis": "This quote implies that the game's design encourages players to log off or quit at specific times, as mentioned by the player \"Thanks AGS and NCSoft! I love playing hot junk\". However, without clear evidence that this mechanic causes a significant loss of value for players if they do not play at those times, it is difficult to conclude.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "\"Quote\": \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\",",
+        "analysis": "This quote implies that the game's design encourages players to log off or quit at specific times, but only argues against the server being a problem.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "\"Quote\": \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play. Dungeons are the best part of the game. PVP is dookie.\",",
+        "analysis": "This quote does not explicitly mention playing at specific times.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "- \"Quote\": \"100+ hours later - still junk.\"\n\"Analysis\": No Dark Game Design Pattern mentioned, as it does not require players to play at specific times.\n\"Conclusion\" \"\"\n\n- \"Quote\": \"10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n\"Analysis\": This quote mentions a mechanic from the List Of No Inclusion -> Group-Only Issues, as it discusses Party Matchmaking. Therefore, this quote does not meet the criteria.\n\"Conclusion\" \"\"\n\n- \"Quote\": \"240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.\"\n\"Analysis\": This quote implies that the game's design encourages players to log off or quit at specific times, as mentioned by the player \"Thanks AGS and NCSoft! I love playing hot junk\". The phrase 'hot junk' can be argued as an indicator that the game is required to be played during certain hours to keep progress. However, without clear evidence that this mechanic causes a significant loss of value for players if they do not play at those times, it is difficult to conclude.\n\"Conclusion\" \"\"\n\n- \"Quote\": \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\"\n\"Analysis\": This quote implies that the game's design encourages players to log off or quit at specific times, but only argues against the server being a problem.\n\"Conclusion\" \"\"\n\n- \"Quote\": \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play. Dungeons are the best part of the game. PVP is dookie.\"\n\"Analysis\": This quote does not explicitly mention playing at specific times.\n\"Conclusion\" \"\""
+  },
+  {},
+  {},
+  {},
+  {},
+  {},
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "text_snippet": "",
+        "analysis": "Quote: \"shit game shit combat\" does not fit the Pattern Explanation of Playing By Appointment, as it is a general expression of frustration and dissatisfaction with the game's quality, rather than requiring players to play at specific times or dates.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Quote: \"i dont need another lost ark korean mmo published by amazon\" does not fit the Pattern Explanation of Playing By Appointment, as it is an expression of personal preference and dissatisfaction with the existence of similar games, rather than a requirement to play at specific times or dates.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "- \"Quote\": \"shit game shit combat\"\n- \"Analysis\": This quote does not fit the Pattern Explanation of Playing By Appointment, as it is a general expression of frustration and dissatisfaction with the game's quality, rather than requiring players to play at specific times or dates.\n- \"Conclusion\": No relevance.\n\n- \"Quote\": \"i dont need another lost ark korean mmo published by amazon\"\n- \"Analysis\": This quote does not fit the Pattern Explanation of Playing By Appointment, as it is an expression of personal preference and dissatisfaction with the existence of similar games, rather than a requirement to play at specific times or dates.\n- \"Conclusion\": No relevance.\n\nThere are no quotes that meet the conditions for analyzing the Dark Game Design Pattern: Playing By Appointment."
+  },
+  {},
+  {},
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "text_snippet": "\"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"",
+        "analysis": "This quote mentions a problem with disconnections, which could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "\"Been 2-3 hours from release and half of people has login problems nice\"",
+        "analysis": "This quote mentions a problem with login issues, which could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "- \"Quote\": \"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\n- \"Analysis\": This quote mentions a problem with disconnections, which could be related to the Dark Game Design Pattern: Playing By Appointment. However, it does not specify that players are required to play at specific times or dates.\n- \"Conclusion\": \n\n- \"Quote\": \"Been 2-3 hours from release and half of people has login problems nice\"\n- \"Analysis\": This quote mentions a problem with login issues, which could be related to the Dark Game Design Pattern: Playing By Appointment. However, it does not specify that players are required to play at specific times or dates.\n- \"Conclusion\": \n\n- \"Quote\": \"day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\n- \"Analysis\": This quote mentions a problem with disconnections, which could be related to the Dark Game Design Pattern: Playing By Appointment. However, it does not specify that players are required to play at specific times or dates.\n- \"Conclusion\": \n\n- \"Quote\": \"Been 2-3 hours from release and half of people has login problems nice\"\n- \"Analysis\": This quote mentions a problem with login issues, which could be related to the Dark Game Design Pattern: Playing By Appointment. However, it does not specify that players are required to play at specific times or dates.\n- \"Conclusion\":"
+  },
+  {}
+]

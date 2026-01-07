@@ -1,0 +1,57 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The reviewer expected to finish the game or at least have a sense of progress after 100+ hours, but instead, they are still stuck with 'junk'. This matches the Temporal Dark Pattern definition as it takes more time than the player expected."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "Similar to the first match, the reviewer expected to get something out of their 180+ hours of playtime, but instead, they are stuck with 'junk'. This also matches the Temporal Dark Pattern definition."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "240+ hours - Dungeon system is actually terrible...",
+        "explanation": "The reviewer expected to enjoy their 240+ hours of playtime, but instead, they experienced a poor dungeon system. This also takes more time than the player expected."
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Pattern",
+        "text_snippet": "even if you don't get past the tutorial",
+        "explanation": "The player's expectation of time commitment (completing the game) is significantly at odds with the actual time required (not even getting past the tutorial), making them feel like they wasted their time"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The player's expectation of the time commitment required to find a healer was significantly at odds with the actual time it took (45 minutes). This led to feelings that their time was 'wasted'."
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "the combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review suggests that the game's combat mechanics take more time than players expected to successfully play, which matches the definition of Temporal Dark Pattern."
+      },
+      {
+        "pattern": "Temporal Dark Patterns",
+        "text_snippet": "it feels like a beautiful world with a missed opportunity at its core.",
+        "explanation": "The review implies that the game's lack of modern combat mechanics wastes players' time, which is another characteristic of Temporal Dark Pattern."
+      }
+    ]
+  }
+]

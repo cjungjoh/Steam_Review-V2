@@ -1,0 +1,58 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "This quote implies that the game mechanic of 'early access' has a limitation (the inability to refund) that may be against the player's best interests, indicating a possible instance of the Dark Game Design Pattern: Playing By Appointment. The inability to refund is explicitly mentioned as a condition, which suggests that the game requires players to play at specific times (in this case, when early access is available), rather than allowing them to choose their own schedule.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The inability to refund suggests that if players don't play at the specified time, they will lose out on their investment. This aligns with the concept of 'withering' where the reward loses its value if players don't attend."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. dont buy early access. it wont let you refund.\nQuote-Explanation: This quote implies that the game mechanic of \"early access\" has a limitation (the inability to refund) that may be against the player's best interests, indicating a possible instance of the Dark Game Design Pattern: Playing By Appointment.\n\n2. \n(no valid quotes found)",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"dont buy early access. it wont let you refund.\"\n- **Extraction_Analysis:**\n    Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players.\n    This quote implies that the game mechanic of \"early access\" has a limitation (the inability to refund) that may be against the player's best interests, indicating a possible instance of the Dark Game Design Pattern: Playing By Appointment. The inability to refund is explicitly mentioned as a condition, which suggests that the game requires players to play at specific times (in this case, when early access is available), rather than allowing them to choose their own schedule.\n    [Mechanic List] check: Early Access\n        - Identified Mechanic: Early Access\n        - Check how the mentioned Dark Condition applies:\n            [1] withering: Arguably Applies \n                Explanation: The inability to refund suggests that if players don't play at the specified time, they will lose out on their investment. This aligns with the concept of \"withering\" where the reward loses its value if players don't attend.\n    **Extraction_Dark_Conditions:** \n        [1] withering: Arguably Applies"
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.",
+        "analysis": "This quote does not show the pattern 'Playing By Appointment' as it does not imply that players are required to play at specific times or dates. The phrase \"partys breaking\" suggests an issue with party stability, which is covered by [List Of No Inclusion].",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not imply a 'withering' of reward value due to non-attendance, so there is no indication of [1] withering."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\n1. Quote-Explanation: This quote implies that the game's party-breaking mechanic (expelling players from parties) is not being properly managed, causing issues for users.\n\n2. \"But this should be noted as you are ruining experience of users within dungeons.... terrible\"\n2. Quote-Explanation: This sentence appears to mention a specific issue related to parties breaking down, which could be related to the party-breaking mechanic mentioned in the previous quote.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\n- **Extraction_Analysis:**\n    - This quote does not show the pattern 'Playing By Appointment' as it does not imply that players are required to play at specific times or dates. The phrase \"partys breaking\" suggests an issue with party stability, which is covered by [List Of No Inclusion].\n        - **[Mechanic List]**: No game mechanic identified.\n        - **[Pattern Explanation]**: Playing By Appointment requires that players play at specific times (and/or dates) as defined by the game, rather than the players. There is no indication in this quote that the game requires players to play at specific times or dates.\n        - **[Dark Conditions]**:\n            - [1] withering: Does Not Apply\n            - The quote does not imply a 'withering' of reward value due to non-attendance, so there is no indication of [1] withering. \n    - **Extraction_Dark_Conditions:** \n        - [1] withering: Does Not Apply"
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote mentions a game mechanic, specifically the inability to refund items due to consumables. The Mechanic List under \"Consumable Items\" supports this identification. However, I could not identify any Dark Condition that applies to this quote. According to the Pattern Explanation, Playing By Appointment is only considered “Dark” if at least one [Dark Condition] applies. In this case, no [Dark Conditions] are mentioned or implied. Therefore, I conclude that this quote does not match the pattern of Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no indication in the quote that the reward value would decrease if players don't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\nQuote-Explanation: This quote mentions a game mechanic, specifically the inability to refund items due to consumables, which is listed in the Mechanics Table under \"Consumable Items\".",
+    "scratchbook": "**Scratchpad Entry 1:**\n\n- **Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n- **Extraction_Analysis:**\n    This quote mentions a game mechanic, specifically the inability to refund items due to consumables. The Mechanic List under \"Consumable Items\" supports this identification.\n    However, I could not identify any Dark Condition that applies to this quote. According to the Pattern Explanation, Playing By Appointment is only considered \"Dark\" if at least one [Dark Condition] applies. In this case, no [Dark Conditions] are mentioned or implied.\n    Therefore, I conclude that this quote does not match the pattern of Playing By Appointment.\n\n- **Extraction_Dark_Conditions:**\n    [1] withering: Does Not Apply \n        Explanation: There is no indication in the quote that the reward value would decrease if players don't attend at those times."
+  }
+]

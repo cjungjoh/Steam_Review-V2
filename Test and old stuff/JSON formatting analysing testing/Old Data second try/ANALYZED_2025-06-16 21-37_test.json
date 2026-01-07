@@ -1,0 +1,59 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "dont buy early access.",
+        "explanation": "The player is restricted from playing at their own convenience, as they would need to pay for the privilege of accessing the game before it's fully developed, which could lead to a situation where players feel pressured to spend money on something that may not be worth it.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  "{ \"id\": \"175826573\", \"matches\": [{ \"pattern\": \"Grinding\", \"text_snippet\": \"100+ hours later - still junk.\", \"explanation\": \"The reviewer continues to play the game despite already spending hundreds of hours, indicating that the game's design is coercing them into continuing to spend time in the game.\", \"indicator\": \"definitly\" }, { \"pattern\": \"Playing By Appointment\", \"text_snippet\": \"Game has melted my mind. IT is a P2W game. but I will say it is enjoyable.\", \"explanation\": \"The reviewer mentions that they can get good progress being free to play, implying that the game requires players to play at specific times (and or dates) as defined by the game to make progress.\", \"indicator\": \"debatable\" }] }",
+  {
+    "id": "<REVIEW_ID>",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to extend the game's duration and also tends to take advantage of player's competitive nature.",
+        "explanation": "The review mentions 'even if you dont get past the tutorial', implying that even after completing a relatively short portion of the game, players are already motivated to continue playing due to their competitive nature. This is indicative of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The review mentions daily quests, which implies a repetitive and tedious gameplay mechanic.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no mention of specific play times or schedules in the review, so this pattern does not match.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "If the developers can modernize the combatâperhaps by making it more action-oriented or providing players with greater control over their attacks and abilitiesâ[b]Throne and Liberty[/b] could truly stand out in a crowded genre.",
+        "explanation": "The review mentions that grinding (repetitive and tedious gameplay) is necessary to make progress, implying that the current combat mechanics are too slow and clunky, forcing players to spend unnecessary time playing the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "This pattern is not present in the review.",
+        "indicator": ""
+      }
+    ]
+  }
+]

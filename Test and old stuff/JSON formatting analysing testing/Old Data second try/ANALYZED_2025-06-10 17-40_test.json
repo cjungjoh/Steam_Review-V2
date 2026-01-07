@@ -1,0 +1,50 @@
+[
+  {
+    "id": "175826499",
+    "matches": []
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.\nThird Edit: 10/17 - Patch was put out at midnight... Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer is performing repetitive and tedious game mechanics, playing the game for a long time (100+ hours) without getting any satisfaction or progress, which matches the Grinding pattern definition."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Fourth Edit: 10/19 - 200+ hours meh.",
+        "explanation": "The reviewer mentions that they have spent a lot of time playing the game (200+ hours) and it's just 'meh', which implies that they are forced to play at specific times or dates, matching the Playing By Appointment pattern definition."
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The reviewer is forced to repeat tedious daily quests to avoid losing progress in PvP, which is a classic example of grinding"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "must be done or you will get owned in pvp",
+        "explanation": "The game requires the player to complete daily quests at specific times (or dates) to avoid losing progress in PvP, which is an example of Playing By Appointment"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the sole purpose of extending the game's duration",
+        "explanation": "The review mentions that the game requires repetitive and tedious mechanics, which is a characteristic of Grinding dark pattern."
+      }
+    ]
+  }
+]

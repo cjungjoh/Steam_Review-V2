@@ -1,0 +1,123 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "explanation": "This snippet matches the pattern of Grinding as it describes a repetitive and tedious task (daily quests) with an emphasis on time invested over skill.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This sentence describes daily quests as repetitive and boring tasks, aligning with the criteria of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This snippet implies that players needlessly spend time on repetitive tasks (completing daily quests) or risk being at a disadvantage in competitive play.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats.\nBut whats the point in having 75 str 75 dex and 60 perception, and not doing any damage to your enemies at all? \nWhile mages and crossbow users can one shot you.",
+        "explanation": "This quote implies that players must spend time acquiring attributes with little utility for their intended class role (rogue), which suggests repetitive and tedious tasks.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "This quote matches the pattern because it describes a repetitive task (grinding) that the player feels they need to spend more time on, implying frustration and negative experience. The phrase 'like I've already done' emphasizes the time invested, suggesting that the mechanic is emphasizing the time over skill, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "under 5 hours u are lvl 50.... best mmp experince!",
+        "explanation": "This sentence implies that the game's design encourages players to spend more time grinding to reach certain milestones, which seems excessive and frustrating.",
+        "indicator": "arguable"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "running out of the black circle when the boss grips someone is annoying",
+        "explanation": "This quote matches the pattern as it describes a repetitive task that requires the player to constantly reposition themselves, indicating a lack of skill or ability to adapt.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in PvP",
+        "explanation": "This quote matches the pattern because it implies a repetitive task (daily quests) that players must complete to stay competitive, which aligns with the criteria of Grinding. The phrase 'or you will get owned in PvP' suggests that failure to complete these tasks would result in disadvantageous gameplay, further supporting this interpretation.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

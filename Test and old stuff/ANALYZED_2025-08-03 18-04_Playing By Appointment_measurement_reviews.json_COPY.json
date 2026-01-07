@@ -1,0 +1,495 @@
+[
+  {
+    "id": "195752360",
+    "matches": [
+      {
+        "quote": "The game started as a fun game with nice visuals, but progressively made more and more time consuming and p2w.",
+        "analysis": "This quote mentions a mechanic of Co-Op Dungeons (Dailies, Daily Quests), which has a Dark Condition that applies if the mechanic is Withering.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "195768275",
+    "matches": []
+  },
+  {
+    "id": "195796812",
+    "matches": []
+  },
+  {
+    "id": "195820686",
+    "matches": []
+  },
+  {
+    "id": "195868824",
+    "matches": []
+  },
+  {
+    "id": "195876679",
+    "matches": [
+      {
+        "quote": "The gap between new and returning players and those who have been playing everyday is just too massive...",
+        "analysis": "This part of the quote mentions a significant gap, implying that there's a limited window for participation, similar to the concept of \"withering\" in the Dark Game Design Pattern.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "...the micro transactions continue to drag the game down.",
+        "analysis": "This quote implies that the game is influenced by external factors (microtransactions), which could be seen as a mechanic that requires players to participate at specific times or face consequences, similar to \"withering\".",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "195892590",
+    "matches": [
+      {
+        "quote": "Game freezes when I try to log-in",
+        "analysis": "This quote mentions a specific issue with logging in, but there is no direct mention of a time-sensitive mechanic or a reward that would \"withering\" if not attended. However, the quote does imply a sense of frustration and potential consequence (game freezing), which could be related to the Dark Pattern Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "There are phases after new content is being added, where people get back into the game",
+        "analysis": "This quote mentions a phase that occurs after new content is added, but it does not imply a specific time or date for participation. However, it could be argued that this phrase implies a sense of obligation to participate in certain events (e.g., when new content is added), which might be seen as related to the Dark Pattern Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Events always felt very repetitive",
+        "analysis": "This quote does not explicitly mention a time-sensitive mechanic or a reward that would \"withering\" if not attended. However, it implies a sense of obligation or expectation to participate in certain events (e.g., daily/weekly quests), which might be seen as related to the Dark Pattern Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "at some point, it starts to feel like work, instead of a game",
+        "analysis": "This quote implies a sense of obligation or expectation to constantly perform certain actions (e.g., completing daily/weekly quests) in order to maintain engagement. While not explicitly stating that the reward would \"withering\" if not attended, this phrase suggests a potential consequence for not meeting these expectations.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "This game should have been taken a whole another year to get out of beta",
+        "analysis": "This quote does not directly mention a time-sensitive mechanic or a reward that would \"withering\" if not attended. However, it implies a sense of frustration and potential consequence (the game is not considered finished), which could be related to the Dark Pattern Playing By Appointment.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "195943532",
+    "matches": []
+  },
+  {
+    "id": "195988687",
+    "matches": [
+      {
+        "quote": "I wanted to farm contracts but that got boring quick.",
+        "analysis": "The quote implies frustration with a mechanic of Weekly Contracts, which is mentioned in the Mechanics List as having a Dark Condition of Withering.",
+        "conclusion": "Arguably present"
+      },
+      {
+        "quote": "The weapon leveling was strange also... how do i use the crossbow 2x and get a lvl up whenever i Mainly use the Broad sword and never get a lvl up....",
+        "analysis": "The quote implies frustration with the level-up system for specific weapons, which is related to the mechanic of Weapon Leveling.",
+        "conclusion": "Arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196017627",
+    "matches": [
+      {
+        "quote": "The current event Fortune's Calling is the most brazen ballsy pay-to-win cash grab that I've ever seen or heard of from a video game.",
+        "analysis": "The review mentions the \"current event\" as a pay-to-win mechanic, implying a specific schedule for this event.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196043326",
+    "matches": [
+      {
+        "quote": "These currencies (money, gems of various grades and colours) allow you to upgrade armour weapons and skills.",
+        "analysis": "Refers to the use of currencies in the game, which overlaps with [Mechanic List] - Currencies (overlapping slowing growth progress down).",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The new 4-star dungeon came out this week and the final bosses loot table includes a chest that has a 74% to drop Tier 1 garbage!",
+        "analysis": "Refers to a mechanic from [Mechanic List] - Loot tables (specifically, limited number of completions per day and chance to drop \"garbage tier 1\" gear).",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The system allows guilds to unite and create Zerg-like group that decimate single players and small guilds.",
+        "analysis": "Refers to the PVP system, which is a mechanic from [Mechanic List] - PVP (specifically, teamplay mechanics).",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Targeting sucks, Skill/spell orientation (directional effects) follow your mouse, not the direction you are facing...",
+        "analysis": "Refers to a problem with the game's targeting system, which is related to [Mechanic List] - PVP (specifically, movement mechanics).",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196112600",
+    "matches": []
+  },
+  {
+    "id": "196126489",
+    "matches": []
+  },
+  {
+    "id": "196147254",
+    "matches": []
+  },
+  {
+    "id": "196181103",
+    "matches": [
+      {
+        "quote": "Log in, do the peace boss, do 3 coop dungs, spend 1hr in open dung, do boss, log out.",
+        "analysis": "Daily Quests are mentioned, which is a mechanic of [Mechanic List]. The quote implies that players must perform these actions daily to progress.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "and like that every single day.",
+        "analysis": "This phrase reinforces the idea that daily quests have a time-based component, implying a requirement for players to log in at specific times to participate.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196182461",
+    "matches": [
+      {
+        "quote": "Every zone feels dead, i went about 20 levels before i seen a single player in the same zone that was afk in a city.",
+        "analysis": "Analysis: This quote mentions a specific gameplay mechanic, which is the feeling of emptiness or desolation in certain zones. The use of the word \"zone\" and the implication that players are not interacting with each other could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "1hr queue for the first dungeon only to get nothing at the end because 'low contribution' because some ran to the end and basically one shot the boss.",
+        "analysis": "Analysis: This quote mentions a specific gameplay mechanic, which is the queue system for dungeons. The mention of \"low contribution\" and the implication that players are not contributing enough to the group's success could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The store is a bloody joke, though some of the costumes are really cool....They have like 1 costume available per week or something.",
+        "analysis": "Analysis: This quote mentions a specific gameplay mechanic, which is the availability and frequency of rewards in the store. The mention of limited items and the implication that players may not be able to access them regularly could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Combat for casters is sluggish, i find myself being slid across the ground back to where i was.",
+        "analysis": "Analysis: This quote mentions a specific gameplay mechanic, which is the feel of frustration or annoyance with the game's mechanics. The use of words like \"sluggish\" and \"slid across the ground\" could be related to the Dark Game Design Pattern: Playing By Appointment.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196230999",
+    "matches": [
+      {
+        "quote": "I am currently in one of the top 3 guilds on NAW and I get it i dont expect guild wanting to challenge us in a Guild vs Guild event cause they will most likely just get rolled",
+        "analysis": "The game has different levels of pvp, but only becomes fun and competitive when the playerbase participates. This implies that the game requires players to be present at specific times (e.g., night time pvp) to participate in events.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Conflict bosses and were fun a large scale pvp event that you participate in up to 4-5 times a day then they changed it now theres fewer world boss spawns and even less incentive to do pvp bosses",
+        "analysis": "The game originally had a system where players could participate in events (e.g., Conflict bosses) multiple times a day, but this has been reduced.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Then even if my queue pops I have to pray I dont get cursed with what is known in the arena scene as winner's favor",
+        "analysis": "The game has a ranked queue system, but players may be matched with teams that are significantly better than them, which can give them an unfair advantage.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Combat balance and changes concurrent, they gutted the lease populated role/class in the game healer (yes i play healer) we are currently doing a 48v48 tournament in game",
+        "analysis": "The game has changed the combat balance to favor certain roles over others (e.g., DPS classes), which may have reduced the enjoyment for players who prefer support roles like healers.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196297860",
+    "matches": []
+  },
+  {
+    "id": "196343623",
+    "matches": [
+      {
+        "quote": "you have to walk away from the game for 30min",
+        "analysis": "This quote implies that players can't avoid the open map PvP events, and their participation is made impossible due to the high-level players camping spawn points. The lack of an option to not participate but still access the area for questing is a mechanic mentioned in the Mechanic List.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196377027",
+    "matches": [
+      {
+        "quote": "PvE Grind is Minimal: Unlike the grueling grind of L2, here you burn through your daily grind quota (via tokens and resistances) in about 30–45 minutes.",
+        "analysis": "The quote mentions a \"daily grind quota\" which requires players to spend time on it at specific times.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "PvE Grind is Minimal: Unlike the grueling grind of L2, here you burn through your daily grind quota (via tokens and resistances) in about 30–45 minutes.",
+        "analysis": "The quote implies that players must complete their daily grind at specific times to progress.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "PvE Grind is Minimal: Unlike the grueling grind of L2, here you burn through your daily grind quota (via tokens and resistances) in about 30–45 minutes.",
+        "analysis": "The quote mentions a \"daily grind\" which requires players to participate at specific times.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196417536",
+    "matches": [
+      {
+        "quote": "and just use the same recycled content and assets for everything.",
+        "analysis": "This quote mentions the game's use of recycled content, which is a mechanic mentioned in the list. However, without further context on how this affects gameplay or player progression, it's difficult to determine if Playing By Appointment applies.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196421397",
+    "matches": [
+      {
+        "quote": "The combat was kind of ridiculously demanding.",
+        "analysis": "The review mentions a mechanic that requires specific actions or inputs (agility, certain bonuses) during fights.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196446475",
+    "matches": [
+      {
+        "quote": "My exp is that playing this game solo is not happening , you need a guild or starve for Gear score.",
+        "analysis": "This quote implies that players who want to progress in the game must be part of a guild, and if they don't have one, they risk losing gear score.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "If you want to go hard on the game there are guilds like that. only issue is you need 5.5k+ GS to get in them.",
+        "analysis": "This quote mentions a requirement of having at least 5.5k GS to join these guilds, which implies a time-sensitive mechanic.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "As healers and tanks not so much. Heard story's of people not spending a dime to people spending hundreds apon hundres to get the best gear.",
+        "analysis": "This quote highlights a disparity in gear acquisition for different roles, with healers and tanks having less access to the necessary gear.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "AH uses cash shop currency.",
+        "analysis": "This quote mentions that the game's AH (auto-battler) uses cash shop currency, which implies a monetization model where players can buy in-game items with real money.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "If you like pvp games this might tickle your fancy but nothing more. AH is not new player friendly and is predatory to get you to buy in game currency if you do not have the time to sink in to the game.",
+        "analysis": "This quote implies that the game's monetization model, particularly with cash shop currency, is designed to encourage players to spend money, even if they don't have enough time to play the game.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196469207",
+    "matches": [
+      {
+        "quote": "Even hardcore players grew tired of this be on x amount of days of week and you must play between y hours if you want to do things.",
+        "analysis": "The quote mentions a specific schedule requirement for players, implying that players need to be available at certain times (e.g. \"be on x amount of days of week\") to participate in game content.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "You aren't going to see those epic battles or large sieges that was shown.",
+        "analysis": "The quote implies that the game's design is based on a schedule (e.g. showing only certain events) and doesn't allow for spontaneity, which can be seen as a requirement of Playing By Appointment.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "196512115",
+    "matches": [
+      {
+        "quote": "New player and i dont recommend anyone to spend money on this, they Nerf players but forget to make mobs / npc follow with those.",
+        "analysis": "Analysis of mechanic related quote for Playing By Appointment",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "You cant even complete main quest around level 50/51, those instanced mobs/npc are way to powerful so you just spend hours and hours just to get one single part done",
+        "analysis": "Analysis of mechanic related quote for Playing By Appointment",
+        "conclusion": "present"
+      },
+      {
+        "quote": "So save your time for something that is fun to play and not something you would struggle for hours to do.",
+        "analysis": "Analysis of mechanic related quote for Playing By Appointment",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "177880676",
+    "matches": []
+  },
+  {
+    "id": "177931212",
+    "matches": []
+  },
+  {
+    "id": "178203345",
+    "matches": [
+      {
+        "quote": "None",
+        "analysis": "N/A",
+        "conclusion": "N/A"
+      },
+      {
+        "quote": "None",
+        "analysis": "N/A",
+        "conclusion": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "178355604",
+    "matches": []
+  },
+  {
+    "id": "178402761",
+    "matches": []
+  },
+  {
+    "id": "178470539",
+    "matches": []
+  },
+  {
+    "id": "178789286",
+    "matches": []
+  },
+  {
+    "id": "178861946",
+    "matches": [
+      {
+        "quote": "I was forced to quit since you need a well organized guild just to gear up and even then the chances of getting what you need is 0%.",
+        "analysis": "This quote mentions the requirement for a well-organized guild to gear up, which implies that there is a limited window or schedule for players to participate.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The loot is distributed based on contribution as if I'm not right there contributing...",
+        "analysis": "The quote highlights the idea of timed contributions, implying that players' efforts are tied to specific times or schedules.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "179190478",
+    "matches": []
+  },
+  {
+    "id": "179299203",
+    "matches": []
+  },
+  {
+    "id": "179320400",
+    "matches": []
+  },
+  {
+    "id": "179383310",
+    "matches": []
+  },
+  {
+    "id": "179394002",
+    "matches": []
+  },
+  {
+    "id": "179648149",
+    "matches": []
+  },
+  {
+    "id": "179679356",
+    "matches": []
+  },
+  {
+    "id": "181984549",
+    "matches": []
+  },
+  {
+    "id": "183570781",
+    "matches": [
+      {
+        "quote": "if you are casual dont pick this game.",
+        "analysis": "This quote is related to a mechanic of [Mechanic List], specifically mentioning that players may miss out on rewards if they don't play at specific times (casual mode and RNG stats).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "giving your life in exchange for RNG stats",
+        "analysis": "This quote implies that the game requires players to engage in a certain activity (given their life) at specific times, potentially losing out on rewards if they don't.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "183826421",
+    "matches": [
+      {
+        "quote": "The gameplay needs to be RECONSIDERED,",
+        "analysis": "This quote does not mention a specific mechanic, and its context seems to be about overall game design or balance rather than a particular mechanism like those listed in the Mechanic List. (Discarded)",
+        "conclusion": ""
+      },
+      {
+        "quote": "The Abyssal Contract Tokens are very rewarding because they're tied to your daily progress.",
+        "analysis": "This quote mentions an existing mechanic from the list (Abyssal Contract Tokens) and implies a connection between its use and the player's progress. The reward loss due to not spending tokens before their cap could be considered a \"withering\" condition, implying that this mechanic might fit the Playing By Appointment pattern.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "184078239",
+    "matches": [
+      {
+        "quote": "tab target=0 skill expression",
+        "analysis": "This phrase implies a requirement or restriction on player behavior (in this case, using tab targeting), which might be related to the mechanics of Co-Op Dungeons (Dailies, Daily Quests) from the [Mechanic List]. Conclusion: Arguably Present",
+        "conclusion": "Arguably Present"
+      }
+    ]
+  },
+  {
+    "id": "185274684",
+    "matches": []
+  },
+  {
+    "id": "186345831",
+    "matches": [
+      {
+        "quote": "700+ logged hours, if Throne & Liberty goes ahead and removes Open-World Conflict Field Bosses from the game - I will immediately quit alongside the majority of guilds.",
+        "analysis": "This quote mentions a specific mechanic (Open-World Conflict Field Bosses) that is subject to change.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "I'll be going back to Guild Wars 2 World vs World after this change goes through, as that is the last source of ZvZ in MMO's that are still active.",
+        "analysis": "This quote implies a specific requirement (Daily Zerg vs Zerg gameplay) that is only met by playing at certain times.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Open-World Conflict Field Bosses are currently the ONLY source of guaranteed Daily Zerg vs Zerg gameplay in the game",
+        "analysis": "This quote explicitly states a specific requirement (Daily Zerg vs Zerg gameplay) that is only met by playing at certain times.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "187014091",
+    "matches": []
+  },
+  {
+    "id": "188298288",
+    "matches": [
+      {
+        "quote": "feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp ...",
+        "analysis": "This quote is not related to any concept in the [List Of No Inclusion] and does not mention any mechanic from the [Mechanic List]. However, it implies that there are \"daily\" quests with a risk of losing progress if not completed on time.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "193367398",
+    "matches": []
+  },
+  {
+    "id": "196287682",
+    "matches": []
+  }
+]

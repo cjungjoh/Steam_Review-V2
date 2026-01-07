@@ -1,0 +1,135 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Dark Game Design Pattern Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches the pattern because it describes a repetitive and tedious task (daily quests) that is emphasized over skill, indicating a mechanic that emphasizes time invested over skill.",
+        "indicator": "arguable"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches because it describes a repetitive and tedious task (daily quests) that is emphasized over skill",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in PvP",
+        "explanation": "This quote matches because it implies that players are required to complete these quests repeatedly in order to succeed",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "While mages and crossbow users can one shot you, whats the point in having these attributes? there is no point at all.",
+        "explanation": "This sentence implies that players must spend time allocating stats to remain competitive, emphasizing the time invested over skill, which could be considered a repetitive task. However, it's not entirely clear if this matches the criteria for Grinding as described.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Dark Game Design Pattern Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "This quote implies that grinding is a repetitive task that the reviewer must repeat, emphasizing the time invested over skill. The context suggests that this repetition might be detrimental to their experience, fitting the criteria for a Dark Game Design Pattern.",
+        "indicator": "arguable"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches the Grinding pattern because it describes a repetitive and tedious task (completing daily quests) that is emphasized as necessary for success in PvP, implying that players need to spend time doing this task to achieve their goals.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... and Guys... under 5 hours u are lvl 50.... best mmp experince! :D ...u log  in do some fishing,contract,3 dungeon and thats it :D",
+        "explanation": "This quote matches the pattern because it mentions a repetitive task (logging in) to achieve a goal (leveling up), emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Dark Game Design Pattern Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The reviewer mentions that completing daily quests is necessary to succeed in PvP, implying that failure to do so would result in a negative experience.",
+        "indicator": "arguable"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "...to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches the pattern because it describes a repetitive task (daily quests) that is necessary for success in PvP",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The reviewer is implying that they feel forced to complete these daily quests excessively, possibly as a way to stay competitive in PvP, which could be seen as an aspect of grinding where players are incentivized to spend more time playing the game to achieve their goals.",
+        "indicator": "arguable"
+      }
+    ]
+  }
+]

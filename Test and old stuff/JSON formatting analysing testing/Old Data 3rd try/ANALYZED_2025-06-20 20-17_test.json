@@ -1,0 +1,117 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "This quote implies that the game's mechanics (early access) will lead to players spending more time playing to be able to refund their money, which aligns with the definition of Grinding as emphasizing time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "This match because the author is expressing that they spent a large amount of time playing the game, but it did not improve their experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 180+ hours Complete junk of a game.",
+        "explanation": "This match because the author is stating that they spent an even larger amount of time playing, but it still did not improve their experience.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "This match because the author is expressing frustration with the dungeon system, which involves repetitive tasks and grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago. and blame the servers on it.",
+        "explanation": "This match because the author is expressing frustration with the game's monetization system, which involves grinding for in-game resources.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game.",
+        "explanation": "This match because the author is expressing that while they enjoy playing, it is a pay-to-win game, which involves grinding for in-game resources to progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "No match found. The review does not mention any specific time requirements or scheduling.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review mentions a situation where players are forced to spend time in the game to access new capabilities, which is characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp,  eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions daily quests as a repetitive and tedious task, which is indicative of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "same shit as bdo kinda feels like a moble game, lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The review mentions repetition in gameplay (feeling like a mobile game) and the emphasis on skill over time invested, which suggests grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "No specific match found.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "No specific match found.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "The review mentions that players need to repeatedly kill the same enemies, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "There is no direct quote from the review supporting this pattern. However, the review mentions that players need to play at specific times to make progress in the game.",
+        "indicator": "debatable"
+      }
+    ]
+  }
+]

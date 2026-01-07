@@ -1,0 +1,84 @@
+[
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "it wont let you refund",
+      "explanation": "The game is designed to make players spend time in the game for an extended period, likely extending its duration.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 100+ hours later - still junk.",
+      "explanation": "This pattern matches because the review mentions that the game is 'still junk' after an extremely long playtime, implying that the player continued to play despite not being satisfied with the experience. This repetitive behavior without satisfaction is a hallmark of grinding.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Fourth Edit: 10/19 - 200+ hours meh.",
+      "explanation": "This pattern matches because the review mentions playing for '200+ hours' and being unmotivated, implying that the player was grinding to pass time or extend their playtime despite not enjoying the game.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked. They proceeded to boot everyone within the party rendering all the gameplay useless for us.",
+      "explanation": "This pattern matches because the review mentions playing for '240+ hours' despite not enjoying specific aspects of the game, such as the dungeon system, implying that the player was grinding to overcome frustration or continue playing.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "The mention of 'consumable items' implies that players must spend time and resources on these items in order to progress, which is a characteristic of grinding.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+      "explanation": "This pattern is present because the review mentions a large number of currencies and daily quests, implying that players need to constantly engage in repetitive tasks to progress.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "same shit as bdo kinda feels like a mobile game",
+      "explanation": "This pattern is present because the review implies that the gameplay experience is overly grindy and repetitive, similar to other games mentioned (BDO and 'mobile game'), indicating that players are being forced to spend time on tedious tasks.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money",
+      "explanation": "This pattern is present because the review implies that players are required to play at specific times (specifically, not showing up and missing out on loot), in order to make progress in the game.",
+      "indicator": "debatable"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+      "explanation": "The reviewer implies that the game's outdated combat mechanics require repetitive play to overcome, leading to a sense of grinding.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    }
+  ]
+]

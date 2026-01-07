@@ -1,0 +1,16 @@
+# [Analysis-Examples]
+
+### Positive example (Grinding as Dark Pattern):
+Example: "feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp ..."
+Analysis: Daily Quests are mentioned, which are Playing by Appointment since the player has to show up daily or the possible reward is "withered".
+Conclusion: Applies
+
+### Negative example (Not Grinding):
+Example: "Patch was put out at midnight for allowing user to "Party Matchmake" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!"
+Analysis: The player expresses frustration with a newly added feature called 'Party Matchmake'. This feature is part of the List Of No Inclusion -> 'group issues' and therefore must not be included in the analysis.
+Conclusion: Not Applies
+
+### Borderline example:
+Example: "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played"
+Analysis: The player expresses frustration with long waiting times for a dungeon, which implies the mechanic "Co-Op Dungeon". A player can only do a limited amount, and also having a maximum limit that can exeed. So a [1] withering applies if it exeeds. But since it is not the main concern of the reviewer, it is arguably Playing By Appointment.
+Conclusion: Arguably Applies

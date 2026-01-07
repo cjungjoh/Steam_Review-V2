@@ -1,0 +1,333 @@
+[
+  {
+    "id": 195752360,
+    "matches": [
+      {
+        "quote": "but progressively made more and more time consuming and p2w.",
+        "analysis": "The reviewer mentions that the game is time consuming, implying game mechanics where the game sets the time rather than the players. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 195768275,
+    "matches": []
+  },
+  {
+    "id": 195796812,
+    "matches": []
+  },
+  {
+    "id": 195820686,
+    "matches": [
+      {
+        "quote": "Endless repeating the same dungeons 5 times a day, for the rest of your time playing",
+        "analysis": "The reviewer describes Co-Op Dungeons which are a form of Daily quests. Daily quests can be seen as Playing by Appointment since the game requires the player to play each day, else the rewards are wasted; [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Doing infinite loops everyday for the same 10 st*pid daily quests",
+        "analysis": "The reviewer mentions Daily quests. Daily Quests can be seen as Playing by Appointment since the game requires the player to play each day, else the rewards are wasted; [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Buying a battlepass 2-3 times a month as if that was f****** normal",
+        "analysis": "The reviewer mentions a Battlepass, which can arguably be seen as Playing by Appointment, since the game needs you to log in regularly, but not on specific days, to recieve all of its rewards. The Battlepass and its rewards are only available for a certain timeframe; [1] withering: applies",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Doing every each of these chores or you mastery won't increase, and you gear score will stagnate",
+        "analysis": "The reviewer refers to the earlier mentioned „chores“ so he probably means the Daily Quests and describes a „withering“ since the „mastery wont increase“; [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Oh lets not forget, your mytic keys are expiring this week, go run in circles for 40 minutes",
+        "analysis": "The reviewer mentions „Mytic keys“ which seem to expire after a week. The player probably gets important loot for progressin out of it. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 195868824,
+    "matches": []
+  },
+  {
+    "id": 195876679,
+    "matches": [
+      {
+        "quote": "It's just not worth getting into anymore. The gap between new and returning players and those who have been playing everyday is just too massive to warrant any kind of time or money commitment",
+        "analysis": "The reviewer mentions that its not worth for players to return to the game since the powergab is too big compared to people who played every day. This implies Playing By Appointment since there are probably mechanics where players have to login every day, else the gap wouldnt exist. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 195892590,
+    "matches": [
+      {
+        "quote": "At some point, it starts to feel like work, instead of a game.",
+        "analysis": "„it starts to feel like work“ implies the existence of Playing by Appointment, where Players have to play at the times the game sets, rather than themselves. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 195943532,
+    "matches": []
+  },
+  {
+    "id": 195988687,
+    "matches": [
+      {
+        "quote": " I wanted to farm contracts but that got boring quick.",
+        "analysis": "The reviewer mentions „contracts“ which refers to the many „contracts“ the game has as Daily and Weekly Quests. Those are Playing by Appointment since the player has to play every day/week or the loot is „witehred“. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196017627,
+    "matches": [
+      {
+        "quote": "The current event Fortune's Calling is the most brazen ballsy pay-to-win cash grab that I've ever seen or heard of",
+        "analysis": "The reviewer mentions the event which was present at the time of writing. Such events give important loot in a certain timeframe (usually some weeks) where the content always differs. But since there is a timeframe, it is Playing By Appointment and if the player doesn’t recieve all loot from it, it is withered. [1] witehring: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196043326,
+    "matches": [
+      {
+        "quote": "This game has the WORST loot tables I've seen. Dungeons regardless of difficulty are limited to 2 completions per day, have a 90% chance to drop garbage tier 1 (pre-Tanladre expansion) gear that you can get from grinding regular non-boss mobs in outdoor dungeons",
+        "analysis": "The reviewer criticizes low loot drop chance and mentions „Dungeons“. That refers to „Co-Op Dungeons“ which, as the reviewer also explains, have a daily limit which resets every day (Daily Quest/Dailies). If you dont do it every day you loose the loot this day. This is a typical example for Playing By Appointment; [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196112600,
+    "matches": []
+  },
+  {
+    "id": 196126489,
+    "matches": [
+      {
+        "quote": " this game limits your progression. It limits your progression with half a dozen different \\\"tokens and currencies\\\". You will never get anywhere near the current player base with this limiting factor.",
+        "analysis": "The reviewer mentions a lot of currencies which holds progression back. It probably refers but not only to „Abyssal contract tokens“ which set the daily limit of „Co-Op Dungeons“. You get this tokens every day but the maximum limit of the „Abyssal Contract tokens“ let your rewards wither. So the game sets a timeframe where the player should play or the rewards are withered. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196147254,
+    "matches": []
+  },
+  {
+    "id": 196181103,
+    "matches": [
+      {
+        "quote": "Log in, do the peace boss, do 3 coop dungs, spend 1hr in open dung, do boss, log out. and like that every single day.",
+        "analysis": "The reviewer lists some activities in the game that can be refered to as „Daily Quests“. These are Playing By Appointment since the game sets the time the player should play (every day). Otherwise the rewards (usually loot for progression) will wither. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196182461,
+    "matches": [
+      {
+        "quote": "1hr queue for the first dungeon only to get nothing at the end because \\\"low contribution\\\" because some ran to the end and basically one shot the boss.",
+        "analysis": "Teh reviewer mentions a mechanical problem they had with „Co-Op Dungeons“ and not with the DGDP per se. Co-Op Dungeons are Playing by Appointment. You have to do them in a certain timeframe or your rewards are withered. [1] withering: applies  ",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196230999,
+    "matches": [
+      {
+        "quote": "Conflict bosses and were fun a large scale pvp event that you participate in up to 4-5 times a day then they changed it now theres fewer world boss spawns and even less incentive to do pvp bosses.",
+        "analysis": "The reviewer mentions a change with Conflict Bosses, whcih are Open world Bosses which spawn at specific times. Even tho the main problem was a change in the system, the system itself still is Playing By Appointment. Your chance of Loot is only in the specific timeframe. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196297860,
+    "matches": []
+  },
+  {
+    "id": 196343623,
+    "matches": []
+  },
+  {
+    "id": 196377027,
+    "matches": [
+      {
+        "quote": "Unlike the grueling grind of L2, here you burn through your daily grind quota (via tokens and resistances) in about 30–45 minutes. That’s it.",
+        "analysis": "The reviewer summarizes the Daily Quests of the game and criticizes that they fon’ttake a lot of time each day to complete. Daily Quests are Playing by Appointment since the game seths the time (every day) and if a player does not attend, the rewards are lost; [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "contribution decay still exists (despite promises), and large boss fights are laughably simplistic. No strategy, just who survives the longest and has the most lag-resistant connection.",
+        "analysis": "The reviewer implies „World Bosses“ and criticizes their mechanics ( „contribution decay“). World Bosses are Playing by Appointment since they spawn at specific times and if y player cannot attend, they wont get the reward (important for progression). [1] wither ing: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196417536,
+    "matches": []
+  },
+  {
+    "id": 196421397,
+    "matches": []
+  },
+  {
+    "id": 196446475,
+    "matches": [
+      {
+        "quote": "There are daily quests for a change on getting a piece of gear that you might need or can convert a trait from it to sell.",
+        "analysis": "The reviewer mentions Daily Quests and their rewards. Daily quests are Playing By Appointment since the game sets the time to play. If the Player doesnt attend, the chance for loot is withered. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Healers healing will not be taking in to account for boss battles = no loot",
+        "analysis": "The reviewer mentions a flaw in the mechanic of World Bosses („boss battles“). Those are Playing By appointment since they spawn at a specific time and Loot is mandatory for progression. If a player does not attend, the reward is „withered“. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 196469207,
+    "matches": [
+      {
+        "quote": "but large guilds that would have access to this content turn it into a job by trying to require players be online and available. Even hardcore players grew tired of this",
+        "analysis": "The reviewer describes Playing By Appointment (be online at day x or you won’t get loot), but it is forced by other players, not the game itself. So it only arguably applies. [1] withering: applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 196512115,
+    "matches": [
+      {
+        "quote": "they Nerf players but forget to make mobs / npc follow with those. You cant even complete main quest around level 50/51, those instanced mobs/npc are way to powerful",
+        "analysis": "The reviewer mentions an issue with balancing updates. But they also refer to „instanced mobs“ so they probably mean „Co-Op Dungeons“ or „Abyss Dungeons“. Co-Op Dungeons are Playing by Appointment (Daily quests with a witehring), while Abyss Dungeons are only arguabls (larger timeframe when the withering starts). So since its not clear which one the reviewer means and it is not even the main problem, Playing By Appointment is only arguably present here. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 177880676,
+    "matches": []
+  },
+  {
+    "id": 177931212,
+    "matches": []
+  },
+  {
+    "id": 178203345,
+    "matches": []
+  },
+  {
+    "id": 178355604,
+    "matches": []
+  },
+  {
+    "id": 178402761,
+    "matches": []
+  },
+  {
+    "id": 178470539,
+    "matches": []
+  },
+  {
+    "id": 178789286,
+    "matches": []
+  },
+  {
+    "id": 178861946,
+    "matches": []
+  },
+  {
+    "id": 179190478,
+    "matches": []
+  },
+  {
+    "id": 179299203,
+    "matches": []
+  },
+  {
+    "id": 179320400,
+    "matches": []
+  },
+  {
+    "id": 179383310,
+    "matches": []
+  },
+  {
+    "id": 179394002,
+    "matches": []
+  },
+  {
+    "id": 179648149,
+    "matches": []
+  },
+  {
+    "id": 179679356,
+    "matches": []
+  },
+  {
+    "id": 181984549,
+    "matches": []
+  },
+  {
+    "id": 183570781,
+    "matches": []
+  },
+  {
+    "id": 183826421,
+    "matches": []
+  },
+  {
+    "id": 184078239,
+    "matches": []
+  },
+  {
+    "id": 185274684,
+    "matches": []
+  },
+  {
+    "id": 186345831,
+    "matches": [
+      {
+        "quote": "Open-World Conflict Field Bosses are currently the ONLY source of guaranteed Daily Zerg vs Zerg gameplay in the game",
+        "analysis": "The reviewer mentions „Conflict Field Bosses“, which spawn at specific times. That makes them Playing by Appointment. If a player cannot attend at the specific time, the loot is lost. However the reviewer is frustrated about it being one of the the only Large Scale PvP ingame. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "the only other source is Castle Siege which occurs every 2 weeks",
+        "analysis": "The reviewer mentions „Castle Siege“ which seems to be another large scale PvP event at a specific time (every 2 weeks). It is only arguable Playing by appointment, because it is not clear if the loot from thi sevent is mandatory for progression (it most likely is). If a player cannot attend, the loot is withered. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 187014091,
+    "matches": []
+  },
+  {
+    "id": 188298288,
+    "matches": []
+  },
+  {
+    "id": 193367398,
+    "matches": []
+  },
+  {
+    "id": 196287682,
+    "matches": []
+  }
+]

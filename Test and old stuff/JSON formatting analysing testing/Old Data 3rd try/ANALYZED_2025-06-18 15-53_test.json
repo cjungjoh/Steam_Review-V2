@@ -1,0 +1,99 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "This pattern matches because the reviewer is warning players about the potential for repetitive and tedious gameplay that may lead to them spending more time playing, thus extending the game's duration. The mention of not being able to get a refund also implies that the game's design is taking advantage of the player's competitive nature.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "This pattern matches because the reviewer is stating that they have spent a significant amount of time playing the game (100+ hours) and are still not satisfied",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 200+ hours meh.",
+        "explanation": "This pattern matches because the reviewer has spent a large amount of time playing the game (200+ hours) and is expressing disappointment or boredom with the gameplay.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "This pattern matches because the reviewer has spent a significant amount of time playing the game (240+ hours) and is expressing frustration with a particular aspect of the gameplay (the dungeon system).",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Seventh Edit: 800+ Hours later Game has melted my mind. IT is a P2W game.",
+        "explanation": "This pattern matches because the reviewer has spent an extremely large amount of time playing the game (800+ hours) and is admitting that they are still engaged with the gameplay",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago.",
+        "explanation": "This pattern does not match exactly",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review suggests that progress in the game is tied to spending time on tedious and repetitive mechanics, as players cannot receive a refund for consumable items, implying that they must continue playing despite the inconvenience.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The review mentions daily quests, implying that the player has to repeat a task repeatedly to make progress in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "same shit as bdo kinda feels like a moble game",
+        "explanation": "The comparison with another game (BDO) suggests that the reviewer finds the gameplay repetitive and tedious, indicative of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no clear indication in the review that players are required to play at specific times or dates as defined by the game. The indicator is set to '' because this pattern does not match.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "However, the combat system feels like a major step backward.",
+        "explanation": "The review implies that the combat mechanics require repetitive gameplay to make progress, suggesting a grinding mechanic.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

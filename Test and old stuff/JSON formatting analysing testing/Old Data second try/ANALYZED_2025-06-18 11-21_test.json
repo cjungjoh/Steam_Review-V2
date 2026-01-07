@@ -1,0 +1,58 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review mentions that the player should not buy early access because they will not be able to get a refund, implying that the game's mechanics may lead to grinding and wasting time.",
+        "indicator": ""
+      }
+    ]
+  },
+  "{\"id\": \"175826573\", \"matches\": [{\"pattern\": \"Grinding\", \"text_snippet\": \"Edit: 100+ hours later - still junk.\", \"explanation\": \"The player is referring to the game as 'junk', indicating dissatisfaction with the gameplay, and mentions playing for extended periods (100+ hours) without any notable improvement or change in their opinion.\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"Secondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.\", \"explanation\": \"The player has spent a significant amount of time (140+ hours) playing the game before experiencing technical issues, further emphasizing their repetitive engagement.\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to \\\"Party Matchmake\\\" in which they said they made it in which you can't be kicked once the boss fight is achieved.\", \"explanation\": \"Although this patch seems like a positive change, the player's tone and description of it as 'words' suggests that they see it as an empty promise, implying that they have been waiting for extended periods for meaningful changes.\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.\", \"explanation\": \"The player expresses frustration with the game's design, mentioning an underwhelming experience and a tedious process (expelling players), highlighting their extended engagement.\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago.\", \"explanation\": \"The player seems disappointed with the game's updates (party systems) and implies that the developers' actions may have caused frustration among players.\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game.\", \"explanation\": \"Despite acknowledging that the game can be enjoyable, the player describes it as 'P2W', implying that they have spent extensive time (800+) playing and may feel compelled to continue due to competitive nature.\"}, {\"pattern\": \"Playing By Appointment\", \"text_snippet\": \"Secondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.\", \"explanation\": \"The player mentions that they lost progress after experiencing technical issues, suggesting a strict schedule or requirement to maintain progress.\"}]}",
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review mentions that players are unable to get a refund, even after just completing the tutorial, implying that they will need to spend time and potentially more resources on the game, indicating Grinding behavior."
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The game requires players to perform repetitive daily tasks (quests) as part of the gameplay, which may lead to unnecessary spending of time on the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "same shit as bdo kinda feels like a moble game",
+        "explanation": "The review implies that the game requires players to play at specific times (i.e., daily quests) and loses progress if they don't, which aligns with the definition of Playing By Appointment.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b].",
+        "explanation": "This pattern is present because the reviewer compares the game's combat mechanics to older games (World of Warcraft and Guild Wars 2), implying that the current system feels repetitive, tedious, and in need of improvement.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The text snippet shows a repetitive and tedious task that a player must complete to progress in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions repetitive and tedious tasks (daily quests) and emphasizes the time invested over skill, which is characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between World of Warcraft and Guild Wars 2",
+        "explanation": "This matches because it describes repetitive and tedious tasks (comparing the game's combat to a previous generation) and emphasizes time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The game is now becoming just what other mobile games are.",
+        "explanation": "This match because 'the game' seems to be describing a repetitive and tedious task, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "There is no point at all. The loot drop for newer T2 items is so lowâ¦then archboss weapons -> Really op.",
+        "explanation": "This match because 'there is no point' suggests that the player feels they are wasting time doing repetitive tasks, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats. But whats the point in having 75 str 75 dex and 60 perception, and not doing any damage to your enemies at all?",
+        "explanation": "This match because 'what's the point' suggests that the player feels they are wasting time doing repetitive tasks, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The SIEGE PVP, the experience is so bad, its laggy, stuttering its just different as they advertised it.",
+        "explanation": "This match because 'different' seems to be a euphemism for 'unfunny', suggesting that the player feels like they are stuck in a repetitive and tedious task.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "This quote matches the pattern because it describes a situation where the player feels forced to continue playing due to the repetitive nature of the game, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... server performance issues persist. The problems we encountered in games like \"New World\" and \"Lost Ark\" are present here as well.",
+        "explanation": "The text snippet mentions repetitive tasks (server performance issues) that players need to deal with, which is a characteristic of grinding",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "...under 5 hours u are lvl 50.... best mmp experince! :D ...u log  in do some fishing,contract,3 dungeon and thats it :D ",
+        "explanation": "This quote matches the pattern of Grinding as it describes a repetitive task (fishing, contract, 3 dungeons) that is required to progress through the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Even if the servers are fixed. Class weapons are ok, but healing is terrible. This will be the downfall of the game. Not enough healers for content.",
+        "explanation": "Mechanic emphasizes the time invested over skill",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This quote matches because the review talks about a repetitive task (disconnection) that's frustrating and affects gameplay, but it doesn't clearly imply that the player needs to spend time just to extend the game's duration or compete.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... I could be wrong but I leveled to 10 or 12 I cant remember. The game felt stale and unrewarding.",
+        "explanation": "The task of leveling up to a certain level without any clear progression or satisfaction.",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

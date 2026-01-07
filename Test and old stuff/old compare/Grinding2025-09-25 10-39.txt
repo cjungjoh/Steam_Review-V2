@@ -1,0 +1,14 @@
+Korrekt identifizierte Quotes von der LLM: 0
+Anzahl aller manuell gefundenen Quotes: 70
+Anzahl aller gefundenen quotes der LLM: 0
+Korrekte "conclusions" der LLM: 0
+Falsche "conclusions" der LLM: 0
+Anteil von der LLM korrekt identifizierten Quotes (ohne Conclusion, nur Quotes allein): 0.0 %
+Anteil von der LLM  gefundenen Quotes mit korrekter "Conclusion" auf alle manuell gefundenen Quotes: 0.0 %
+Anteil von der LLM korrekt analysierten Quotes auf alle richtig identifizierten: 0.0 %
+
+analysed LLM file: ANALYZED_2025-09-25 10-39_Grinding_top_50_cleaned.json_COPY.json
+analysed manual file: reviews_table.ods_Grinding_2025-09-05 17-09.json
+
+Quotes:
+[]

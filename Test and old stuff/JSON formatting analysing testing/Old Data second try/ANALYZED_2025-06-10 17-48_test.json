@@ -1,0 +1,57 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": "'debatable'"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.\nSecondary Edit: 140ish hours in.",
+        "explanation": "The player is performing repetitive and tedious game mechanics for the sole purpose of extending the game's duration, indicating a form of grinding.",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 240+ hours - Dungeon system is actually terrible, ... rendering all gameplay useless for us.",
+        "explanation": "The player is still engaging in the game despite it being 'terrible', suggesting a continued need to invest time and effort, which can be seen as a form of grinding.",
+        "indicator": "'debatable'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no mention of specific times or dates required by the game, so this pattern does not apply in this review.",
+        "indicator": "'definetly'"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "There’s nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review implies that the game is making players spend unnecessary time in order to make progress, which is a characteristic of Grinding",
+        "indicator": "'definetly'"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There are no segments in this review that match this pattern definition",
+        "indicator": "'debatable' (since there's no match)"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "This quote is not about a game mechanic, but rather about refunds and early access, which falls under the List of No Inclusion. This quote does not match the pattern as it is about refunds and early access, but no game mechanic is involved.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "This condition does not apply as there is no mention of rewards losing value if players don't attend at specific times."
+          }
+        ]
+      }
+    ],
+    "quotes": "Here are the valid quotes that could indicate a possible instance of the Dark Game Design Pattern: **Playing By Appointment**:\n\n1. \"dont buy early access. it wont let you refund.\"\n1. Explanation: This quote mentions a game mechanic, specifically the inability to refund early access purchases. According to the [Mechanics List], this is an example of a game mechanic related to \"Group Issues\" which falls under the excluded topics in the [List of No Inclusion].\n\n2. (No valid quotes were found)\n\nNote: The quote \"dont buy early access. it wont let you refund.\" was checked against the [Mechanics List] and was determined to be related to a game mechanic, specifically \"Group Issues\".",
+    "scratchbook": "**Scratchpad Entry 1:**\n\n- **Extraction_Quote:** \"dont buy early access. it wont let you refund.\"\n- **Extraction_Analysis:** \n    This quote is not about a game mechanic, but rather about refunds and early access, which falls under the List of No Inclusion.\n        - ❗ discard the quote and state clearly why\n        - no mechanic is found\n- **Extraction_Dark_Conditions:** \n    [1] withering: Does Not Apply"
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Third Edit: 10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "analysis": "The quote does not clearly describe a game mechanic. However, I believe there might be an implied mechanic related to \"Party Matchmake\", but it falls under the [List Of No Inclusion]. Thus, I discard this quote as it refers to concepts from the List Of No Inclusion.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There is no mention of rewards or attendance times. The quote only discusses a patch and party matchmaking."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"Edit: 100+ hours later - still junk.\"\n1. Explanation: This quote is about a player's experience, which could imply a mechanic since it describes their time playing. It does not explicitly mention a specific game mechanic but may hint at the game being frustrating or unengaging after extended playtime.\n\n2. \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved.\"\n2. Explanation: This quote refers to a game mechanic, specifically the new feature of Party Matchmaking. The mention of not being able to get kicked during a boss fight after using this feature aligns with Playing By Appointment.\n\n3. \"Fourth Edit: 10/19 - 200+ hours meh.\"\n3. Explanation: Similar to the first quote, this one describes a player's experience and could imply a mechanic since it mentions their playtime. However, without further context, it is unclear if this refers specifically to a game mechanic.\n\n4. \"Fifth Edit: 10/22 - Dungeon system is actually terrible...\"\n4. Explanation: This quote discusses the dungeon system, which could be related to Playing By Appointment since dungeons are mentioned as being part of the game that can offer progression loot. However, without more context on how the dungeon system operates, it's hard to definitively link this to Playing By Appointment.\n\n5. \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking...\"\n5. Explanation: This quote appears to describe an issue with parties in dungeons but does not explicitly mention a game mechanic or directly tie it to Playing By Appointment.\n\n6. \"Seventh Edit: 5/25 - 800+ Hours later Game has melted my mind.\"\n6. Explanation: This quote expresses the player's experience and enjoyment of the game, which could imply various mechanics but does not specifically describe one that aligns with Playing By Appointment.\n\nPlease note that without further analysis or context, it is difficult to definitively link some quotes to Playing By Appointment.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n- **Extraction_Analysis:**\n    - The quote does not clearly describe a game mechanic.\n    - However, I believe there might be an implied mechanic related to \"Party Matchmake\".\n    - Upon further analysis, I realize this concept falls under the [List Of No Inclusion].\n    - Thus, I discard this quote as it refers to concepts from the List Of No Inclusion.\n\n- **Extraction_Dark_Conditions:** \n    \"\"[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\"\" \n    - [1] withering: Does Not Apply \n        - Explanation: There is no mention of rewards or attendance times. The quote only discusses a patch and party matchmaking."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote does not describe a game mechanic. It describes a consequence of not meeting a specific requirement (getting past the tutorial). However, it could be argued that playing the tutorial is required at a specific time or date to access the refund policy. Since no clear indication of this exists in the provided text, I will initially state that this quote does not match the pattern \"Playing By Appointment\".",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "Base your explanation on the quote and your reasoning. If you clearly could identify a mechanic from [Mechanics List], use the "
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n\nExplanation: This quote mentions a game mechanic related to consumable items and their effects on player refunds, which could be considered a part of the Playing By Appointment pattern. Refunds are mentioned as being affected by consumable items, suggesting that players who do not engage with the gameplay mechanics (e.g., completing tutorials) might face difficulties in getting refunds.\n\n2. \"Even if you pay early access, you still gotta grind through daily quests to catch up.\"\n\nExplanation: This quote suggests a mechanic related to daily quests and their impact on player progression, possibly implying that players who do not engage with the gameplay mechanics (e.g., completing daily quests) might face difficulties in catching up or experiencing rewards.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\n- **Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n- **Extraction_Analysis:**\n    This quote does not describe a game mechanic. It describes a consequence of not meeting a specific requirement (getting past the tutorial). However, it could be argued that playing the tutorial is required at a specific time or date to access the refund policy. Since no clear indication of this exists in the provided text, I will initially state that this quote does not match the pattern \"Playing By Appointment\".\n    - **Pattern Explanation:** Games require that players play at specific times (and/or dates) as defined by the game, rather than the players.\n    - **Dark Conditions:** [1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times. [<number>] withering: Does Not Apply\n- **Extraction_Dark_Conditions:** \n    ---End of Explanation---"
+  }
+]

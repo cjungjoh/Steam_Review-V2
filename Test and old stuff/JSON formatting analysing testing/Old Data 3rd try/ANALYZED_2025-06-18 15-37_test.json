@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "it wont let you refund",
+      "explanation": "This pattern is present because the review implies that buying early access will result in the player spending more time playing, as they are not allowed to get a refund if they don't use it.",
+      "indicator": "debatable"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "100+ hours later - still junk.",
+      "explanation": "This pattern matches because the reviewer mentions spending a large amount of time (over 100 hours) playing the game, implying that they are engaged in repetitive and tedious gameplay mechanics to make progress.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 200+ hours meh.",
+      "explanation": "This pattern matches because the reviewer mentions spending another large amount of time (over 200 hours) playing the game, further implying that they are engaged in repetitive gameplay mechanics.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Fifth Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+      "explanation": "This pattern matches because the reviewer mentions that the game's dungeon system requires them to perform repetitive actions (expelling players from parties) to make progress.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved.",
+      "explanation": "This pattern matches because the reviewer mentions that the game requires them to play at specific times (midnight) to receive updates and patches, implying that their progress is tied to these scheduled events.",
+      "indicator": "debatable"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "The reviewer mentions that they cannot refund the game due to consumable items, implying that progress is being forced on the player by requiring them to spend time grinding for in-game currency.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+      "explanation": "The review mentions a system with multiple currencies and daily quests, which implies repetitive tasks for progression, characteristic of grinding.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    "matches\": [\n    {\n      \"pattern\": \"Grinding",
+    {
+      "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between World of Warcraft and Guild Wars 2. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like New World and Black Desert Online.",
+      "explanation": "This pattern matches because the review mentions a lack of fluidity and responsiveness in combat mechanics, implying that players are forced to spend time grinding or repeating the same actions to progress",
+      "indicator": "definitely"
+    }
+  ]
+]

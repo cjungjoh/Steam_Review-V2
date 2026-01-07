@@ -1,0 +1,123 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "The text implies that the player would be forced to spend time playing the game without being able to get a refund, which aligns with the definition of grinding as repetetive and tedious tasks that emphasizes the time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+        "explanation": "The review mentions a tedious task (expelling players from parties) that requires significant time investment to resolve.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The review mentions continuing to play the game despite initial frustration, implying that the gameplay mechanics are designed to keep players engaged for extended periods.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "180+ hours Complete junk of a game.",
+        "explanation": "The review implies that the game's design encourages excessive playtime, as evidenced by the player's continued engagement after hours.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game. 180+ hours meh.",
+        "explanation": "The review implies that the gameplay mechanics are designed to keep players engaged for extended periods, despite their initial frustration.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The quote implies that players will needlessly spend time in the game, which is related to grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "feels like a browser game with 50 different currencies to keep track of daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "The review mentions the need to complete daily quests to progress in the game, implying repetitive and time-consuming tasks.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The review describes the frustration of not being able to play as desired classes (tank or healer) due to the game's design choices.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "same shit as bdo kinda feels like a moble game, lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "The review compares the game unfavorably to another game (bdo) and describes the frustrating experience of not being able to play as desired classes due to the game's design choices.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The combat system feels like a major step backward. While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The text snippet describes a repetitive task (comparing outdated combat mechanics to more modern ones), emphasizing time invested over skill",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This quote describes a repetitive task that is time-consuming, emphasizing the time invested over skill",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "forcing low-level players to grind in order to protect their enjoyment of the game",
+        "explanation": "The text snippet describes a situation where players are forced to repeat the same action to progress, emphasizing time invested over skill",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "If the developers can modernize the combatâperhaps by making it more action-oriented or providing players with greater control over their attacks and abilitiesâ[b]Throne and Liberty[/b] could truly stand out in a crowded genre. Until then, it feels like a beautiful world with a missed opportunity at its core.",
+        "explanation": "The text snippet implies that the player must play the game at specific times to progress (missing out on opportunities if they don't)",
+        "indicator": "debatable"
+      }
+    ]
+  }
+]

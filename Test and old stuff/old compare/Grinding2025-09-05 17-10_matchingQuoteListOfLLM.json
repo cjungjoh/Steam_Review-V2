@@ -1,0 +1,234 @@
+[
+  {
+    "id": "176390322",
+    "quote": "WHY DO I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT (only an uncommon rarity cooking ingredient, btw) TO LVL COOKING, ARE YOU OUT OF YOUR MINDS?!",
+    "analysis": "The mechanic of \"Kill [number] Crabs to Get Rare Cooking Ingredient\" implies that players need to spend time killing a large number of crabs to acquire a rare ingredient. This can be seen as an example of the Dark Game Design Pattern: Grinding.",
+    "conclusion": "present",
+    "m_analysis": "Unnecessary high amount of enemies needed to be defeated to get the desired item (salt) which unnecessarily extends the games duration. Since it’s about a cooking ingredient, which is not needed to compete, no competetive exploitation. [1] time extension: applies, [2] exploit competitive: not",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176160281",
+    "quote": "You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.",
+    "analysis": "Crafting is terribly boring and tedious, one of the main value points for many players. The mention of farming days implies that the player must spend a significant amount of time collecting resources, which fits the definition of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes the mechanic „crafting“ as boring and tedious, which fits the Grinding-explanation. [1] time extention: applies, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176077375",
+    "quote": "You will always get progress towards your gear, it's just reliant on luck and time spent, mostly being the latter.",
+    "analysis": "This quote implies that progression is dependent on grinding, with a significant emphasis on time spent rather than skill.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes the gear-progression as time intensive. Since gear progression is tied to many core mechanics (like Co-Op Dungeons, Abyss Dungeons, Dailies and Weeklies) Grinding is present here. [1] time extension: applies, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "175986620",
+    "quote": "i hate the drip feeder system. You want to run a dungeon, try to get some loot? to bad you cant, you can only get a chance at loot 3 times a day.",
+    "analysis": "The quote mentions the drip feeder system, which seems to imply a time-gated system for loot distribution.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanic „Co-Op Dungeons“ and its limited chances to get loot per day, which is a waste of time. [1] time extension: yes, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "175986620",
+    "quote": "maybe do some contracts or a open world dungeon, limited amount per day",
+    "analysis": "This sentence implies that there are contracts and open world dungeons with limited daily progress, which could be a form of grinding.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanic „Resistance Contracts“ (or any other contract) and its limited chances to get loot per day, which is a waste of time. [1] time extension: yes, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "187349195",
+    "quote": "The amount of FOMO is insane. The amount of chores. You need to do your 10 contracts a day, your three one star dungeons, your two two star dungeons, go to world bosses, do the bi hourly events, do night time pvp, do your weekly pvp arena wins, burn your abyssal tokens, do your rune dungeons, etc etc the same content for weeks and weeks and you feel like you Have to.",
+    "analysis": "The game is incentivizing players to spend repetitive and tedious time on various mechanics, such as contracts, dungeons, and world bosses. This repetition is emphasized by the large number of tasks and events that must be completed daily or weekly.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer lists a lot of mechanics and explains they did „same content for weeks and weeks […] like you have to“ and also describes them as „chores“. So the reviewer did those repetetive and tedious tasks („chores“) for a long time and had the feeling they „have to“, prpbably to stay competetive. [1] time extension: applies, [2] exploit competitive: arguably",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.",
+    "analysis": "The review mentions a daily login requirement to access certain features and rewards. This implies that players must regularly log in to maintain their progress.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The player explains some tedious, daily tasks. One of them is the contract coin merchant where you can buy important items with contract coins from resistance contracts (daily), and some of them are limited to a certain amount and reset daily. This is an unnecessary playtime extender and some of these items are needed for progression.  [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Wanna do a world boss... too bad that's on a timer. Also the next one coming up is PvP and not safe so have fun getting ganked just trying to defeat a boss.",
+    "analysis": "The review highlights timers for accessing certain features, including world bosses and PvP, which suggests that players must spend time waiting for these opportunities.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The reviewer mentions World Bosses and that its not fun if there is PvP enabled. World Bosses are arguably aligned with Grinding, since the loot (mandatory for progression) is randomly dropped. But the task itself is considered quite fun, but repetetive. The main problem for the reviewer is the boss schedule and PvP, so its arguably about grinding. [1] time extension: applies, [2] exploit competitive: arguably applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Wanna do a dungeon? Too bad, better make sure you have dimensional tokens to spin for loot or else it's a complete waste of time. How do I get those btw... a daily timer.",
+    "analysis": "The review mentions the need for dimensional tokens to access dungeons, which implies that players must obtain these tokens through regular gameplay.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The reviewer mentions Co-Op Dungeons, which have a limited chance for loot through „dimenstional tokens“. The task itself is repetetive but quite fun. The loot dropped is mandatory for PvP and progression. But the reviewers main problem seems to be the timegating. So its arguably about grinding. [1] time extension: arguably applies, [2] exploit competitive: applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Also better do contracts because you haven't for the past couple days and they are stacking up. Don't want to cap out and have it be a waste of another daily timer.",
+    "analysis": "The review mentions the importance of completing daily contracts to avoid wasting time.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The reviewer mentions „contracts“, which refer to a couple of daily and weekly tasks, which are tedious and repetetive. Also the rewards are mandatory for progression and to dstay competetive. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "BTW been doing all that? Better check you're open world dungeon contract tokens cuz those have been building up, better go run that and spend them before they cap out and are wasted.",
+    "analysis": "The review emphasizes the need to manage dimensional tokens for dungeons, suggesting that players must regularly play to avoid missing opportunities.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The reviewer describes „Abyssal Contract Tokens“, which are earned through various dailies and weeklies (grinding tasks) and give the chance for loot drops in Abyss-Dungeons. The random chance is an unnecessary time extension. Those are mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177656884",
+    "quote": "I don't think it's going to be everyone's cup of the tea, as it revolves around doing repetitive tasks in order to get lucky at obtaining a piece of gear.",
+    "analysis": "The review mentions repetitive tasks and getting lucky at obtaining gear, which suggests grinding as a mechanic.",
+    "conclusion": "Arguably present",
+    "m_analysis": "The reviewer describes the mechanics of the game where you have to do repetetive daily and weekly tasks in order to get a chance to drop gear for your characters progression. Clearly Grinding. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176948130",
+    "quote": "Now you don't really have dailies, but you have a daily loop of things you do in order to not fall behind in content",
+    "analysis": "This quote implies that the game requires players to complete a repetitive task (daily loop) to keep up with the content, which is a characteristic of grinding.",
+    "conclusion": "Present",
+    "m_analysis": "The reviewer describes the endgame as full of „soulless“, „daily tasks“ one must do to stay competetive. There are a lot daily tasks which are definetly grinding, like Abyss-Dungeons or any „Contracts“. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176948130",
+    "quote": "You can use your daily contracts for things like parchment or crafting stones instead of weapon/armor growth stones, since you can buy those materials with real money",
+    "analysis": "This quote implies that players can acquire necessary materials through purchasing them with real money, which can be seen as a form of grinding.",
+    "conclusion": "Present",
+    "m_analysis": "The reviewer mentions „daily contracts“ which are resistance contracts, and how players can buy items with rewards from those for gear progression. The core complaint is about the monetization, but the relevant mechanic clearly is considered Grinding. Resistance Contracts have a needlesly cap to extend the playtime. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "188838960",
+    "quote": "All you do is grind the same 5 dungeons forever, and do the same daily quests, that's it.",
+    "analysis": "This quote mentions grinding a repetitive task (grinding the same 5 dungeons) without mentioning any benefits or rewards other than progression, which implies a time extension. The phrase \"that's it\" suggests that this is the only option.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions directly „grinding“ and gives examples by describing in their own words the tediousness and repetetiveness of those. „dungeons“ highly implies Co-Op Dungeons wich are arguably time extensive because of the random loot drop chance, but the reviewer doesnt seem to have fun doing this task. Also the loot is mandatory for progression and staying competetive in PvP. Daily quests are needlessly time extensive and also relevant for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176580079",
+    "quote": "Want to change your skills or switch weapons? You either need to pay real money or spend dozens of hours grinding just to alter a single skill.",
+    "analysis": "Similar to the previous quote, this suggests that changing skills or switching weapons requires a significant investment of time (grinding) without an alternative option.",
+    "conclusion": "present",
+    "m_analysis": "the core part of this quote is about the missing flexibility in order to „respec“. That turns out to be Grind heavy. „spending dozens of hours grinding just to alter a single skill“ greatly emphasizes the needless time extension in doing a thing that is usually done often to enhance the fun in many games. Altering a skill also may be mandatory to stay competetive. [1] time extension: applies, [2] exploit competitive: arguably applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "190071844",
+    "quote": "Lockouts — which limit how much content you can enjoy each day or week — are one of the most glaring issues.",
+    "analysis": "The mention of lockouts is a clear reference to a mechanic that limits player progress, which is a characteristic of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions that there are „lockouts“ which are described as limitations to the players progress. There are many mechanics in the game that use that, for example Abyssal Contract Tokens, Co-Op Dungeons or any Contracts. All of those have a random loot drop chance and/or another needless limitation which extends the gametime. All loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177456117",
+    "quote": "I remember i couldn't reach the max level in that game ,thats how slow it was.",
+    "analysis": "This quote highlights the grind aspect of the game, mentioning that the player could not progress quickly enough to reach the maximum level.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer compares the game with another MMO „Silkroad online“ and explains that in Throne and Liberty „the grind was also insane“. So the reviewer highly implies that the game contains grind-heavy mechanics. But since there is no more context, it cannot be determined if the Dark Conditions match. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177456117",
+    "quote": "During the day the peace reigns and the events are safe but once the night comes the PVP starts and for a solo player there is little you can do but watch how the best guilds and groups from the server control zones and areas where boss spawns or events take place.",
+    "analysis": "This quote does not directly mention grinding, but implies that the game has a competitive aspect that requires repetitive play to succeed.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer probably describes Abyss Dungeons, which are related to grinding. The Loot Drop chance is random and loot is mandatory for progression. But since the reviewer only neutralyl describes the mechanic, it arguably applies. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "176530180",
+    "quote": "Getting loot is a nightmare",
+    "analysis": "Analysis: This quote implies that players are spending time trying to obtain loot, which could be seen as Grinding. However, it's not explicitly mentioned if the game mechanics are designed in a way that would lead to this outcome.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes recieving loot as a „nightmare“, implying it to be a tedious and repetetive task. Recieving loot is almost always connected to a random loot drop chance, so a needless time extension is there. Loot is also important for progression in any endgam emechanic, to which this quote probably refers. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176530180",
+    "quote": "Only Whales or no lifers who are already geared out from early access launch get any of the world boss drops at all",
+    "analysis": "This quote suggests that players have to spend time and resources (e.g., coins, time) to acquire certain items (world boss drops), which could be seen as Grinding. However, it's not explicitly mentioned if this is a deliberate design choice.",
+    "conclusion": "arguably present",
+    "m_analysis": "The main part is about people who pay money, since the World Boss loot is not only random but also Damage-based. That needlessly extends the playtime and is exploiting the competetive nature. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176329899",
+    "quote": "resources are rare and there's 400 mechanics to keep track of.",
+    "analysis": "Analysis: The quote mentions that resources are rare, implying that players need to work hard to obtain them. Additionally, it mentions 400 mechanics, which could be overwhelming for players.",
+    "conclusion": "present",
+    "m_analysis": "the reviwer describes a large amount of mechanics and rare resources. That highly implies the many daily and weekly mechanics the game has with its random loot drop chances. Those mechanics are all grind heavy, needlyessly extend the play time due to the random loot drops and the loot being mandatory for staying competetive. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "179253376",
+    "quote": "Top 3 guilds ally with each other. They then do not allow any player outside of the top 3 guilds to obtain the chance for the best drop gear in the game by camping the entrance to world bosses and killing anyone who gets close.",
+    "analysis": "This quote describes a mechanic where players need to repeatedly kill world bosses, implying a repetitive task.",
+    "conclusion": "arguably present",
+    "m_analysis": "The main concern is about the PvP and Guild system. But the reviewer also explains that „World Bosses“ drop the best gear in the game. Also this drop is random and partially based on the damage output. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176068948",
+    "quote": "There's also a lack of engaging endgame content with limited dungeon clears (3 per day), forcing players to either wait for RNG or pay to progress.",
+    "analysis": "The quote mentions limited dungeon clears and requires players to either wait or pay to progress, indicating a possible grind mechanic.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer mentions „a lack of engaging endgame content“, implying a repetetive and tedious nature. Also 3 dungeon clears a day are mentioned which highly implies that the mechanic is „Co-Op Dungeons“ because a player gets enough points a day to repeat those 3 times. That and the „RNG“ (random loot drop chance) needlessly extends the playtime. Also loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176786992",
+    "quote": "healed some 50 dungeons",
+    "analysis": "The review mentions doing 50 dungeons, which implies a repetitive task that requires time and effort to complete. This could be related to Grinding.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer starts the revierw with neutrally explaining what content they did. Many mechanics that are related to grinding are mentioned. Weekly Taedal’s Tower, Co-Op Dungeons they healed, Abyss dungeons and weekly Abyssal Contracts. All those are to some extend repetetive and tedious tasks. All loot is mandatory for progression. Many of those mechanics have random loot drop chance that needlessly extend the playtime. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "191872243",
+    "quote": "20% chance to get t2 gear from dungeons so 80% of the time you get something to dismantle",
+    "analysis": "This quote implies a mechanic where players are forced to repeatedly fail at acquiring rewards (t2 gear), which is related to Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer explains their frustration with loot drop chances from dungeons (probably Co-Op Dungeons or Abyss Dungeons). Both mechanics are related to grinding because of teh mentioned loot drop chances, which needlessly extend the playtime. Also loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "185933005",
+    "quote": "Every update just adds more stuff to your daily list, and unless you have no life, there’s no way to keep up.",
+    "analysis": "The phrase \"daily list\" implies a repetitive task or activity, which could be related to Grinding. Additionally, the implication that players must spend time on these tasks to progress in the game suggests that Grinding might be present.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer mentions how repetetive the game gets, how many daily mechanics they have to keep track of, and how much time it takes. This emphasizes the grindy nature of „Dailies“, since they are designed so the player needlessly spends time (for example Resistance Contracts). Also Loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "178699830",
+    "quote": "NC Soft - Amazon got us a grinding machine, a cluttered map, a terrible script and story.",
+    "analysis": "The phrase \"grinding machine\" implies repetitive and tedious gameplay mechanics, which aligns with the definition of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer calls the whole game a „grind machine“, which emphasizes the grindy nature of the game and could imply a „waste of time“. Since there is no more context, grinding arguably applies here. [1] time extension: arguably applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "194233301",
+    "quote": "Free farmable drops working towards high tier powerful costly items are constantly nerfed, to artificially drive up the prices of said extremely valuable sought after items (archboss weapons)",
+    "analysis": "This quote implies that the game's design encourages players to spend time grinding for rewards, as the item becomes more valuable over time. However, the reason for this is not explicitly stated as a means to punish or exploit players, but rather as an economic design choice.",
+    "conclusion": "Arguably Present",
+    "m_analysis": "The player describes how they have to invest more and more time to make progression. They mention Achbosses, which are a different type of world bosses. They have a loot drop chance and loot is mandatory for progression. So Grinding applies here. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The reviewer mentions spending 100+ hours playing the game, indicating repetitive and tedious gameplay that is a characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "The reviewer's frustration with the dungeon system and the need to repeatedly deal with problematic players implies that they are experiencing grinding due to the game mechanics.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Seventh Edit: 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable.",
+        "explanation": "The reviewer's comment about grinding being an option due to monetization (P2W) suggests that the game mechanics are designed to encourage grinding to progress through the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]",
+        "explanation": "This pattern is identified because the game's combat mechanics are repetitive and feel like they need to be extended by spending more time in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats.",
+        "explanation": "Mechanic emphasizes the time invested over skill",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "...I don't have the time to grind the game like I've already done.",
+        "explanation": "The player is complaining about having to continue a repetitive and tedious task (grinding) that they have already invested time into.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "...to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "The review mentions repetitive tasks (disconnecting) that are frustrating, but it's not a grinding mechanic as the issue is outside of the game.",
+        "indicator": "''"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP.",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

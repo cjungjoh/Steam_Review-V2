@@ -1,0 +1,90 @@
+[
+  {
+    "id": "176390322",
+    "quote": "WHY DO I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT (only an uncommon rarity cooking ingredient, btw) TO LVL COOKING, ARE YOU OUT OF YOUR MINDS?!",
+    "analysis": "This quote clearly mentions a mechanic of Abyssal Contract Tokens or Weekly Contracts, which are both listed in the [Mechanic List]. The main part of the quote fits [Pattern Explanation] as it describes a repetitive and boring task that seems excessive.",
+    "conclusion": "arguably present",
+    "m_analysis": "Unnecessary high amount of enemies needed to be defeated to get the desired item (salt) which unnecessarily extends the games duration. Since it’s about a cooking ingredient, which is not needed to compete, no competetive exploitation. [1] time extension: applies, [2] exploit competitive: not",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "187349195",
+    "quote": "You feel like you’re saving money which is a super predatory feeling to use to keep player engagement.  And you’ve put all this time in, you wouldn’t want to get behind would you? So many mechanics to feed into your dopamine addled brain.",
+    "analysis": "Not about topics of [List Of No Inclusion]. Clearly mentions a mechanic of [Mechanic List]: Grinding. Main part of the quote fits [Pattern Explanation] as it describes a repetitive task (completing contracts, dungeons, etc.) that is time-consuming and encourages player engagement.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer emphasizes on the time one can spend in the game and how that is connected to progression. Since there are a lot mechanics that are considered grinding (as the reviewer has also listed before), Grinding definetly applies here. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.",
+    "analysis": "This quote is not about topics of [List Of No Inclusion] because it does not mention refunds, beta testing, other players, group-only issues, performance issues, connection issues, or patches/updates. The quote clearly mentions a mechanic of [Mechanic List] as it talks about logging in daily for rewards.",
+    "conclusion": "present",
+    "m_analysis": "The player explains some tedious, daily tasks. One of them is the contract coin merchant where you can buy important items with contract coins from resistance contracts (daily), and some of them are limited to a certain amount and reset daily. This is an unnecessary playtime extender and some of these items are needed for progression.  [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Wanna do a world boss... too bad that's on a timer.",
+    "analysis": "This quote is not about topics of [List Of No Inclusion] because it does not mention refunds, beta testing, other players, group-only issues, performance issues, connection issues, or patches/updates. The quote clearly mentions a mechanic of [Mechanic List] as it talks about world bosses on timers.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions World Bosses and that its not fun if there is PvP enabled. World Bosses are arguably aligned with Grinding, since the loot (mandatory for progression) is randomly dropped. But the task itself is considered quite fun, but repetetive. The main problem for the reviewer is the boss schedule and PvP, so its arguably about grinding. [1] time extension: applies, [2] exploit competitive: arguably applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Also better do contracts because you haven't for the past couple days and they are stacking up.",
+    "analysis": "This quote is not about topics of [List Of No Inclusion] because it does not mention refunds, beta testing, other players, group-only issues, performance issues, connection issues, or patches/updates. The quote clearly mentions a mechanic of [Mechanic List] as it talks about contracts.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions „contracts“, which refer to a couple of daily and weekly tasks, which are tedious and repetetive. Also the rewards are mandatory for progression and to dstay competetive. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176305792",
+    "quote": "Free to Play games deserve to make money, but Throne and Liberty does so in a way that emphasizes the grind.",
+    "analysis": "Not about topics of [List Of No Inclusion]",
+    "conclusion": "Present",
+    "m_analysis": "The reviewer explains that one can either grind „1000 hours“ or instead buying items instantly with real money. The main problem is clearly the possibility to buy items. But that also implies that a player can stay competetive if they just grind enough and invest time. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "191872243",
+    "quote": "drops from bosses are as horrendously rare as ever",
+    "analysis": "Not about topics of [List Of No Inclusion], clearly mentions a mechanic (drop rates), fits [Pattern Explanation] present, has [Dark Conditions] [2] Exploit Competitive Nature apply.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer criticises the rarity of loot drops from bosses. They probably mean bosses from Co-Op Dungeons or World Bosses. Both mechanics are related to grinding because of the described chance of loot to drop (which needlessly extends playtime), and the loot is mandatory for progression and PvP. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "191872243",
+    "quote": "you get 3 tokens per dungeon run and you need 320 for an accessory",
+    "analysis": "Not about topics of [List Of No Inclusion], clearly mentions a mechanic (token economy), fits [Pattern Explanation] present, has [Dark Conditions] [1] Time Extension apply.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes in detail how frustrated they are with the loot system of dungeons (Co-Op Dungeons). They give specific numbers how long it would take to get a desired item if a player doesn’t rely on the loot drop chance („RNG“). If the numbers are correct, it would take about 54 days to get an item guaranted (2*3Tokens per day / 320). This is a perfect example of the needlessly extended playtime that comes with random loot drops. Also loot is mandatory for Progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "191872243",
+    "quote": "there is only 20% chance to get t2 gear from dungeons so 80% of the time you get something to dismantle",
+    "analysis": "Not about topics of [List Of No Inclusion], clearly mentions a mechanic (drop rates), fits [Pattern Explanation] present, has [Dark Conditions] [2] Exploit Competitive Nature apply.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer explains their frustration with loot drop chances from dungeons (probably Co-Op Dungeons or Abyss Dungeons). Both mechanics are related to grinding because of teh mentioned loot drop chances, which needlessly extend the playtime. Also loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "191872243",
+    "quote": "Edit: they added dungeon t2 weapons, drop rate is 1.5% or you need 400 tokens to craft them",
+    "analysis": "Not about topics of [List Of No Inclusion], clearly mentions a mechanic (drop rates), fits [Pattern Explanation] arguably present, has [Dark Conditions] [1] Time Extension apply.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer again emphasizes their frustration with the low loot drop rates, now for new content/items (which is mandatory for progression). [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "178699830",
+    "quote": "NC Soft - Amazon got us a grinding machine, a cluttered map, a terrible script and story.",
+    "analysis": "Not in [List Of No Inclusion]. Clearly mentions a mechanic of [Mechanic List]: Grinding (specifically \"grinding machine\"). The main part of the quote fits [Pattern Explanation] as it describes the game's repetitive and boring nature. This task is to be done over and over again, which implies Time Extension and/or Exploit Competitive Nature.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer calls the whole game a „grind machine“, which emphasizes the grindy nature of the game and could imply a „waste of time“. Since there is no more context, grinding arguably applies here. [1] time extension: arguably applies",
+    "m_conclusion": "arguably present"
+  }
+]

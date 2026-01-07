@@ -1,0 +1,125 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "The review mentions that the game will not allow refunds, which implies that the player must spend time and resources in the game to make it worthwhile, characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Since it is necessary for progression to get Items out of Abyss Dungeons, it is a typical example of grinding.",
+        "explanation": "The reviewer mentions that they have to kill tons of enemies to drop loot in the game's dungeons, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "You have to complete the contract tasks each week or you wonât get items to make progress.",
+        "explanation": "The reviewer mentions that they need to complete weekly contracts to access certain game content, which implies a schedule and deadline for progression.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Since it is necessary for progression to get Items out of Abyss Dungeons, it is a typical example of grinding. You kill tons of enemies to drop loot.",
+        "explanation": "The reviewer explicitly mentions that they have to kill enemies to progress in the game's dungeons, which is another characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You have to spend those before they reach the maximum. Otherwise the gained Tokens would be a waste.",
+        "explanation": "The reviewer mentions that if they don't use up their Abyssal Contract Tokens, they'll go to waste, which implies a time limit for progression.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Those contracts are a way to get the best gear in game. So you have to do tedious and repetetive tasks for progress.",
+        "explanation": "The reviewer describes the weekly contracts as 'tedious and repetetive', which is another characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You have to complete a flor, a certain challenge. That might be quite fun at the beginning, but if you do this for months, it gets tedious and repetetive.",
+        "explanation": "The reviewer mentions that completing the contract floors becomes repetitive after a while, which is characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "Sanctum of DesireÂ is anÂ Open World Dungeon only accessible during the day and when it rains. Since it is not 100% necessary to get Items out of this specific dungeon, it is arguable wether the Pattern matches or not ",
+        "explanation": "Although not perfectly clear if Sanctum of Desire is necessary for progress in every case, the reviewer does suggest that there might be some schedule dependency.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "but this should be noted as you are ruining experience of users within dungeons.... terrible ",
+        "explanation": "The reviewer specifically mentions the impact of a game-breaking feature on user experience, implying that their gameplay schedule is being disrupted.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "It is not a prime example, but since there is a maximum amount of Abyssal Contract Tokens, you are forced to spend those before they reach the maximum. Otherwise the gained Tokens would be a waste.",
+        "explanation": "The reviewer mentions that there's a time limit for using certain tokens because if you don't use them up, they'd go to waste, which implies a schedule dependency.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "This quote matches because players are forced to spend time in the game without a clear end goal or reward, emphasizing the time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "This pattern matches because daily quests are repetitive and tedious tasks, emphasizing the time invested over skill."
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "This pattern matches because daily quests are repetitive and tedious tasks, emphasizing the time invested over skill."
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The game's outdated combat mechanics are a classic example of grinding, where players have to spend time on repetitive tasks (in this case, playing with an outdated combat system) to achieve progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

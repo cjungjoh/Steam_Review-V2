@@ -1,0 +1,34 @@
+[
+  {
+    "id": "176160281",
+    "quote": "The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.",
+    "analysis": "This quote clearly mentions a mechanic of [Mechanic List] (1 Time extension: Applies - best loot acquired by doing this tasks over and over) as well as exploiting players for competitive purposes (2 Exploit Competitive: Applies - Loot is mandatory for PvP).",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes the mechanics as „shallow“ and mentions the progression is „unbearably slow“. This implies that the reviewer experiences the game mechanics as tedious, repetitive and a waste of time. [1] time extension: applies, [2] exploit competetive: no ",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176160281",
+    "quote": "Crafting is terribly boring and tedious, one of the main value points for many players.",
+    "analysis": "This quote implies that crafting is repetitive and time-consuming, which can be considered Grinding.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanic „crafting“ as boring and tedious, which fits the Grinding-explanation. [1] time extention: applies, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176920000",
+    "quote": "The dungeons and bosses are very well done and not just tank and spank.",
+    "analysis": "Not about topics of [List Of No Inclusion]",
+    "conclusion": "present",
+    "m_analysis": "Since the whole review is meant to be sarcastic, the critique of the dungeons and bosses is meant negative. „dungeons“ Probably mean „Co-Op Dungeons“ or „Abyss Dungeons“, which both are tedious tasks. The description of „tank and spank“ underlines this. Both mechanics are known to be needlessly time extensive due to the random loot drop chance. Also the gear is important for progression and PvP. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "179812188",
+    "quote": "You‘ll need a second life for grinding",
+    "analysis": "This statement directly references Grinding and implies that it is a challenging or time-consuming aspect of the game, which fits [Mechanic List]. Additionally, the mention of Grinding as an activity that can be time-consuming suggests that [Dark Conditions] might apply.",
+    "conclusion": "Present",
+    "m_analysis": "The reviewer uses the highest tier of their own scale regarding grinding in this game. Even though there is no context to verify any dark conditions, the high scale should be considered. Grinding should arguably apply here.",
+    "m_conclusion": "arguably present"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review mentions 'dont buy early access', implying that the game might be engaging enough to make players spend time, which is a characteristic of Grinding pattern.",
+        "indicator": "definetly"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The reviewer continues to play the game for an extended period of time, indicating that they are engaging in repetitive and tedious gameplay mechanics.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer mentions a specific amount of time (180+ hours) they have played the game, suggesting that the game's design requires them to play at specific times in order to make progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "This pattern is present because the review mentions that players lose progress in the game if they don't spend time on it, specifically due to consumable items.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the game's duration and also tends to take advantage of player's competitive nature.",
+        "explanation": "The review mentions that the repetitive gameplay mechanics may encourage players to spend more time in the game, which is a characteristic of the Grinding pattern.",
+        "indicator": "definitly"
+      }
+    ]
+  }
+]

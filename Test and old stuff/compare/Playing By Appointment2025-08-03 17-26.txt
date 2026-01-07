@@ -1,0 +1,11 @@
+Korrekt identifizierte Quotes von der LLM: 10
+Anzahl aller manuell gefundenen Quotes: 57
+Anzahl aller gefundenen quotes der LLM: 91
+Korrekte "conclusions" der LLM: 3
+Falsche "conclusions" der LLM: 7
+Anteil von der LLM korrekt identifizierten Quotes (ohne Conclusion, nur Quotes allein): 17.54 %
+Anteil von der LLM  gefundenen Quotes mit korrekter "Conclusion" auf alle manuell gefundenen Quotes: 5.26 %
+Anteil von der LLM korrekt analysierten Quotes auf alle richtig identifizierten: 30.0 %
+
+analysed LLM file: ANALYZED_2025-07-28 17-04_Playing By Appointment_measurement_reviews.json_COPY.json
+analysed manual file: measurement_reviews.ods_Tabelle2_2025-07-29 19-23.json

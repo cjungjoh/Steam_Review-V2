@@ -1,0 +1,100 @@
+[
+  {
+    "id": "<Review-ID>",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "for the sole purpose of extending the game's duration and also tends to take advantage of player's competitive nature.",
+        "explanation": "This sentence describes grinding as a mechanism to encourage players to spend more time playing, which aligns with the definition.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "The player has spent a significant amount of time playing the game, suggesting that they are engaging in repetitive gameplay mechanics to make progress."
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "180+ hours Complete junk of a game.",
+        "explanation": "The player has spent another large amount of time playing the game, reinforcing the idea that they are engaging in repetitive gameplay mechanics."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "The player has spent an additional large amount of time playing the game, and their frustration with the gameplay mechanics suggests that they are engaging in repetitive activities."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "800+ Hours later Game has melted my mind.",
+        "explanation": "The player has spent an extremely large amount of time playing the game, suggesting that they are deeply invested in repetitive gameplay mechanics."
+      }
+    ]
+  },
+  {
+    "id": "<Review-ID>",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "Player is spending time in a game and being coerced into continuing despite already failing at a stage of the game",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The player is forced to spend time on repetitive tasks (daily quests) to make progress in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "feels like a browser game with 50 different currencies to keep track of",
+        "explanation": "The player is dealing with numerous, complex mechanics (currencies) that may feel like grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The tutorial is also quite thorough, providing new players with a smooth introduction to the game's mechanics and systems.",
+        "explanation": "This text snippet implies that the player must spend time and effort to progress in the game, but it doesn't explicitly mention the word 'grinding'. However, given the context of the review, it can be inferred that this is an example of grinding.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no explicit mention of a schedule or appointment in the provided text snippet. Therefore, we cannot confirm if this dark pattern is present in the review.",
+        "indicator": ""
+      }
+    ]
+  }
+]

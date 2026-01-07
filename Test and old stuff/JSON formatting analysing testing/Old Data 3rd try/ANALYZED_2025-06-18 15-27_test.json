@@ -1,0 +1,85 @@
+[
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": " Performing repetitive and tedious game mechanics in order to make progress in a game",
+      "explanation": "The review is warning players about the grind of playing an early access game, implying that it will take time and effort to make progress.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 100+ hours later - still junk.",
+      "explanation": "This pattern is present in the review as it mentions that despite spending over 100 hours playing, the game is still considered",
+      "junk": "implying a high level of repetition and tedium.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in.",
+      "explanation": "This pattern is also present as it mentions a similar level of repetition and tedium",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+      "explanation": "This pattern is present as the reviewer mentions still spending a large amount of time playing despite frustrations with the game mechanics.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. Thanks AGS and NCSoft!",
+      "explanation": "This pattern is present as the reviewer mentions still spending a large amount of time playing despite frustrations with the game mechanics.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+      "explanation": "This pattern is present as the reviewer mentions still spending a large amount of time playing despite frustrations with the game mechanics.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 10/23 - 800+ Hours later Game has melted my mind. IT is a P2W game.",
+      "explanation": "This pattern is present as the reviewer mentions still spending an enormous amount of time playing despite acknowledging that it can be",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 10/23 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable.",
+      "explanation": "This pattern is present as the reviewer mentions still spending an enormous amount of time playing despite acknowledging that some parts of the game are enjoyable.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "This review mentions consuming resources (consumable items) that prevent refunds",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "daily quests that must be done or you will get owned in pvp",
+      "explanation": "The reviewer feels that the game forces them to spend time doing repetitive tasks to progress, which is a characteristic of grinding.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "This is the gameâs most significant drawback, and unfortunately, I cannot recommend it in its current state.",
+      "explanation": "The review implies that the player's time is being wasted due to the outdated combat mechanics, which requires them to spend an excessive amount of time playing the game to make progress.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    }
+  ]
+]

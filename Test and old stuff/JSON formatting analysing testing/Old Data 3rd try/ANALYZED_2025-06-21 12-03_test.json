@@ -1,0 +1,129 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "Early access is a release model, not a game mechanic, but refunds are mentioned which is also not considered a game mechanic. This snippet might be seen as related to the frustration caused by external platform policies or general gaming terms.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "No direct quote from the review supports this pattern.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player is expressing frustration with playing the game for an extended period without feeling satisfied, implying repetitive and tedious tasks.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Third Edit: 10/17 - Patch was put out at midnight for allowing user to \"Party Matchmake\" in which they said they made it in which you can't be kicked once the boss fight is achieved.",
+        "explanation": "The player's excitement about a patch that allows them to play with others without fear of being kicked implies that the game mechanics are designed to encourage players to spend more time playing, even if it means tolerating frustrating moments like getting kicked from a party.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Fifth Edit: 10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "The player's frustration with the dungeon system implies that they are forced to spend more time playing in order to deal with frustrating situations like getting kicked from a party.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago.",
+        "explanation": "The player's frustration with the game mechanics implies that they are forced to spend more time playing in order to deal with frustrating situations like getting kicked from a party.",
+        "indicator": "arguable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player is expressing frustration with playing the game without any specific schedule, implying that they would prefer to play at a designated time.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review mentions a problem with consuming items, which is similar to Grinding's focus on repetitive and tedious tasks that emphasize time invested over skill.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "This quote matches the Grinding pattern because it implies that players needlessly spend time on daily quests to progress in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "forced low-level players to grind in order to protect their enjoyment of the game",
+        "explanation": "This quote matches the Grinding pattern because it explicitly mentions forcing players to spend time grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "This quote does not match the Playing by Appointment pattern because there is no mention of a specific schedule or time requirement for progress in the game.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat system feels like a major step backward. While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "explanation": "The game requires players to grind due to its outdated combat mechanics.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "Early access gives you 50 different currencies for daily quests that must be done or you will get owned in pvp",
+        "analysis": "This quote shows the pattern 'Playing By Appointment' is arguably present. The game mechanic (Daily Quests) and its connection to Early Access are likely related to the Dark Game Design Pattern: Playing By Appointment. According to the [Pattern Explanation], a player must play at specific times as defined by the game, rather than the players. The quote suggests that not completing daily quests might lead to decreased reward value if players don't attend at specific times. This aligns with the concept of a 'withering' Dark Condition.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote mentions a potential consequence of not completing daily quests (being 'owned' in PvP), which suggests that the reward value might decrease if players don't attend at specific times."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. sQuote: \"dont buy early access. it wont let you refund.\"\n1. sQuote-Explanation: This quote implies a game mechanic (Early Access) that affects player experience, and it mentions a possible consequence of not buying Early Access ( inability to refund).\n\n2. sQuote: \"Early access gives you 50 different currencies for daily quests that must be done or you will get owned in pvp\"\n2. sQuote-Explanation: This quote describes the game mechanic (Daily Quests) and its connection to a specific feature (Early Access), which is likely related to the Dark Game Design Pattern: Playing By Appointment.\n\n3. sQuote: \"world boss loot is determined by dps and heals noone takes dmg so just dps tanks dont push dps or healers so its all dps classes for max loot chance\"\n3. sQuote-Explanation: This quote describes a game mechanic (World Boss Loot) that affects player experience, specifically the relationship between DPS and healing classes.\n\n4. sQuote: \"day two we get disconnect every 5 mins\"\n4. sQuote-Explanation: Although this quote mentions a potential issue with connection (Disconnect), it is explicitly stated to be about a problem related to the [List of No Inclusion] (connection issues) rather than a game mechanic, so I will skip it according to the instructions.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"Early access gives you 50 different currencies for daily quests that must be done or you will get owned in pvp\"\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Arguably Applies \n        - **Explanation:** The quote mentions a potential consequence of not completing daily quests (being \"owned\" in PvP), which suggests that the reward value might decrease if players don't attend at specific times.\n\n- **Extraction_Analysis:** This quote shows the pattern 'Playing By Appointment' is arguably present. The game mechanic (Daily Quests) and its connection to Early Access are likely related to the Dark Game Design Pattern: Playing By Appointment. According to the [Pattern Explanation], a player must play at specific times as defined by the game, rather than the players. The quote suggests that not completing daily quests might lead to decreased reward value if players don't attend at specific times. This aligns with the concept of a \"withering\" Dark Condition. Therefore, I believe this quote matches the pattern.\n\n- **Game Mechanic Check:** A game mechanic is present in this quote (Daily Quests), which affects player experience and connects to Early Access."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Parties breaking in dungeons because one nontraited player was there...",
+        "analysis": "The review mentions that a party breaking incident occurred due to another player's presence in the dungeon. This suggests that the game mechanics, specifically the party system or matchmaking algorithm, are involved. However, without further information on how the game rewards players for attending specific times, it is unclear if the 'withering' condition applies directly to this scenario. The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times. The pattern 'Playing By Appointment' seems not present in this quote as there is no clear indication of players being required to play at specific times or dates as defined by the game.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times, making it unclear if the 'withering' condition applies."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "analysis": "The quote explicitly mentions the party system or matchmaking algorithm being involved. However, without further information on how the game rewards players for attending specific times, it is unclear if the 'withering' condition applies directly to this scenario. The pattern 'Playing By Appointment' seems not present in this quote as there is no clear indication of players being required to play at specific times or dates as defined by the game.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times, making it unclear if the 'withering' condition applies."
+          },
+          {
+            "[2] Unavailable Reward": "Does Not Apply",
+            "Explanation": "There is no indication that the game provides an unavailable reward if players don't attend at those times"
+          }
+        ]
+      },
+      {
+        "text_snippet": "Parties breaking in dungeons because one nontraited player was there...",
+        "analysis": "The review mentions that a party breaking incident occurred due to another player's presence in the dungeon. This suggests that the game mechanics, specifically the party system or matchmaking algorithm, are involved. However, without further information on how the game rewards players for attending specific times, it is unclear if the 'withering' condition applies directly to this scenario. The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times. The pattern 'Playing By Appointment' seems not present in this quote as there is no clear indication of players being required to play at specific times or dates as defined by the game.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times, making it unclear if the 'withering' condition applies."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. sQuote: \"Parties breaking in dungeons because one nontraited player was there...\"\nsQuote-Explanation: The review mentions that a party breaking incident occurred due to another player's presence, which implies the dungeon system mechanic is involved.\n\n2. sQuote: \"Dungeon system is actually terrible, went to expel a nontraited, mindless player.\"\nsQuote-Explanation: This quote directly mentions an issue with the dungeon system, suggesting a game mechanic is present.\n\n3. sQuote: \"They proceeded to boot everyone within the party rendering all the gameplay useless for us.\"\nsQuote-Explanation: The review describes a specific consequence of the dungeon system's design, indicating a clear game mechanic is involved.\n\n4. sQuote: \"Thanks AGS and NCSoft! I love playing hot junk\"\nsQuote-Explanation: Although this quote seems dismissive, it mentions the game's performance (specifically, its reputation for being problematic), which implies a connection to the game mechanics.\n\n5. sQuote: \"But this should be noted as you are ruining experience of users within dungeons.... terrible\"\nsQuote-Explanation: This quote focuses on an issue with the dungeon system, further supporting the presence of a clear game mechanic.\n\n6. sQuote: \"Dungeons are the best part of the game.\"\nsQuote-Explanation: Although this quote is positive, it implies that the game's design or mechanics have a significant impact on player experience, especially in dungeons.\n\n7. sQuote: \"PVP is dookie. Tank wins everything\"\nsQuote-Explanation: This quote suggests that the game's PVP system might be biased towards certain classes (in this case, tanks), which could indicate an imbalance caused by game mechanics.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** \"Parties breaking in dungeons because one nontraited player was there...\"\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: A 'withering' applies - the reward will lose its value if players don't attend at those times.\n        \n- **Extraction_Analysis:**\n    The review mentions that a party breaking incident occurred due to another player's presence in the dungeon. This suggests that the game mechanics, specifically the party system or matchmaking algorithm, are involved. However, without further information on how the game rewards players for attending specific times, it is unclear if the \"withering\" condition applies directly to this scenario. The quote does not explicitly mention a mechanic related to rewarding players for attendance at specific times.\n\n- **Analysis:** The pattern \"Playing By Appointment\" seems not present in this quote as there is no clear indication of players being required to play at specific times or dates as defined by the game."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote suggests that players cannot refund their purchases due to consumable items, even if they do not complete a tutorial. While this could be related to a game mechanic, such as a time-limited trial or a mandatory tutorial, the quote does not explicitly state that players must play at specific times. Therefore, it is unclear whether Playing By Appointment applies to this scenario.\n\nThe quote does imply that the player's experience would be affected by not completing the tutorial within a certain timeframe, which could suggest that there is a specific time constraint. However, this is not explicitly stated as a requirement for refund eligibility.\n\nUpon re-examining the quote, it appears that the focus is on refund policy rather than playing at specific times. While there may be an implication that players must complete the tutorial within a certain timeframe to be eligible for a refund, this is not explicitly stated as a requirement.\n\nBased on the analysis, Playing By Appointment does not appear to apply in this scenario.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention a specific time or date for the tutorial, nor does it imply that the player's experience would be affected by not completing it within a certain timeframe."
+          }
+        ]
+      }
+    ],
+    "quotes": "## Extracted Quotes\n\n1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n1. sQuote-Explanation: This quote mentions a mechanic, specifically the inability to refund purchases made before completing a tutorial, which could be related to the Dark Game Design Pattern: Playing By Appointment.\n\n2. (No valid quotes found in the provided review)",
+    "scratchbook": "## Scratchpad Entry 1:\n\n- **Extraction_Quote:** \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n- **Extraction_Dark_Conditions:** \n    ***[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n***\n\n    1. Withering: Does Not Apply\n        - Explanation: The quote does not mention a specific time or date for the tutorial, nor does it imply that the player's experience would be affected by not completing it within a certain timeframe.\n\n- **Extraction_Analysis:** \n    - This quote suggests that players cannot refund their purchases due to consumable items, even if they do not complete a tutorial. While this could be related to a game mechanic, such as a time-limited trial or a mandatory tutorial, the quote does not explicitly state that players must play at specific times. Therefore, it is unclear whether Playing By Appointment applies to this scenario.\n\n    ❗ No clear indication of a game mechanic; proceed with caution.\n- **Extraction_Analysis (continued):**\n    - The quote does imply that the player's experience would be affected by not completing the tutorial within a certain timeframe, which could suggest that there is a specific time constraint. However, this is not explicitly stated as a requirement for refund eligibility.\n\n    ❗ Still unsure about the application of Playing By Appointment; further analysis required.\n- **Extraction_Analysis (continued):**\n    - Upon re-examining the quote, it appears that the focus is on refund policy rather than playing at specific times. While there may be an implication that players must complete the tutorial within a certain timeframe to be eligible for a refund, this is not explicitly stated as a requirement.\n\n    ❗ No clear indication of Playing By Appointment; likely not present.\n- **Extraction_Analysis (final):**\n    - Based on the analysis, it appears that Playing By Appointment does not apply to this scenario. The quote suggests a focus on refund policy rather than playing at specific times, and there is no explicit mention of a game mechanic requiring players to play at certain times.\n\n    Conclusion: This quote does not match the pattern of Playing By Appointment.\n- **Final Analysis:** \n    - The quote does not clearly indicate that Playing By Appointment applies. While there may be an implication of time constraints, this is not explicitly stated as a requirement for refund eligibility or playing at specific times."
+  }
+]

@@ -1,0 +1,632 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.\nSecondary Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in. - I love junk\nThird Edit: 10/17 - ... Complete junk of a game. 180+ hours",
+        "explanation": "The reviewer is stating that they have spent a significant amount of time playing the game without making progress, which matches the definition of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "No explanation, because there is no match for any given pattern definition.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The game requires repetitive and tedious daily quests to progress, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "must be done or you will get owned in pvp",
+        "explanation": "If the player doesn't complete daily quests, they'll be at a disadvantage in PvP, implying that the game requires players to play at specific times/dates.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175828554",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "just wait till oct 1st to play for free",
+        "explanation": "The player is forced to repeat the same action (waiting until a specific date) to make progress in the game.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175828679",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "This review does not contain any explicit grinding mechanics, but it may be interpreted as a form of grinding, where the reviewer is complaining about having to wait in a queue (que) for an extended period of time.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175828738",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can't expect a billion dollar company to provide enough servers for everyone to play?",
+        "explanation": "The review discusses the expectation of the game's availability, implying that players are coerced into spending time on the game due to server limitations.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175829072",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Trash",
+        "explanation": "The review text is a single word, and it could be interpreted as a tedious or unenjoyable experience, which fits the definition of Grinding.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175829307",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175829474",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Also got kicked due to 'excessive requests' when I was sitting there watching the cinematic after tutorial island.",
+        "explanation": "The player is forced to repeat an action (watching a cinematic) without any meaningful progression in the game, which fits the definition of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830211",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The player needs to play at specific times (and or dates) as defined by the game, rather than the players, to make progress in the game.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....If you want to use the breezeline....",
+        "explanation": "The repetitive and tedious game mechanics are used to make progress in the game, extending its duration.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175830305",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The player feels forced to spend time in the game (40 euros) without gaining any actual progress, as they're stuck at a login screen.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175830339",
+    "matches": []
+  },
+  {
+    "id": "175830382",
+    "matches": []
+  },
+  {
+    "id": "175830538",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't expect to have to problem solve on day 1 just to get into the fg game.",
+        "explanation": "The player is frustrated with having to spend time and effort to simply access the game, which matches the definition of Grinding as a way of coercing the player into needlessly spending time in a game for the sole purpose of extending its duration.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830648",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "I open it, choose server and make character, but i cant enter the game",
+        "explanation": "No match for Grinding or Playing By Appointment patterns.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175831376",
+    "matches": []
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't have the time to grind the game like I've already done.",
+        "explanation": "The reviewer mentions that they don't want to 'grind' the game, implying that they find it tedious and repetitive.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832046",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175832063",
+    "matches": []
+  },
+  {
+    "id": "175832074",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Very low fps in cut scenes, 30 fps on a fucking 14900k and 4090! Hilarious.\nControls murky, fucking lame console game.",
+        "explanation": "The player is forced to play the game repeatedly due to its poor performance, which matches the definition of grinding. The repetitive nature of experiencing low FPS and poor controls makes the player spend unnecessary time in the game.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "No messages, no queue. Constantly crashing and incompetent developers do maintainance in the prime time at 10 AM in the morning, instead of doing it at nights.",
+        "explanation": "The game's poor stability and constant crashes seem to be a deliberate attempt to force players to play during specific times (in this case, mornings) rather than allowing them to play freely. This pattern is debatable as it implies that the developers may have intentionally scheduled maintenance during peak hours.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review does not contain a specific instance of grinding, but it describes the experience as 'unreasonable' and 'frustrating', which could be seen as indicative of grinding.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175832196",
+    "matches": []
+  },
+  {
+    "id": "175832248",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "time-gated quests.",
+        "explanation": "The game requires players to make progress at specific times, and losing progress if they don't, which matches this definition.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175832406",
+    "matches": []
+  },
+  {
+    "id": "175832795",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review mentions having to perform repetitive and tedious mechanics (paying 60€) in order to make progress, which is a way of coercing the player into needlessly spending time.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175832940",
+    "matches": []
+  },
+  {
+    "id": "175833041",
+    "matches": []
+  },
+  {
+    "id": "175833058",
+    "matches": []
+  },
+  {
+    "id": "175833150",
+    "matches": []
+  },
+  {
+    "id": "175833285",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "All of them are unemployed and spending money on the game. They put in 70-80 hours a week",
+        "explanation": "The text implies that players spend an excessive amount of time playing the game, which is a characteristic of grinding.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175833289",
+    "matches": []
+  },
+  {
+    "id": "175833464",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "There is no indication of repetitive and tedious game mechanics, but the phrase '10 disconnects out of 10' implies that the player might be wasting time, which could be interpreted as a form of grinding.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175833630",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833690",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I don't want to pay for items that I need for progression.",
+        "explanation": "The review highlights the need to purchase specific items (pay-2-win) in order to progress in the game, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175834033",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Now it's just a Login Simulator.",
+        "explanation": "The reviewer is suggesting that the game becomes tedious and repetitive, requiring constant login, which fits the definition of grinding.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175834035",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Talk about breaking the game and releasing it to idiots(us). I feel like an idiot playing this 5 to 25fps game in action.",
+        "explanation": "The player feels forced to play a subpar game, which is a characteristic of grinding. The game's poor performance is not allowing them to progress as smoothly as they would like, making them feel frustrated and stupid for continuing to play.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175835082",
+    "matches": []
+  },
+  {
+    "id": "175835148",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You'll pay for waiting 1st october if not later to be able to play.",
+        "explanation": "This match is debatable because the text implies that players are forced to wait until a specific date to play, which could be seen as coercing them into needlessly spending time in the game.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log in do some fishing,contract,3 dungeon and thats it :D",
+        "explanation": "The game requires repetitive and tedious activities (fishing, contracting, doing 3 dungeons) to make progress, which is a form of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835331",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The player's progress was extended by playing for a couple of hours, but now the game won't start. This suggests that the game is trying to coerce the player into spending more time in order to make progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "Now the game wont start,",
+        "explanation": "The game requires the player to play at a specific time/date (when they 'bought early start') and if they don't attend, they lose progress.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835774",
+    "matches": []
+  },
+  {
+    "id": "175835964",
+    "matches": []
+  },
+  {
+    "id": "175836145",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175836222",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeat missions",
+        "explanation": "The game requires repetitive and tedious gameplay (repeat missions) to make progress, which is a characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "After 2 days, I am ecstatic that I paid £35 to look at loading screens and repeat missions",
+        "explanation": "The game requires players to play at specific times (the reviewer is paying £35 for early access) to make progress, which is a characteristic of Playing By Appointment.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175836481",
+    "matches": [
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175836512",
+    "matches": []
+  },
+  {
+    "id": "175836733",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175836850",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Waste of money but you can't get a refund ! 0/10 . After 8 more hours steam asked me to revise my review.... still a loading screen simulator.",
+        "explanation": "The player is forced to spend more time in the game without any meaningful progress, which fits the definition of grinding.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175836898",
+    "matches": []
+  },
+  {
+    "id": "175837035",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I've spent more time on the main menu than in the actual game.",
+        "explanation": "The reviewer is doing repetitive and tedious game mechanics (staring at the screen) just to get past the login, which is a way of coercing them into needlessly spending time in the game.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837418",
+    "matches": []
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "The player has to repeat the same action (getting disconnected) over and over again, which can be seen as tedious and repetitive.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175837499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Was able to play 30 minutes..",
+        "explanation": "The player had a brief period of time where they could play, suggesting repetitive and tedious gameplay.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175837750",
+    "matches": []
+  },
+  {
+    "id": "175838270",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "This text snippet doesn't contain any repetitive or tedious game mechanics, so it doesn't match the Grinding pattern.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175838327",
+    "matches": []
+  },
+  {
+    "id": "175838687",
+    "matches": []
+  },
+  {
+    "id": "175838856",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "have to wait at least 1 hour to get back in the game.",
+        "explanation": "The player is forced to spend unnecessary time re-logging into the game, which matches the definition of Grinding as a way of coercing the player into needlessly spending time in a game for the sole purpose of extending the game's duration.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175839172",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175839805",
+    "matches": []
+  },
+  {
+    "id": "175839912",
+    "matches": []
+  },
+  {
+    "id": "175839923",
+    "matches": []
+  },
+  {
+    "id": "175840131",
+    "matches": []
+  },
+  {
+    "id": "175840140",
+    "matches": []
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "I do not like the lack of looting gear for gear progression.",
+        "explanation": "The reviewer mentions that they don't like the lack of loot progression, which is a key feature of grinding patterns.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175840408",
+    "matches": []
+  }
+]

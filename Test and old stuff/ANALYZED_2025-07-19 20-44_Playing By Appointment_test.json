@@ -1,0 +1,21 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      "------ START OF REVIEW ------\ndont buy early access. it wont let you refund.\n------ END OF REVIEW ------\n\nAfter analyzing the game review, I found the following quotes that could indicate a possible instance of the Dark Game Design Pattern: Playing By Appointment.\n\n1. \"dont buy early access. it wont let you refund.\"\n Quote-Explanation: This quote describes the player experience and implies that the game mechanic of not allowing refunds for early access is a deliberate design choice.\n\n------START OF JSON------\n{\n  \"text_snippet\": \"dont buy early access. it wont let you refund.\",\n  \"analysis\": \"This quote suggests that the game mechanic of not allowing refunds for early access may be intentionally designed to deter players from buying early access, which could be considered an instance of Playing By Appointment.\",\n  \"dark conditions\": [{\"[1] withering\": \"Applies\", \n    \"Explanation\": \"The review explicitly states that the refund policy is not available after early access purchases.\"}]\n}\n------END OF JSON------\n\nSince this quote does not mention a specific game mechanic, I will skip it and continue with the next quote.\n\nAfter re-examining the review, I did not find any other quotes that meet the criteria for Playing By Appointment. \n\n ------START OF JSON------\n{\n  \"text_snippet\": \"\",\n  \"analysis\": \"Based on the scratchpad, no valid instance of the pattern was found.\",\n  \"dark conditions\": []\n}\n------END OF JSON------"
+    ],
+    "quotes": "After scanning the Game Review, I found the following valid quotes that could indicate a possible instance of the Dark Game Design Pattern: Playing By Appointment:\n\n1. \"dont buy early access. it wont let you refund.\"\n1. Quote-Explanation: This quote mentions the inability to refund early access purchases, which is not a game mechanic but rather an issue with the refund policy.\n\n2. None \n\nNote that none of the quotes match the criteria for being a valid candidate for analysis. The quote about early access and refunds is excluded because it refers to a concept from the [List of No Inclusion], specifically \"Refunds (Game or Item refunds)\"."
+  },
+  {
+    "id": "175826573",
+    "matches": [],
+    "quotes": "1. Quote: \"10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved.\"\nExplanation: Refers to a mechanic related to \"Party Matchmake\" and its potential consequences.\n\n2. Quote: \"The loot drop for newer T2 items is so low...\"\nExplanation: Not suitable due to the context of the quote not matching the criteria."
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      "------START OF ANALYSIS SCRATCHPAD------\n\n{\n  \"text_snippet\": \"\", \n  \"analysis\": \"\", \n  \"dark_conditions\": []\n}\n\n------END OF ANALYSIS SCRATCHPAD-----\n\nSince no quotes were found in the game review, I will output a JSON object with the correct analysis.\n\n```\n------START OF JSON------\n{\n  \"text_snippet\": \"\",\n  \"analysis\": \"Based on the scratchpad, no valid instance of the pattern was found.\",\n  \"dark_conditions\": []\n}\n------END OF JSON------\n```"
+    ],
+    "quotes": "Here is the list of valid quotes that could indicate a possible instance of the Dark Game Design Pattern: **Playing By Appointment**:\n\n1. \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n1. Explanation: This quote implies a game mechanic, specifically \"consumable items\", which is mentioned in the Mechanics Table as a type of item that has a limited number of uses and cannot be refunded.\n\n2. Note: Although I've found a potential match, without more context about what exactly happens if you don't get past the tutorial or how consumable items are used in this specific review, it's difficult to make a definitive analysis."
+  }
+]

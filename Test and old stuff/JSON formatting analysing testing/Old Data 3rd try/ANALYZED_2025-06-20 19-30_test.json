@@ -1,0 +1,106 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "The review implies that players are forced to spend time playing the game in order to get a refund, which is a classic example of Grinding.",
+        "indicator": ""
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "if its implemented so players needlessly spending time only to extend the gameâs duration",
+        "explanation": "This sentence explicitly states that the game design encourages players to spend more time playing to extend the game's duration, which is a characteristic of Grinding.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Complete junk of a game.",
+        "explanation": "This pattern matches because grinding is emphasized in this review as players are expected to spend an excessive amount of time playing the game, and the author's frustration with the experience suggests that they feel forced to play for extended periods."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "This pattern matches because grinding is evident in the author's frustration with the dungeon system, which forces players to deal with underprepared or uncooperative teammates, leading to wasted time and effort."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk.",
+        "explanation": "This pattern matches because the author's comment about loving to play the game despite its flaws suggests that they are willing to spend time on it, implying that grinding is a necessary aspect of the experience."
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "IT is a P2W game. but I will say it is enjoyable.",
+        "explanation": "This pattern matches because the author mentions that the game has grinding mechanics, specifically the need to spend time playing to access new capabilities, despite acknowledging that some aspects of the game are pay-to-win."
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review implies that players will be spending time to extend the game's duration by purchasing consumable items, which fits the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "There is no exact snippet in this review that matches the Playing by Appointment pattern. The review does not mention specific times or dates required for progress, so the indicator is empty.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This pattern matches because the review is highlighting a repetitive and tedious task (keeping track of 50 different currencies) that emphasizes the time invested over skill, which is characteristic of grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This pattern matches because the review is comparing the game's gameplay mechanics (e.g. PvP) to a grinding system, where players are forced to repeat the same actions repeatedly to progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "to get owned in pvp if you donât do daily quests",
+        "explanation": "This pattern matches because the review is highlighting a situation where players are required to play at specific times (i.e. doing daily quests) or risk losing progress or being disadvantaged in gameplay.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This pattern is present because the review mentions a repetitive task (killing enemies) that seems tedious, implying that the game may encourage players to spend time grinding in order to progress.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "This pattern is not directly mentioned, but it's implied that if a player misses playing the game at specific times, they may miss out on progress or items. This is a debatable indicator as the review does not explicitly state this requirement.",
+        "indicator": "debatable"
+      }
+    ]
+  }
+]

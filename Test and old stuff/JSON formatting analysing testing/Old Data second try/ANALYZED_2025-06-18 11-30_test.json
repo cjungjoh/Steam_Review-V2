@@ -1,0 +1,49 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "it wont let you refund.",
+        "explanation": "The game prevents players from getting a refund if they don't buy the early access, indicating that they need to play at specific times as defined by the game.",
+        "indicator": "definetly"
+      }
+    ]
+  },
+  "{\"id\": \"175826573\", \"matches\": [{\"pattern\": \"Grinding\", \"text_snippet\": \"100+ hours later - still junk.\", \"explanation\": \"The player mentions that they have spent over 100 hours playing the game and still feels it's 'junk', indicating a sense of frustration and tedium, which is characteristic of grinding.\", \"indicator\": \"definitely\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"180+ hours\", \"explanation\": \"Similar to the previous mention, the player talks about playing for 180+ hours, reinforcing the idea that the game's mechanics are tedious and time-consuming.\", \"indicator\": \"definitely\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"200+ hours meh.\", \"explanation\": \"The player briefly mentions playing for 200+ hours but describes it as 'meh', suggesting that the experience becomes monotonous and unengaging over time.\", \"indicator\": \"definitely\"}, {\"pattern\": \"Grinding\", \"text_snippet\": \"240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.\", \"explanation\": \"The player expresses frustration with the game's dungeon system, mentioning that it has led to an unpleasant experience, which further reinforces the idea of grinding as a tedious and frustrating aspect.\", \"indicator\": \"definitely\"}, {\"pattern\": \"Playing By Appointment\", \"text_snippet\": \"10/17 - Patch was put out at midnight for allowing user to \\\"Party Matchmake\\\" in which they said they made it in which you can't be kicked once the boss fight is achieved.\", \"explanation\": \"The player discusses a specific patch that allowed players to 'party matchmake' but notes that this feature seemed more like a promise than a reality, implying that the game's scheduling and progression systems require players to play at specific times.\", \"indicator\": \"debatable\"}, {\"pattern\": \"Playing By Appointment\", \"text_snippet\": \"10/19 - 200+ hours meh.\", \"explanation\": \"The player mentions that they have continued playing for 200+ hours, suggesting that the game's scheduling and progression systems still require players to play at specific times.\", \"indicator\": \"debatable\"}]}",
+  "{\"id\": \"175826609\", \"matches\": [{\"pattern\": \"Grinding\", \"text_snippet\": \"You can not refund this due to consumable items even if you dont get past the tutorial.\", \"explanation\": \"This pattern is present because the review mentions that players will be punished for purchasing consumable items, which suggests that they must spend time in the game to make progress and cannot simply refund their purchase.\", \"indicator\": \"definitely\"}]}",
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The reviewer mentions daily quests as a way to force players to spend time playing the game, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no clear indication in this review that the game has specific appointment times for players to make progress. However, it does mention that players will lose progress if they don't attend certain events.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

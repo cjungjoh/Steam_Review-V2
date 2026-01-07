@@ -1,0 +1,61 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "analysis": "This quote suggests that buying early access comes with a time constraint (not being able to refund) rather than requiring players to play at specific times. The main emphasis here seems to be on the lack of flexibility in refunds, which does not directly indicate Playing By Appointment as the primary concern. Therefore, it is argued that this quote does not present the pattern \"Playing By Appointment\".\n\n❗ No Game Mechanic was identified from the [Mechanic List] within this quote.\n❗ The quote is about a refund policy issue and therefore falls under the exclusion in the [List Of No Inclusion].",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention a 'withering' or any specific consequence for missing the early access period, so this condition is not applicable."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. sQuote: \"dont buy early access. it wont let you refund.\"\n1. sQuote-Explanation: The mention of not being able to refund suggests a time-sensitive or appointment-based system, which could be related to the Dark Game Design Pattern Playing By Appointment.\n\n2. sQuote: None\n2. sQuote-Explanation: This quote refers to refunds and is about an excluded topic in the List Of No Inclusion.\n\n3. sQuote: None\n3. sQuote-Explanation: Similar to quote 2, this one also refers to a refund issue and thus does not fit the criteria for analysis.\n\n4. sQuote:\n\"Extensive quote from the review that describes the player experience and is about game mechanics.\"\nsQuote-Explanation: This quote will be analyzed further as it mentions game mechanics.\n\n\n5. sQuote: \"Weekly contracts are pretty cool, but who knows how long we'll have access to them? Can't say for sure since they'll expire after two weeks or so.\"\n5. sQuote-Explanation: Although this quote is neutral towards the concept of weekly contracts, the time-sensitive aspect (expiring after 2 weeks) could potentially be related to Playing By Appointment.\n\n6. sQuote:\n\"Day Two we get disconnect every 5 mins\"\nsQuote-Explanation: This quote seems unrelated to game mechanics but does refer to a connection issue which should be checked against the List Of No Inclusion, thus it will not be analyzed as a possible candidate for Playing By Appointment.",
+    "scratchbook": "**Scratchpad Entry 1:**\n- **Extraction_Quote:** dont buy early access. it wont let you refund.\n- **Extraction_Dark_Conditions:** \n    --- end of Dark Conditions---\n        - [1] withering: Does Not Apply\n        - **Explanation:** The quote does not mention a 'withering' or any specific consequence for missing the early access period, so this condition is not applicable.\n\n- **Extraction_Analysis:** \n    This quote suggests that buying early access comes with a time constraint (not being able to refund) rather than requiring players to play at specific times. The main emphasis here seems to be on the lack of flexibility in refunds, which does not directly indicate Playing By Appointment as the primary concern. Therefore, it is argued that this quote does not present the pattern \"Playing By Appointment\".\n\n    ❗ No Game Mechanic was identified from the [Mechanic List] within this quote.\n    ❗ The quote is about a refund policy issue and therefore falls under the exclusion in the [List Of No Inclusion]."
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!",
+        "analysis": "This quote suggests a potential instance of Playing By Appointment due to the scheduled patch release and the promise of a guaranteed party experience. The author's skepticism about the reliability of this feature adds context, but it does not necessarily indicate that the pattern is present. Further analysis would be necessary to determine if the game mechanics involved align with the definition of Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The text does not indicate a loss of value for rewards if players don't attend at specific times."
+          },
+          {
+            "[2] Unpredictable Schedule": "Arguably Applies",
+            "Explanation": "The patch release is scheduled at midnight, which could imply an unpredictable schedule that players need to adapt to."
+          },
+          {
+            "[3] Forced Attendance": "Not Present",
+            "Explanation": "There is no indication that the game requires players to attend at specific times or dates."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. sQuote: \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n1. sQuote-Explanation: This quote mentions a specific game mechanic, \"Party Matchmake\", and implies that a scheduled event (patch release at midnight) has created an expectation of a certain experience (not getting kicked from a party), but the author suspects it might be \"just words\" implying that no actual guarantee exists.\n\n2. sQuote: \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago.\"\n2. sQuote-Explanation: This quote mentions the game's ability to break parties, which is likely a mechanic related to how players interact with each other in-game. The mention of a scheduled issue (\"a day and or 2 ago\") might imply that there was an expectation of a certain experience (not getting broken from a party).",
+    "scratchbook": "### Scratchpad Entry 1:\n\nsQuote: \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\nExtraction_Dark_Conditions:\n[1] withering: Does Not Apply\n    - The text does not indicate a loss of value for rewards if players don't attend at specific times.\n[2] Unpredictable Schedule: Arguably Applies\n    - The patch release is scheduled at midnight, which could imply an unpredictable schedule that players need to adapt to.\n[3] Forced Attendance: Not Present\n    - There is no indication that the game requires players to attend at specific times or dates.\nExtraction_Analysis:\nThis quote suggests a potential instance of Playing By Appointment due to the scheduled patch release and the promise of a guaranteed party experience. The author's skepticism about the reliability of this feature (\"Let's say that feature was just words!!\") adds context, but it does not necessarily indicate that the pattern is present. Further analysis would be necessary to determine if the game mechanics involved align with the definition of Playing By Appointment.\n\nMechanic List Check: Party Matchmake\nPattern Explanation: Playing By Appointment = Games require that players play at specific times (and or dates) as defined by the game, rather than the players.\nAnalysis-Examples: [analysis-example]"
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "analysis": "This quote shows that the pattern 'Playing By Appointment' is present. The game requires players to consume consumable items even if they don't get past the tutorial, implying that the value of these items decreases over time. This behavior can be seen as a form of \"withering\" rewards, where the reward (the consumable item) loses its value if players do not attend at specific times (in this case, completing the tutorial). The pattern applies because the game is designed to require players to consume resources early in the game, rather than allowing them to refund their purchases or wait until later.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The quote mentions that the game does not offer refunds due to consumable items, implying that the value of these items decreases over time. This suggests that the game requires players to consume resources early in the game, which aligns with the concept of \"withering\" rewards."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \nsQuote: \"You can not refund this due to consumable items even if you dont get past the tutorial.\"\n1. sQuote-Explanation: This quote implies that a game mechanic (consumable items) is involved, and it describes a player experience where they are unable to refund their purchase due to consuming resources early in the game.",
+    "scratchbook": "**Scratchpad Entry 1:**\n\nsQuote: \nYou can not refund this due to consumable items even if you dont get past the tutorial.\n\nExtraction_Dark_Conditions:\n[1] withering: A 'withering' applies - the reward will loose its value if players don't attend at those times.\n- [1] withering: Applies \n  - Explanation: The quote mentions that the game does not offer refunds due to consumable items, implying that the value of these items decreases over time. This suggests that the game requires players to consume resources early in the game, which aligns with the concept of \"withering\" rewards.\n\nExtraction_Analysis:\nThis quote shows that the pattern 'Playing By Appointment' is present. The game requires players to consume consumable items even if they don't get past the tutorial, implying that the value of these items decreases over time. This behavior can be seen as a form of \"withering\" rewards, where the reward (the consumable item) loses its value if players do not attend at specific times (in this case, completing the tutorial). The pattern applies because the game is designed to require players to consume resources early in the game, rather than allowing them to refund their purchases or wait until later."
+  }
+]

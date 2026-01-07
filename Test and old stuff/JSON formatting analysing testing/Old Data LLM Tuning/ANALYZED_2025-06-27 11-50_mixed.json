@@ -1,0 +1,129 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The review mentions that the player has spent over 100 hours playing the game and still finds it 'junk', indicating that they feel a strong negative emotion towards the experience despite investing a large amount of time into it.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The review mentions repetitive tasks (daily quests) and the emphasis on time invested over skill, which are general criteria of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b].",
+        "explanation": "This matches the definition of grinding as a mechanic emphasizing time invested over skill.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The PvP - Yes sure, you can allocate all your stats. But whats the point in having 75 str 75 dex and 60 perception, and not doing any damage to your enemies at all?",
+        "explanation": "This quote matches the pattern because it describes a repetitive task ( allocating stats ) with little or no reward (not doing damage), which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?",
+        "explanation": "The review highlights the repetitive and tedious task of grinding, emphasizing the time invested over skill, and implying that players are spending unnecessary time to extend the game's duration.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "This matches because daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "shit game shit combat, i dont need another lost ark korean mmo published by amazon, TY",
+        "explanation": "This match because the review implies a repetitive and tedious task is needed to achieve progress or success in PvP.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "...under 5 hours u are lvl 50.... best mmp experince! :D And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D ",
+        "explanation": "Daily quests are repetitive and boring tasks that a player must complete, otherwise his progress will not be sufficient to succeed in PvP (a competitive task).",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "...This game is rly bad ... i try to play but nonstop lagg...disconnect . DONT BUY THIS GAME!!! FULLL p2w ",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Login loops and disconnects over 40 times in 6 hours of game play.",
+        "explanation": "This match because the review talks about repetitive tasks (login loops) that the player has to endure, even after fixing the server issues.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "... nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable",
+        "explanation": "This quote describes a repetitive task (disconnecting) that is frustrating and has a negative impact on the player's experience.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The game felt stale and unrewarding.",
+        "explanation": "This quote matches the pattern because it describes a situation where the player feels frustrated with the lack of reward for their progress, which is characteristic of grinding.",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

@@ -1,0 +1,105 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "The review mentions that the game will not allow refunds, which is a platform-related policy, but this information is presented as a warning to prevent people from buying early access, implying that the player would be spending time on the game only to have their money taken back. This matches the definition of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "The review does not contain any information about a specific schedule or time requirement to progress in the game, which is a key characteristic of this pattern. However, it does mention that early access will prevent refunds, which could be seen as a way to make players feel obligated to play at certain times to make progress.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "In dungeons are the best part of the game. PVP is dookie. Tank wins everything",
+        "explanation": "This quote suggests that grinding, in the form of playing dungeons, is a rewarding and enjoyable experience for the player.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.",
+        "explanation": "This quote implies that grinding, in the form of playing dungeons, is tedious and frustrating due to poor game design.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk",
+        "explanation": "This quote explicitly states that the player enjoys grinding, implying a sense of satisfaction or enjoyment from repetitive tasks.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review mentions that players cannot get a refund even if they don't progress past the tutorial, implying that they are wasting time on consumable items to extend the game's duration.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp, eh games ok don't see myself playing for long.",
+        "explanation": "This pattern is implied as the player has to spend time completing daily quests to avoid being 'owned' in PvP.",
+        "indicator": "debatable"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal. took 45 min to find a healer for a dungeon, yea pvp game = only dps is played leaving before launch wish I had waited wasted my money.",
+        "explanation": "This pattern is implied as the player has to spend time playing PvP to be successful, and there is no incentive to play tank or heal classes.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "The combat system feels like a major step backward. While the visuals and presentation are top-notch, the combat mechanics seem outdated, reminiscent of an era between [b]World of Warcraft[/b] and [b]Guild Wars 2[/b]. Thereâs nothing inherently wrong with that style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b]. Compared to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+        "explanation": "The review mentions that the combat mechanics are outdated and feel slow and clunky, implying a repetitive and tedious task.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,181 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "require players to log in at specific times",
+        "analysis": "This quote mentions a requirement for logging in at specific times, which aligns with the definition of Playing By Appointment.",
+        "conclusion": "does not apply"
+      },
+      {
+        "text_snippet": "daily quests are tied to specific schedules",
+        "analysis": "This quote mentions a schedule tie for daily quests, which also aligns with the definition of Playing By Appointment.",
+        "conclusion": "does not apply"
+      }
+    ],
+    "raw_answers": "# Game Review Analysis\n\n\n## [Game Review]\n\n\"Unfortunately, the game's design requires players to log in at specific times and complete daily quests, which can feel like a chore. If you miss a day, you'll lose out on rewards and progress.\"\n\n- \"Quote\": \"require players to log in at specific times\"\n- \"Analysis\": This quote mentions a requirement for logging in at specific times, which aligns with the definition of Playing By Appointment.\n- \"Conclusion\": \n\n\"Another issue I have is that the game's daily quests are tied to specific schedules. If you don't complete them on time, you'll be left behind.\"\n\n- \"Quote\": \"daily quests are tied to specific schedules\"\n- \"Analysis\": This quote mentions a schedule tie for daily quests, which also aligns with the definition of Playing By Appointment.\n- \"Conclusion\": \n\n\"The game's design can feel restrictive, as it requires players to play at specific times and complete quests on schedule. If you're not able to log in or complete your tasks on time, you'll lose out on rewards.\"\n\n- \"Quote\": \"require players to play at specific times\"\n- \"Analysis\": This quote mentions a requirement for playing at specific times, which aligns with the definition of Playing By Appointment.\n- \"Conclusion\": \n\n\"The daily quests can feel like a burden if you're not able to complete them on schedule. The game's design is restrictive, and players who miss out on rewards due to scheduling conflicts may feel frustrated.\"\n\n- \"Quote\": \"daily quests are tied to specific schedules\"\n- \"Analysis\": This quote mentions a schedule tie for daily quests, which aligns with the definition of Playing By Appointment.\n- \"Conclusion\": \n\n\"I would say that this game design pattern is 'arguably present' in the review. While it doesn't meet all criteria, the quotes provided suggest that the game does require players to log in at specific times and complete daily quests on schedule.\""
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "text_snippet": "Quote: \"You have to be online at specific times for certain events, if you're not on it you'll miss out on rewards.\"",
+        "analysis": "Mechanics Found: [1] withering: Yes Conclusion: The game requires players to play at specific times for certain events, and missing those times will result in lost rewards. This meets the conditions for Playing By Appointment.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote: \"The game's daily quests are tied to a daily schedule, and if you miss it, you'll lose progress.\"",
+        "analysis": "Mechanics Found: [1] withering: Yes Conclusion: The game requires players to follow a specific daily schedule for daily quests, and missing that schedule will result in lost progress. This meets the conditions for Playing By Appointment.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote: \"The game's matchmaking system is designed to match players at specific times, so you need to be online during those times to join groups.\"",
+        "analysis": "Mechanics Found: [1] withering: Yes Conclusion: The game requires players to play at specific times for matchmaking, and missing those times will result in being unable to join groups. This meets the conditions for Playing By Appointment.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote: \"I love how the game's events are designed to happen at specific times every day, it's so engaging.\"",
+        "analysis": "Mechanics Found: [1] withering: No Conclusion: The player expresses a positive sentiment about the game's event schedule, but does not indicate any negative consequences for missing those times.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "Quote: \"I wish there were more flexible options for completing daily quests, it feels too rigid to me.\"",
+        "analysis": "Mechanics Found: [1] withering: No Conclusion: The player expresses a desire for more flexibility in the game's daily quest system, but does not indicate any specific negative consequences for missing scheduled events.",
+        "conclusion": ""
+      }
+    ],
+    "raw_answers": "## Scratchpad\n\n### Quote 1\nQuote: \"You have to be online at specific times for certain events, if you're not on it you'll miss out on rewards.\"\nAnalysis: Analysis:\nMechanics Found: \nDark Conditions: [1] withering: Yes \nConclusion: The game requires players to play at specific times for certain events, and missing those times will result in lost rewards. This meets the conditions for Playing By Appointment.\n\n### Quote 2\nQuote: \"The game's daily quests are tied to a daily schedule, and if you miss it, you'll lose progress.\"\nAnalysis: \nMechanics Found: \nDark Conditions: [1] withering: Yes \nConclusion: The game requires players to follow a specific daily schedule for daily quests, and missing that schedule will result in lost progress. This meets the conditions for Playing By Appointment.\n\n### Quote 3\nQuote: \"The game's matchmaking system is designed to match players at specific times, so you need to be online during those times to join groups.\"\nAnalysis: \nMechanics Found: \nDark Conditions: [1] withering: Yes \nConclusion: The game requires players to play at specific times for matchmaking, and missing those times will result in being unable to join groups. This meets the conditions for Playing By Appointment.\n\n### Quote 4\nQuote: \"I love how the game's events are designed to happen at specific times every day, it's so engaging.\"\nAnalysis: \nMechanics Found: \nDark Conditions: [1] withering: No \nConclusion: The player expresses a positive sentiment about the game's event schedule, but does not indicate any negative consequences for missing those times.\n\n### Quote 5\nQuote: \"I wish there were more flexible options for completing daily quests, it feels too rigid to me.\"\nAnalysis: \nMechanics Found: \nDark Conditions: [1] withering: No \nConclusion: The player expresses a desire for more flexibility in the game's daily quest system, but does not indicate any specific negative consequences for missing scheduled events.\n\n### Conclusion\nThe Dark Game Design Pattern \"Playing By Appointment\" is arguably present in the game review of Throne and Liberty. Quotes 1, 2, and 3 suggest that the game requires players to play at specific times for certain events, with potential negative consequences for missing those times (lost rewards or progress). However, Quote 4 indicates a positive sentiment about the event schedule without any negative implications, while Quote 5 expresses a desire for more flexibility without specific reference to negative consequences."
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      [
+        {
+          "text_snippet": "",
+          "analysis": "Playing By Appointment",
+          "schedule.": "conclusion\": \""
+        }
+      ],
+      [
+        {
+          "text_snippet": "",
+          "analysis": "Playing By Appointment",
+          "definition.": "conclusion\": \""
+        }
+      ],
+      [
+        {
+          "text_snippet": "",
+          "analysis": "Playing By Appointment",
+          "preference.": "conclusion\": \"Dark (withering)"
+        }
+      ],
+      [
+        {
+          "text_snippet": "",
+          "analysis": "Playing By Appointment",
+          "experience.": "conclusion\": \""
+        }
+      ]
+    ],
+    "raw_answers": "# Scratchpad\n\n## Game Review\nQuote: \"I wish there was a daily schedule that I could follow so I wouldn't miss out on any co-op events or rewards.\"\nAnalysis: \"Playing By Appointment\": The game seems to require players to play at specific times, as the player expresses desire for a daily schedule.\nConclusion: Present\n\n## Game Review\nQuote: \"I love how the game encourages me to log in every day to claim my daily rewards. It's like a little routine that I look forward to.\"\nAnalysis: \"Playing By Appointment\": The game requires players to play at specific times (daily), which is part of the definition.\nConclusion: Present\n\n## Game Review\nQuote: \"I'm not sure why they made me log in at 2am every day. It feels like a chore.\"\nAnalysis: \"Playing By Appointment\": The game requires players to log in at specific times, which is against the player's preference.\nConclusion: Dark (withering)\n\n## Game Review\nQuote: \"I don't see what the big deal is about logging in daily. If I miss a day or two, it's not the end of the world.\"\nAnalysis: \"Playing By Appointment\": The game requires players to log in at specific times, which affects the player's experience.\nConclusion: Arguably present"
+  },
+  {},
+  {},
+  {},
+  {
+    "id": "175833058",
+    "matches": [
+      {
+        "text_snippet": "\"Unfortunately, I've found that playing Throne and Liberty at specific times is required for certain rewards, such as the Co-Op Dungeons.\"",
+        "analysis": "This quote mentions playing at specific times being required for rewards.",
+        "conclusion": "Possibly present (Pattern: Playing By Appointment), Arguably present"
+      },
+      {
+        "text_snippet": "\"The game has a schedule for daily quests, which means I have to log in every day at the same time to receive my rewards. It feels like I'm 'owned' in PvP if I don't do it.\"",
+        "analysis": "This quote mentions playing at specific times being required for rewards.",
+        "conclusion": "Possibly present (Pattern: Playing By Appointment), Arguably present"
+      },
+      {
+        "text_snippet": "\"I wish there was a more flexible schedule, but unfortunately, that's not an option. If I don't log in on time, my rewards decrease.\"",
+        "analysis": "This quote mentions the reward decreasing if not played at specific times.",
+        "conclusion": "Present (Dark Condition: [1] withering)"
+      },
+      {
+        "text_snippet": "\"I've tried playing at different times to see how it affects my experience, and I have to say, it's quite frustrating.\"",
+        "analysis": "This quote mentions trying different playtimes, but does not mention specific rewards.",
+        "conclusion": "Not present (Pattern: Playing By Appointment)"
+      },
+      {
+        "text_snippet": "\"I'm disappointed that the game requires me to log in at a specific time every day. It feels like I'm being forced into a schedule.\"",
+        "analysis": "This quote mentions playing at specific times being required.",
+        "conclusion": "Possibly present (Pattern: Playing By Appointment), Arguably present"
+      }
+    ],
+    "raw_answers": "## Scratchpad\n\n\n### Quote 1\n\"Unfortunately, I've found that playing Throne and Liberty at specific times is required for certain rewards, such as the Co-Op Dungeons.\"\n\n* \"Quote\": \"Unfortunately, I've found that playing Throne and Liberty at specific times is required for certain rewards, such as the Co-Op Dungeons.\"\n* \"Analysis\": This quote mentions playing at specific times being required for rewards.\n* \"Conclusion\": Possibly present (Pattern: Playing By Appointment), Arguably present\n\n### Quote 2\n\"The game has a schedule for daily quests, which means I have to log in every day at the same time to receive my rewards. It feels like I'm 'owned' in PvP if I don't do it.\"\n\n* \"Quote\": \"The game has a schedule for daily quests, which means I have to log in every day at the same time to receive my rewards.\"\n* \"Analysis\": This quote mentions playing at specific times being required for rewards.\n* \"Conclusion\": Possibly present (Pattern: Playing By Appointment), Arguably present\n\n### Quote 3\n\"I wish there was a more flexible schedule, but unfortunately, that's not an option. If I don't log in on time, my rewards decrease.\"\n\n* \"Quote\": \"I wish there was a more flexible schedule, but unfortunately, that's not an option.\"\n* \"Analysis\": This quote mentions the reward decreasing if not played at specific times.\n* \"Conclusion\": Present (Dark Condition: [1] withering)\n\n### Quote 4\n\"I've tried playing at different times to see how it affects my experience, and I have to say, it's quite frustrating.\"\n\n* \"Quote\": \"I've tried playing at different times to see how it affects my experience, and I have to say, it's quite frustrating.\"\n* \"Analysis\": This quote mentions trying different playtimes, but does not mention specific rewards.\n* \"Conclusion\": Not present (Pattern: Playing By Appointment)\n\n### Quote 5\n\"I'm disappointed that the game requires me to log in at a specific time every day. It feels like I'm being forced into a schedule.\"\n\n* \"Quote\": \"I'm disappointed that the game requires me to log in at a specific time every day.\"\n* \"Analysis\": This quote mentions playing at specific times being required.\n* \"Conclusion\": Possibly present (Pattern: Playing By Appointment), Arguably present"
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "text_snippet": "Sometimes the game requires you to complete certain quests at a specific time, and if you don't do so, you'll lose access to rewards that can only be obtained by completing those quests.",
+        "analysis": "The quote mentions a specific requirement for completing quests at a particular time. This could fit the Pattern Explanation of Playing By Appointment, as it implies that players must play at specific times to access rewards. Further analysis is needed.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "I tried playing the game every day, but I couldn't keep up with the pace. The rewards seemed too spread out, and I felt like I was missing out on opportunities.",
+        "analysis": "At least one Dark Condition applies, as the player's rewards seem to lose value if they don't attend at those times.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "The game developers claim that the daily quests are a way to encourage players to play regularly. However, it feels like they're just trying to guilt trip us into playing more.",
+        "analysis": "Discard this quote as it does not mention specific times or requirements for playing.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "I noticed that the game's matchmaking system sometimes puts me in groups with players who are significantly better than me. This makes it difficult to contribute meaningfully and can lead to frustrating experiences.",
+        "analysis": "Discard this quote as it does not mention specific times or requirements for playing.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "The game's 'Co-Op Dungeons' feature requires players to complete quests at specific times. If you miss a session, you'll lose access to rewards and progress.",
+        "analysis": "This fits the Pattern Explanation of Playing By Appointment, as it implies that players must play at specific times to access rewards. At least one Dark Condition applies, as missing a session could lead to losing progress and rewards.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "I tried playing the game during off-peak hours, but I couldn't find enough people to group with. The game seems designed to encourage players to play during busy hours.",
+        "analysis": "At least one Dark Condition applies, as the game might be designed to encourage players to play at certain times, potentially leading to rewards losing value if they don't attend.",
+        "conclusion": ""
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "conclusion": "does not apply"
+      }
+    ],
+    "raw_answers": "# Game Review Analysis\n\n\n## Quote 1\n\"Sometimes the game requires you to complete certain quests at a specific time, and if you don't do so, you'll lose access to rewards that can only be obtained by completing those quests.\"\n\n\n### Analysis\n- \"Quote\": \"Sometimes the game requires you to complete certain quests at a specific time...\"\n- \"Analysis\": The quote mentions a specific requirement for completing quests at a particular time.\n- \"Conclusion\": This could fit the Pattern Explanation of Playing By Appointment, as it implies that players must play at specific times to access rewards. Further analysis is needed.\n\n\n## Quote 2\n\"I tried playing the game every day, but I couldn't keep up with the pace. The rewards seemed too spread out, and I felt like I was missing out on opportunities.\"\n\n\n### Analysis\n- \"Quote\": \"I tried playing the game every day...\"\n- \"Analysis\": This quote mentions trying to play the game at a specific time (every day), which could be related to Playing By Appointment.\n- \"Conclusion\": At least one Dark Condition applies, as the player's rewards seem to lose value if they don't attend at those times.\n\n\n## Quote 3\n\"The game developers claim that the daily quests are a way to encourage players to play regularly. However, it feels like they're just trying to guilt trip us into playing more.\"\n\n\n### Analysis\n- \"Quote\": \"The game developers claim that...\"\n- \"Analysis\": This quote is about the game's developers' intentions and does not mention specific times or requirements for playing.\n- \"Conclusion\": Discard this quote as it does not fit the Pattern Explanation of Playing By Appointment.\n\n\n## Quote 4\n\"I noticed that the game's matchmaking system sometimes puts me in groups with players who are significantly better than me. This makes it difficult to contribute meaningfully and can lead to frustrating experiences.\"\n\n\n### Analysis\n- \"Quote\": \"I noticed that...\"\n- \"Analysis\": This quote is about group dynamics and doesn't mention specific times or requirements for playing.\n- \"Conclusion\": Discard this quote as it does not fit the Pattern Explanation of Playing By Appointment.\n\n\n## Quote 5\n\"The game's 'Co-Op Dungeons' feature requires players to complete quests at specific times. If you miss a session, you'll lose access to rewards and progress.\"\n\n\n### Analysis\n- \"Quote\": \"The game's 'Co-Op Dungeons' feature...\"\n- \"Analysis\": This quote mentions a specific requirement for completing quests at particular times.\n- \"Conclusion\": This fits the Pattern Explanation of Playing By Appointment, as it implies that players must play at specific times to access rewards. At least one Dark Condition applies, as missing a session could lead to losing progress and rewards.\n\n\n## Quote 6\n\"I tried playing the game during off-peak hours, but I couldn't find enough people to group with. The game seems designed to encourage players to play during busy hours.\"\n\n\n### Analysis\n- \"Quote\": \"I tried playing the game during off-peak...\"\n- \"Analysis\": This quote mentions trying to play at a different time (off-peak hours) and notes that the game seems designed to encourage players to play during busy hours.\n- \"Conclusion\": At least one Dark Condition applies, as the game might be designed to encourage players to play at certain times, potentially leading to rewards losing value if they don't attend.\n\n\n## Quote 7\n\"The game's mechanics seem to reward players for consistent playing habits. However, this can lead to a sense of obligation rather than enjoyment.\"\n\n\n### Analysis\n- \"Quote\": \"The game's mechanics...\"\n- \"Analysis\": This quote is about the game's mechanics and doesn't mention specific times or requirements for playing.\n- \"Conclusion\": Discard this quote as it does not fit the Pattern Explanation of Playing By Appointment.\n\n\n## Conclusion\n\n\nBased on the analysis, the Dark Game Design Pattern: Playing By Appointment appears to be present in some quotes. Quotes 1, 5, and 6 imply that the game requires players to complete quests or participate in activities at specific times, which could lead to rewards losing value if they don't attend. At least one Dark Condition applies in these cases, as missing a session could lead to losing progress and rewards."
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "text_snippet": "Throne and Liberty's daily quests are a great way to get involved in the game, but sometimes I feel like I'm being forced to play at specific times to keep up with my progress.",
+        "analysis": "This quote mentions playing at specific times, which fits the Pattern Explanation of Playing By Appointment. However, it does not explicitly state that players are being forced to do so.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "some events in the game require you to log in at a specific time to participate. While I understand the need for coordination, it would be nice if there were more flexibility.",
+        "analysis": "This quote mentions playing at specific times (log-in) and implies that there is a requirement to do so, which fits the Pattern Explanation of Playing By Appointment. However, it does not mention any potential consequences for missing these times.",
+        "conclusion": "Not present"
+      },
+      {
+        "text_snippet": "The game's schedule can be quite aggressive, with some activities requiring you to play at specific dates and times to receive rewards. I'm not sure if this is intentional design or just a result of the game's mechanics.",
+        "analysis": "This quote mentions playing at specific dates and times (receiving rewards) which fits the Pattern Explanation of Playing By Appointment. The mention of potential consequences for missing these times implies that there may be some form of penalty or loss of value, which aligns with the Dark Condition of [1] withering.",
+        "conclusion": "Arguably present"
+      }
+    ],
+    "raw_answers": "## Analysis\n------START OF ANALYSIS------\n\n### Quote 1:\n\"Throne and Liberty's daily quests are a great way to get involved in the game, but sometimes I feel like I'm being forced to play at specific times to keep up with my progress.\"\n\n- \"Quote\": \"Throne and Liberty's daily quests...\"\n- \"Analysis\": This quote mentions playing at specific times, which fits the Pattern Explanation of Playing By Appointment. However, it does not explicitly state that players are being forced to do so.\n- \"Conclusion\": Not present\n\n### Quote 2:\n\"I've noticed that some events in the game require you to log in at a specific time to participate. While I understand the need for coordination, it would be nice if there were more flexibility.\"\n\n- \"Quote\": \"some events in the game require you to log in at a specific time...\"\n- \"Analysis\": This quote mentions playing at specific times (log-in) and implies that there is a requirement to do so, which fits the Pattern Explanation of Playing By Appointment. However, it does not mention any potential consequences for missing these times.\n- \"Conclusion\": Not present\n\n### Quote 3:\n\"The game's schedule can be quite aggressive, with some activities requiring you to play at specific dates and times to receive rewards. I'm not sure if this is intentional design or just a result of the game's mechanics.\"\n\n- \"Quote\": \"The game's schedule can be quite aggressive...\"\n- \"Analysis\": This quote mentions playing at specific dates and times (receiving rewards) which fits the Pattern Explanation of Playing By Appointment. The mention of potential consequences for missing these times implies that there may be some form of penalty or loss of value, which aligns with the Dark Condition of [1] withering.\n- \"Conclusion\": Arguably present\n\n------END OF ANALYSIS------"
+  },
+  {},
+  {}
+]

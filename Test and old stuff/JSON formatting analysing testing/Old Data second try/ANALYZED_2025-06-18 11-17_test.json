@@ -1,0 +1,75 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review suggests that players should not purchase the game in early access, implying that it may involve excessive repetition or tedious gameplay mechanics.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 100+ hours later - still junk.",
+        "explanation": "The player mentions that after 100+ hours, the game is still 'junk', implying that they have been spending a significant amount of time playing the game, which is a classic example of grinding.",
+        "indicator": "definetly"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "The review does not contain any explicit examples of this pattern, as it relies on players playing at specific times to make progress in the game. However, the player's frustration with the lack of progress due to server issues and the requirement to log in at specific times (as mentioned in the first edit) suggests that this pattern may be present.",
+        "indicator": "debatable"
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The review suggests that consuming consumable items is necessary to progress in the game, implying a tedious and repetitive gameplay mechanic.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "50 different currencies to keep track of daily quests that must be done or you will get owned in pvp",
+        "explanation": "The reviewer mentions the need to perform repetitive tasks (keeping track of 50 currencies) to progress in the game, which is a characteristic of Grinding.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "There is no clear indication that players have to play at specific times (and or dates) as defined by the game, rather than their own schedules. The reviewer mentions waiting 45 minutes to find a healer for a dungeon, but this does not necessarily imply a requirement to play at a specific time.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      },
+      {
+        "pattern": "Playing By Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  }
+]

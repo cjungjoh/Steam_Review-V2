@@ -1,0 +1,455 @@
+[
+  {
+    "id": 176390322,
+    "matches": []
+  },
+  {
+    "id": 176160281,
+    "matches": []
+  },
+  {
+    "id": 177975908,
+    "matches": []
+  },
+  {
+    "id": 176077375,
+    "matches": [
+      {
+        "quote": "I've hit max level, ran all available dungeons,",
+        "analysis": "The reviewer describes, how they did all available dungeons, probably refering to Co-Op Dungeons. This mechanic is playing By Appointment because there is a cap to the currency (Dimensional Contract Tokens) that is equivalent to get a random gear piece after finishing a dungeon. When the cap is reached, the chance to get an item is „withered“, so players are forced to play regularly. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 175986620,
+    "matches": [
+      {
+        "quote": "You want to run a dungeon, try to get some loot? to bad you cant, you can only get a chance at loot 3 times a day.",
+        "analysis": "The reviewer expresses their frustration with the limitations to access mechanics like Co-Op dungeons. This mechanic is Playing by Appointment, because you get 3 chances for loot daily and they sum up until a maximum limit. If this chances exeed the limit, a withering takes place. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "maybe do some contracts or a open world dungeon, limited amount per day.",
+        "analysis": "The reviewer describes their frustration with Abyss Dungeons and Contracts (there are many variants which can be called dailies or weeklies). In Abyss Dungeons loot only drops if a Player has tokens, which have a maximum limit. If those tokens exeed the limit, a withering takes place. The same is for all Contracts. All have a certain limit that can be exeeded. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Everything in the game is on this time-gated type system.",
+        "analysis": "The reviewer expresses frustration with „time gated type system“-s. This can be interpreted as Playing By Appointment, since „gating“ describes that players are held back, most likely to recieve loot, if they dont attend at the specific time. And since teh reviewer refers to earlier named Systems that are clearly Playing By Appointment, it is at least arguably present here. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 184977526,
+    "matches": [
+      {
+        "quote": "time gated content because you need \"tokens\" to do anything,",
+        "analysis": "The reviewer mentions „time gated content“ that uses „tokens“. This refers to several mechaniks like „Co-Op Dungeons“, „Abyss Dungeons“, or „Resistance Contracts“. These mechanics have a maximum limit of tokens, which resemble the chance for a loot drop. If the points exeed the limit, a withering takes place. So players are forced to Play By Appointment.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "but once your tokens start overcapping now you feel behind because you're playing inefficiently",
+        "analysis": "The reviewer describes their frustration when their rewards are withered (by the token system many mechanics have). [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "you will miss the majority of world events/bosses just from having a job,",
+        "analysis": "The reviewer describes their frustration with the scheduling of World Bosses, because most of them cannot be attended if the player has a job. This describes a withering (loss of a loot drop chance) because a player cannot attend at the time the game sets. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "good luck even trying to get an archboss weapon without swiping if you aren't in the top alliance monopolizing the server drops each week",
+        "analysis": "The player describes the frustration with „Archbosses“ (World Bosses). They spawn on a scedule once a week and can be PvP. If that happens there is no chance for most players to get a chance for loot if a player is not in a „top alliance“. So many players are denied the chance for already extremely rare occasions to get loot (once a week) because of another system of the game. Despite the PvP problem, Archbosses are Playing By Appointment, because they happen once a week, and if a player misses the schedule, the reward „withers“ and they fall behind in progression. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 187349195,
+    "matches": [
+      {
+        "quote": " The amount of FOMO is insane. The amount of chores. You need to do your 10 contracts a day, your three one star dungeons, your two two star dungeons, go to world bosses, do the bi hourly events, do night time pvp, do your weekly pvp arena wins, burn your abyssal tokens, do your rune dungeons, etc etc the same content for weeks and weeks and you feel like you Have to.",
+        "analysis": "The reviewer lists many mechanics and describes them with words like „FOMO“, „chores“ or „you feel like you Have to“. That emphasizes that the game sets the time to play, and not the player. Many of the listed mechanics have to be done „daily“ or „weekly“, some even „bi hourly“. And if a player cannot attend, there is a maximum limit that can exeed, or a schedule for World Bosses that players need to attend, or the chance for loot is withered. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "giving you stuff to whittle away at it like a battle pass and cosmetics, to keep the feeling like you have to keep grinding.",
+        "analysis": "The reviewer mentions a „battle pass“, which is arguably Playing by Appointment. A player gets rewards for playing the game. The rewards are often needed for progression. But there is no schedule the pass forces the player to play at. Nevertheless a player must play for a certain amount of time within the timeframe the pass is active. If they do not, the rewards are withered.  [1] withering: applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 177118535,
+    "matches": [
+      {
+        "quote": "- Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.",
+        "analysis": "The player has to lig in daily to get certain items, some of them are important for progression. If the player doesnt attend each day, the chance for those items is withered.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": " Wanna do a world boss... too bad that's on a timer.",
+        "analysis": "World Bosses spawn at a schedule a player must attend in order for a chance of loot.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Wanna do a dungeon? Too bad, better make sure you have dimensional tokens to spin for loot or else it's a complete waste of time. How do I get those btw... a daily timer.",
+        "analysis": "The reviewer describes the limit for the tokens (dimensional Contract Tokens) for Co-Op Dungeons which are earned on a daily basis. They have a limit, so if that is exeeded the chance for loot is withered.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Also better do contracts because you haven't for the past couple days and they are stacking up. Don't want to cap out and have it be a waste of another daily timer.",
+        "analysis": "The reviewer describes the limit for contract tokens and that the chance for important loot is wasted (withered) if they exeed the limit. So the player is forced to play regularly by the game. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": " Better check you're open world dungeon contract tokens cuz those have been building up, better go run that and spend them before they cap out and are wasted.",
+        "analysis": "The reviewer explains yet another mechanic (Open World Dungeons) that is limited by a maximum of tokens (Abyssal Contract Tokens). [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 175976574,
+    "matches": [
+      {
+        "quote": "But whoops all your characters have to buy a $10 battle pass and a $10 \"Leveling Track\" pass to ever hope to compete",
+        "analysis": "A Battlepass is mentioned, even though the main complaint is about the bought version of it. The battlepass in this game is arguably Playing by Appointment, since a player must attend regularly in a certain timeframe (mostly a month) to get the rewards important for progression. But players will usually attend anyways if the game is fun to play. Nevertheless, if they won’t, the rewards are withered. [1] withering: applies",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "If they gutted the P2W out of the game (No contract limits, No Progress from Battle Pass and things gated via a daily cap of Lucent earned IN game THROUGH PLAYING THE GAME I would sing praises about this game",
+        "analysis": "The reviewer complains about Pay to Win, and in order to do si, they list some mechanics that are Playing by appointment (like „contract limits“ and „Battlepass“). These mechanics have a maximum limit of tokens (which resemble a chance for loot) and if that exeeds, the rewards are withered. So players are forced to play regularly by the game. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176073206,
+    "matches": []
+  },
+  {
+    "id": 179238636,
+    "matches": []
+  },
+  {
+    "id": 177656884,
+    "matches": [
+      {
+        "quote": "Or you can do your dailies,",
+        "analysis": "The reviewer mentions „dailies“, which refer to tasks that must be done daily to make progress. In Throne and Liberty there are some daily mechanics like Co-Op Dungeons or Resistance contracts. They have a maximum limit of tokens (which resemble the chance to get loot), and if that exeeds the chance is withered.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The game goes into nighttime for thirty minutes every two hours, and the open-world dungeons become conflict zones",
+        "analysis": "the reviewer describes Abyss Dungeons. The monsters in there drop loot if the player has Abyssal Contract Tokens (which have a maximum limit). If that limit exeeds the chance for loot is withered.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "and world bosses that happen every now and then, but those are clearly advertised in the schedule.",
+        "analysis": "The reviewer mentions World Bosses and their schedule. If a player cannot attend at these specific times, the chance for loot is withered.[1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Then there is the Guild Raids, which are instanced fights of the world bosses.",
+        "analysis": "Guild bosses are world Bosses that can only be done by a Guild. They also have a limit. If a guild (players) cannot attend these Bosses, chance for loot is withered. They dont have a fixed schedule but are weekly. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 182745214,
+    "matches": []
+  },
+  {
+    "id": 176461940,
+    "matches": []
+  },
+  {
+    "id": 176225067,
+    "matches": []
+  },
+  {
+    "id": 176057486,
+    "matches": []
+  },
+  {
+    "id": 176305792,
+    "matches": [
+      {
+        "quote": "The Co-Op Dungeon matchmaking system is terrible.",
+        "analysis": "The reviewer mentions Co-Op Dungeons, which are Playing By Appointmens, since there is a maximum limit of tokens (resembling the chance of obtaining gear), which can exeed the limit and are then withered. Since its not the main complaint of the reviewer it is arguable about PbA. [1] withering: applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 176948130,
+    "matches": [
+      {
+        "quote": "Reaching endgame, the \"fun\" disappeared and you get what other MMO's have, DAILIES. Now you don't really have dailies, but you have a daily loop of things you do in order to not fall behind in content,",
+        "analysis": "The reviewer mentions „dailies“, which refer to tasks that must be done daily to make progress. In Throne and Liberty there are some daily mechanics like Co-Op Dungeons or Resistance contracts. They have a maximum limit of tokens (which resemble the chance to get loot), and if that exeeds the chance is withered.  The reviewer also states that it is important to attend or else the player will „fall behind“. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The daily loop is basically: 3 dungeons, 10 contract quests, using up open world dungeon tokens, and attending world boss events(some of which are pvp contested).",
+        "analysis": "The reviewer lists many mechanics that must be done daily In Throne and Liberty there are some daily mechanics like Co-Op Dungeons or Resistance contracts. They have a maximum limit of tokens (which resemble the chance to get loot), and if that exeeds the chance is withered. World Bosses are also mentioned, wich are clearly PbA, since they spawn at a fixed schedule. If a player cannot attend, the chance for loot is withered, too.  [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You can use your daily contracts",
+        "analysis": "The reviewer mentions daily contracts (Resistance contracts), which are Playing by appointment, since they have a limit that can exeed if not attended. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You can also pay guilds to give you loot drops from world bosses,",
+        "analysis": "World Bosses are mentioned, which are PbA since they have a fixed schedule and if a player cannot attend, the chance for loot is withered.   [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 188838960,
+    "matches": [
+      {
+        "quote": "All you do is grind the same 5 dungeons forever, and do the same daily quests, that's it.",
+        "analysis": "The reviewer describes two daily tasks (Co-Op Dungeons and daily quests) a player must attend or the rewards get withered. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176196818,
+    "matches": []
+  },
+  {
+    "id": 176920000,
+    "matches": [
+      {
+        "quote": "The dungeons and bosses are very well done and not just tank and spank.",
+        "analysis": "The reviewer sarcastically criticises Co-Op Dungeons, which are PbA. They have a limit of tokens, which resemble a chance for loot, and that can exeed. So a player is forced to play regularly. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176580079,
+    "matches": [
+      {
+        "quote": "World boss fights are a chaotic mess.",
+        "analysis": "World Bosses are PbA since they spawn at a specific schedule. If a player cannot attend the chance for a reward is withered. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176513878,
+    "matches": []
+  },
+  {
+    "id": 177443407,
+    "matches": []
+  },
+  {
+    "id": 190071844,
+    "matches": [
+      {
+        "quote": "Lockouts — which limit how much content you can enjoy each day or week — are one of the most glaring issues.",
+        "analysis": "The reviewer mentions „Lockouts“ and describes them as the daily/weekly limit of mechanics. It seems they dont realize that these limits exist to force teh player to log in regularly. If a player does not do that, teh rewards are withered since the currency (which resemble a chance for loot) exeeds those limits. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "the game constantly pushes players into a cycle of either paying to skip tedious elements or being locked out of progress.",
+        "analysis": "It can be assumed that „being locked out of progress“ means the earlier mentioned limits what a player can do each day. This refers again to PbA.  [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176159442,
+    "matches": [
+      {
+        "quote": "I think the open-world dungeons are the most beautiful in terms of design.",
+        "analysis": "The reviewer mentions Open World Dungeons and describes them as beautiful. This mechanic is considered PbA, since the loot chance is determined by Abyssal Tokens, which have a maximum limit. If that exeeds, the rewards are wasted. Because the reviewer doesnt mention the mechanic in a bad way it is arguably PbA. [1] withering: applies",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The same applies to co-op dungeons",
+        "analysis": "The reviewer mentions Co-op Dungeons, which are PbA. They have a limit of tokens, which resemble a chance for loot, and that can exeed. So a player is forced to play regularly. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 175832114,
+    "matches": []
+  },
+  {
+    "id": 176179863,
+    "matches": []
+  },
+  {
+    "id": 177456117,
+    "matches": [
+      {
+        "quote": "Each zone has events and mini bosses with larger events starting at a specific time interval. ",
+        "analysis": "The reviewer explains World Bosses and Field Events, which both have a fixed schedule. They are PbA because the chance of dropping important loot is withered if you cannot attend. So Players feel they are falling behind. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "personally i really like co-op dungeons world bosses and events unfortunately i don't feel like i do enough progress and i'm stuck trying to get a drop with no alternatives other than keep trying. ",
+        "analysis": "The reviewer explains their frustration with several mechanics. Co op Dungeons and World Bosses and Events are PbA, because if you don’t attend at specific times, your chance for loot is withered. As the reviewer mentions, they feel „stuck trying to get a drop“ but they „keep trying“. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176292343,
+    "matches": []
+  },
+  {
+    "id": 176530180,
+    "matches": [
+      {
+        "quote": "Only Whales or no lifers who are already geared out from early access launch get any of the world boss drops at all.",
+        "analysis": "The reviewer expresses their frustration with the World Boss drops, which are not only random but DPS based. So the competition is high. World Bosses have a fixed schedule so not attending is a withered chance to get important loot. withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176514692,
+    "matches": []
+  },
+  {
+    "id": 187899134,
+    "matches": []
+  },
+  {
+    "id": 176329899,
+    "matches": []
+  },
+  {
+    "id": 179812188,
+    "matches": []
+  },
+  {
+    "id": 179253376,
+    "matches": [
+      {
+        "quote": "They then do not allow any player outside of the top 3 guilds to obtain the chance for the best drop gear in the game by camping the entrance to world bosses and killing anyone who gets close.",
+        "analysis": "The reviewer mentions their dislike of the PvP system with World Bosses. World Bosses are PbA, since they spawn at a fixed schedule and loot is important for progression. If you don’t attend, the chance for loot is withered and players will „fall behind“. Since the main problem of teh reviewer is not the mechanic itself but the PvP version of it, it is arguably PbA. [1] withering: applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 176068948,
+    "matches": [
+      {
+        "quote": "There's also a lack of engaging endgame content with limited dungeon clears (3 per day), forcing players to either wait for RNG or pay to progress.",
+        "analysis": "The reviewer mentions Co Op Dungeons and criticises the connection between the daily limit and the ingame-shop. Co-Op Dungeons are Pba, because there is a limit how many tokens can be accumulated. Those tokens resemble the chance to get loot („RNG“) and the chance is withered if they exeed the limit. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 176786992,
+    "matches": [
+      {
+        "quote": "I hit 50, ran through the tower, healed some 50 dungeons, farmed abyss dungeons/contracts a bit..joined a guild early on... So here is my take.",
+        "analysis": "The reviewer counts the content he played so far. He mentions Co Op Dungeons („dungeons“), Abyss Dungeons and Contracts and „the tower“ (Taedals Tower, a weekly). So all of the mentioned mechanics are Pba, since they all have a withering when the player doesnt attend in a specific time frame. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 177552389,
+    "matches": []
+  },
+  {
+    "id": 189663194,
+    "matches": [
+      {
+        "quote": "You do an event for five minutes, then wait 15 minutes for the next one—just AFK. Then comes the bosses; you have to wait 35 minutes for them. Nothing to do in between, just waiting and waiting.",
+        "analysis": "The reviewer mentions the Events and World Bosses and describes the lack of content between the fixed spawn times. The mechanics both are PbA since the chance for loot is withered if a player cannot attend. [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 175982635,
+    "matches": []
+  },
+  {
+    "id": 176066364,
+    "matches": [
+      {
+        "quote": "It layers on tons of collectibles, achievements, dailies, contracts, and so many different systems that again i'm lost in direction",
+        "analysis": "The reviewer explains that they are overwhelmed by the mechanics. „Dailies“ and „contracts“ (several dailies and weeklies) are considered PbA, because there is a limit that can exeed (so the chance for loot withers), or is fixed to a playing schedule (as teh names imply daily and weekly). [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 192451336,
+    "matches": []
+  },
+  {
+    "id": 175964453,
+    "matches": []
+  },
+  {
+    "id": 175835624,
+    "matches": []
+  },
+  {
+    "id": 176252770,
+    "matches": []
+  },
+  {
+    "id": 191872243,
+    "matches": [
+      {
+        "quote": "the game is still heavily time gated (even the open world pvp zone, no fun allowed)",
+        "analysis": "The reviewer mentions the game is „time gated“. That implies the large amount of daily and weekly mechanics as well as scheduled bosses, which are all mandatory for progression. And that means if a player cannot attend, the chance for loot is withered. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Even if you try to avoid RNG with the pity system or the market, you get 3 tokens per dungeon run and you need 320 for an accessory, you get 2 dungeon runs per day :)",
+        "analysis": "The reviewer explains their problem with the loot drop chances and how annoying it is to have time limitations such as Co-Op Dungeons. This is Pba, since a player must attend or the loot chance is withered.  [1] withering: applies",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": 185933005,
+    "matches": [
+      {
+        "quote": "Every update just adds more stuff to your daily list, and unless you have no life, there’s no way to keep up.",
+        "analysis": "The reviewer describes how the game adds time gated contend (PbA) and it gets so much they dont feel like they have the time for it. So the game makes the playtimes, not the player. A „daily“ has an implied withering. [1] withering: arguably applies.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "The new rune grind is especially ridiculous, and contracts are so boring and repetitive.",
+        "analysis": "The reviewer mentions „contracts“, which are many daily and weekly tasks. They are PbA, since there is a withering if the player cannot attend. [1] withering: applies",
+        "conclusion": "present"
+      },
+      {
+        "quote": "They did have some improvements on the game like the weekly quests",
+        "analysis": "The reviewer mentions an improvement with „weekly quests“, wich are still weeklies and imply a withering. [1] withering: arguably applies",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": 178699830,
+    "matches": []
+  },
+  {
+    "id": 194233301,
+    "matches": []
+  }
+]

@@ -1,0 +1,14 @@
+Korrekt identifizierte Quotes von der LLM: 4
+Anzahl aller manuell gefundenen Quotes: 70
+Anzahl aller gefundenen quotes der LLM: 41
+Korrekte "conclusions" der LLM: 2
+Falsche "conclusions" der LLM: 2
+Anteil von der LLM korrekt identifizierten Quotes (ohne Conclusion, nur Quotes allein): 5.71 %
+Anteil von der LLM  gefundenen Quotes mit korrekter "Conclusion" auf alle manuell gefundenen Quotes: 2.86 %
+Anteil von der LLM korrekt analysierten Quotes auf alle richtig identifizierten: 50.0 %
+
+analysed LLM file: ANALYZED_2025-09-16 16-00_Grinding_top_50_cleaned.json_COPY.json
+analysed manual file: reviews_table.ods_Grinding_2025-09-05 17-09.json
+
+Quotes:
+[['The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.', 'The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.'], ['Crafting is terribly boring and tedious, one of the main value points for many players.', 'Crafting is terribly boring and tedious, one of the main value points for many players. You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.'], ['The dungeons and bosses are very well done and not just tank and spank.', 'The dungeons and bosses are very well done and not just tank and spank.'], ['You‘ll need a second life for grinding', '☑️  You‘ll need a second life for grinding']]

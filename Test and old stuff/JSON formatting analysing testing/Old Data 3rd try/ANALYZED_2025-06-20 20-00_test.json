@@ -1,0 +1,117 @@
+[
+  {
+    "id": "175826499",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "dont buy early access. it wont let you refund.",
+        "explanation": "The review suggests that players may spend unnecessary time playing the game to extend its duration, which is a characteristic of the Grinding pattern.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "There is no specific text snippet provided in the review that indicates the presence of this pattern. However, the review does mention that buying early access may limit refund options.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "100+ hours later - still junk.",
+        "explanation": "This quote implies that grinding is repetitive and tedious",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Edit: 2060ti down... somehow fan bearing went bad - 140ish hours in. - I love junk",
+        "explanation": "This quote shows the player spending a large amount of time playing the game",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "180+ hours Complete junk of a game. 200+ hours meh.",
+        "explanation": "These quotes emphasize that grinding is repetitive and tedious",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player.",
+        "explanation": "This quote shows the player's frustration with grinding due to the poor design of the dungeon system.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "Thanks AGS and NCSoft! I love playing hot junk",
+        "explanation": "This quote implies that the player feels like they're wasting their time grinding",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": "The pattern does not apply to this review.",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175826609",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+        "explanation": "The review states that players cannot get a refund even if they don't progress beyond the tutorial, implying a needlessly prolonged experience to gain an advantage or item access.",
+        "indicator": "definitely"
+      }
+    ]
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp,  eh games ok don't see myself playing for long.",
+        "explanation": "This pattern emphasizes time invested over skill as players are required to complete daily quests.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This pattern is applicable as players have to repeatedly complete the same daily quests.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Grinding",
+        "text_snippet": "lol update, everyone wants to be big dick dps and noone wants to tank or heal",
+        "explanation": "This pattern emphasizes time invested over skill as players are incentivized to spend more time in the game.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "",
+        "explanation": "",
+        "indicator": ""
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "repeatedly kill the same enemies over and over by utilizing the same strategy just to gain an experience level and access to new capabilities",
+        "explanation": "This quote directly mentions grinding, implying a repetitive task that is tedious and time-consuming.",
+        "indicator": "definitely"
+      },
+      {
+        "pattern": "Playing by Appointment",
+        "text_snippet": "players may have to play at certain hours of the day so as to capture specific PokÃ©mon (e.g. nocturnal PokÃ©mon that come out at night)",
+        "explanation": "This quote mentions a requirement for players to play at specific times to progress in the game, which aligns with the definition of Playing by Appointment.",
+        "indicator": "definitely"
+      }
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "175836512",
+    "review": "-",
+    "category_llama": "I'm ready to analyze the review. Please provide it. I'll respond with a category label."
+  },
+  {
+    "id": "175864877",
+    "review": "..",
+    "category_llama": "I'm ready to analyze the review. Please provide it.\n\n(Also, please note that I won't be able to analyze an empty review)"
+  },
+  {
+    "id": "176181310",
+    "review": ".........................",
+    "category_llama": "I'm ready to help, but you haven't provided the review text. Please share it with me so I can analyze and assign the correct category label."
+  },
+  {
+    "id": "176228244",
+    "review": "?",
+    "category_llama": "I'm ready to help. Please provide the game review text."
+  },
+  {
+    "id": "176233247",
+    "review": "....",
+    "category_llama": "I'm ready to analyze the review. Please provide it."
+  },
+  {
+    "id": "176248744",
+    "review": "...",
+    "category_llama": "I'm ready to analyze the review. Please provide it."
+  },
+  {
+    "id": "176264816",
+    "review": "-",
+    "category_llama": "I'm ready to analyze the review. However, you haven't provided the actual review text. Please share it, and I'll assign it to a category accordingly."
+  },
+  {
+    "id": "176332847",
+    "review": ".",
+    "category_llama": "I can't see the review text. Please provide it for me to analyze and assign a category."
+  },
+  {
+    "id": "176383917",
+    "review": ".....",
+    "category_llama": "I'm ready to analyze the review. Please provide it."
+  },
+  {
+    "id": "176449495",
+    "review": ".",
+    "category_llama": "I can't see the review you'd like me to categorize. Please provide the review text, and I'll be happy to help you determine the category label."
+  },
+  {
+    "id": "176454165",
+    "review": ".................",
+    "category_llama": "I'm ready to analyze the review. However, you didn't provide the review text. Please paste it, and I'll assign the category label accordingly."
+  },
+  {
+    "id": "176545307",
+    "review": ".",
+    "category_llama": "I'm sorry, but it looks like you didn't provide a review text for me to analyze. Could you please paste the game review? I'll be happy to categorize it for you!"
+  },
+  {
+    "id": "176616729",
+    "review": ".",
+    "category_llama": "I'm sorry but it seems you forgot to provide the review text. Could you please share it? I'll be happy to assist you in categorizing it."
+  },
+  {
+    "id": "177058760",
+    "review": ".",
+    "category_llama": "I can't see the review text. Could you please provide it?"
+  },
+  {
+    "id": "177211336",
+    "review": ".",
+    "category_llama": "I'm sorry but it seems like you didn't provide a review for me to analyze. Please provide the review text and I will assign it to one of the three categories."
+  },
+  {
+    "id": "177353260",
+    "review": ".",
+    "category_llama": "I'm sorry but it seems you forgot to provide the review text. Please go ahead and share it so I can assist you correctly."
+  },
+  {
+    "id": "178153235",
+    "review": "-",
+    "category_llama": "I'm ready to help. However, it seems you forgot to provide the game review text. Please paste the review text, and I'll assign it to a category."
+  },
+  {
+    "id": "180802095",
+    "review": ".......",
+    "category_llama": "I don't see a review provided. Please provide the game review you'd like me to analyze."
+  },
+  {
+    "id": "181395700",
+    "review": ".......",
+    "category_llama": "I'm ready to analyze the review. However, you haven't provided the actual review text. Please paste the review, and I'll assign it to a category accordingly."
+  },
+  {
+    "id": "185585058",
+    "review": "-",
+    "category_llama": "I'm ready to help, but you haven't provided the review yet. Please paste the review, and I'll be happy to assign it to one of the categories."
+  },
+  {
+    "id": "186165080",
+    "review": "-",
+    "category_llama": "I'm ready to help, but it seems like you didn't provide the review text. Please go ahead and share the review, and I'll be happy to assign it to one of the categories."
+  },
+  {
+    "id": "186888937",
+    "review": ".",
+    "category_llama": "I can't read the review. Is the review provided?"
+  },
+  {
+    "id": "187224001",
+    "review": "...",
+    "category_llama": "I'm ready to help, but you didn't provide the review text. Please go ahead and share it, and I'll be happy to assign it to one of the categories."
+  },
+  {
+    "id": "194429553",
+    "review": "-",
+    "category_llama": "I'm ready to help. Please provide the review text. I'll assign it to a category."
+  },
+  {
+    "id": "196181713",
+    "review": ".",
+    "category_llama": "I can't see the review you're referring to. Could you please paste the actual text of the review?"
+  }
+]

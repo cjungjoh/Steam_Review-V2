@@ -1,0 +1,59 @@
+[
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "it wont let you refund.",
+      "explanation": "The review implies that the game's early access model requires players to spend a significant amount of time, potentially leading to unnecessary time commitment and grinding, which can be seen as coercive.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "Edit: 100+ hours later - still junk.",
+      "explanation": "The reviewer mentions that they have spent a large amount of time (over 100 hours) playing the game, but it's clear that they're still not satisfied with their progress.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "None",
+      "explanation": "",
+      "indicator": ""
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "You can not refund this due to consumable items even if you dont get past the tutorial.",
+      "explanation": "The review implies that players are being forced to spend time playing the game in order to progress, as they cannot get a refund due to consumable items, regardless of how far they have progressed.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "daily quests that must be done or you will get owned in pvp",
+      "explanation": "The reviewer is highlighting the repetitive nature of the daily quests, implying that players are forced to spend time grinding to stay competitive."
+    },
+    {
+      "pattern": "Grinding",
+      "text_snippet": "same shit as bdo kinda feels like a mobile game",
+      "explanation": "The reviewer's comment about it feeling like a mobile game suggests that the gameplay is repetitive and grindy, matching this pattern.",
+      "indicator": "definitely"
+    }
+  ],
+  [
+    {
+      "pattern": "Grinding",
+      "text_snippet": "comparing [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.",
+      "explanation": "The reviewer's criticism of the combat mechanics suggests a grinding-like experience where players are forced to endure a tedious system rather than engaging in dynamic gameplay.",
+      "indicator": "definitely"
+    },
+    {
+      "pattern": "Playing By Appointment",
+      "text_snippet": "",
+      "explanation": "",
+      "indicator": ""
+    }
+  ]
+]

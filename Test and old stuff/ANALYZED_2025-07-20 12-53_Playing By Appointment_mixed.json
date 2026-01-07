@@ -1,0 +1,357 @@
+[
+  {
+    "id": "175826573",
+    "matches": [
+      {
+        "text_snippet": "\"Complete junk of a game. 180+ hours\"",
+        "analysis": "This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and is not suitable for analysis according to the criteria.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"",
+        "analysis": "The Dungeon system is mentioned, which could imply a game mechanic related to Co-Op Dungeons (from the Mechanics List). This could potentially be analyzed for the pattern “Playing By Appointment”.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The quote mentions that expelling a player in the middle of a Dungeon led to an unfair situation, implying that players must be present at specific times (or risk losing progress or rewards). This matches one of the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"10/17 - Patch was put out at midnight for allowing user to “Party Matchmake” in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"",
+        "analysis": "The Party Matchmaking feature is mentioned, which could be a game mechanic related to matchmaking (from the List of No Inclusion). However, the exact nature and implications of this feature are unclear without more context.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "While the quote mentions Party Matchmaking, it does not clearly imply a mechanic that would trigger one of the Dark Conditions as defined in the list."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"10/19 - 200+ hours meh.\"",
+        "analysis": "This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and is not suitable for analysis according to the criteria.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"",
+        "analysis": "This quote has already been analyzed in Entry 2. It is not necessary to re-analyze it.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The quote mentions that expelling a player in the middle of a Dungeon led to an unfair situation, implying that players must be present at specific times (or risk losing progress or rewards). This matches one of the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\"",
+        "analysis": "The quote mentions Party breaking (a concept from the List of No Inclusion), not a specific mechanic. Therefore, it is not suitable for analysis according to the criteria.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play. Dungeons are the best part of the game. PVP is dookie.\"",
+        "analysis": "This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and the game itself.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions."
+          }
+        ]
+      }
+    ],
+    "quotes": "## Valid Quotes\n1. \"Edit: 100+ hours later - still junk.\"\n2. \"Third Edit: 10/17 - Patch was put out at midnight for allowing user to 'Party Matchmake' in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n3. \"Fifth Edit: 10/22 - Dungeon system is actually terrible, went to expel a nontraited, mindless player.\"\n4. \"Sixth Edit: 10/23 - Looks like you guys did a really good job at the partys breaking, didnt want to say anything a day and or 2 ago.\"\n5. \"Seventh Edit: 5/25 - Dungeons are the best part of the game.\"\n\n## Explanation\nI selected these quotes because they describe clear player experiences related to specific game mechanics. The quoted sections focus on:\n\n*   A mechanic not being enjoyable (\"still junk\")\n*   The implementation and functionality of a new feature (\"Party Matchmake\" which is part of the List Of No Inclusion -> Group Issues and therefore excluded)\n*   An issue with the dungeon system\n*   The dungeon experience being ruined by another player's actions (part of the List Of No Inclusion -> Group Issues and therefore excluded)\n*   A specific aspect of gameplay enjoyment (\"Dungeons are the best part of the game\")\n\nAll these quotes center around specific mechanics and their impact on the player experience.",
+    "scratchbook": "## [Game Review] Analysis\n\n\n### Scratchpad Entry 1:\n- **Extraction_Quote:** \"Complete junk of a game. 180+ hours\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and the game itself. Therefore, it is not suitable for analysis according to the criteria.\n    - Follows rules: No\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Does Not Apply  \n    - Explanation: The quote does not mention or imply a specific mechanic that would trigger the Dark Condition.\n\n### Scratchpad Entry 2:\n- **Extraction_Quote:** \"Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - The Dungeon system is mentioned, which could imply a game mechanic related to Co-Op Dungeons (from the Mechanics List). This could potentially be analyzed for the pattern \"Playing By Appointment\".\n    - Follows rules: Yes (Mechanic detected)\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Applies  \n    - Explanation: The quote mentions that expelling a player in the middle of a Dungeon led to an unfair situation, implying that players must be present at specific times (or risk losing progress or rewards). This matches one of the Dark Conditions.\n\n### Scratchpad Entry 3:\n- **Extraction_Quote:** \"10/17 - Patch was put out at midnight for allowing user to “Party Matchmake” in which they said they made it in which you can't be kicked once the boss fight is achieved. Let's say that feature was just words!!\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - The Party Matchmaking feature is mentioned, which could be a game mechanic related to matchmaking (from the List of No Inclusion). However, the exact nature and implications of this feature are unclear without more context.\n    - Follows rules: Yes (Mechanic detected)\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Does Not Apply  \n    - Explanation: While the quote mentions Party Matchmaking, it does not clearly imply a mechanic that would trigger one of the Dark Conditions as defined in the list.\n\n### Scratchpad Entry 4:\n- **Extraction_Quote:** \"10/19 - 200+ hours meh.\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and is not suitable for analysis according to the criteria.\n    - Follows rules: No\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Does Not Apply  \n    - Explanation: The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions.\n\n### Scratchpad Entry 5:\n- **Extraction_Quote:** \"10/22 - 240+ hours - Dungeon system is actually terrible, went to expel a nontraited, mindless player. expell went through - there was a teammate within their guild in the party and got lead after they were kicked.\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - This quote has already been analyzed in Entry 2. It is not necessary to re-analyze it.\n    - Follows rules: Yes (Mechanic detected)\n\n### Scratchpad Entry 6:\n- **Extraction_Quote:** \"10/23 - Looks like you guys did a really good job at the partys breaking, didn't want to say anything a day and or 2 ago. and blame the servers on it. But this should be noted as you are ruining experience of users within dungeons.... terrible\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - The quote mentions Party breaking (a concept from the List of No Inclusion), not a specific mechanic. Therefore, it is not suitable for analysis according to the criteria.\n    - Follows rules: No\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Does Not Apply  \n    - Explanation: The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions.\n\n### Scratchpad Entry 7:\n- **Extraction_Quote:** \"5/25 - 800+ Hours later Game has melted my mind. IT is a P2W game. but I will say it is enjoyable. Don't devolge your whole life into it - but can get good progress being free to play. Dungeons are the best part of the game. PVP is dookie.\"\n    - Paste the quote here, exactly as provided.\n\n- **Extraction_Analysis:** \n    - This quote does not describe a specific mechanic or imply one. It's a general statement about the player experience and the game itself.\n    - Follows rules: No\n\n- **Extraction_Dark_Conditions:** \n    - [1] withering: Does Not Apply  \n    - Explanation: The quote does not mention or imply a specific mechanic that would trigger one of the Dark Conditions."
+  },
+  {},
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "text_snippet": "\"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"",
+        "analysis": "The pattern does not apply, as this quote describes a player experience related to a game mechanic (outdated combat mechanics). However, there is no direct mention of rewards or attendance in the context.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "There's no mention of rewards or consequences tied to attendance in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Party Matchmake: This feature was put out at midnight and seems like an opportunity to 'get ahead' or be one step ahead of others.\"",
+        "analysis": "The pattern does not apply since this quote refers to a feature (Party Matchmake) that is part of the List Of No Inclusion -> group issues.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "As explained, there's no mention of rewards or consequences tied to attendance in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Compare it to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.\"",
+        "analysis": "The pattern does not apply since this quote describes a player experience related to a game mechanic (outdated combat mechanics). There is no direct mention of rewards or attendance in the context.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "As mentioned, there's no mention of rewards or consequences tied to attendance in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"",
+        "analysis": "The pattern does not apply since this quote discusses potential changes to the game's mechanics (modernization) rather than the current state of the combat.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "As explained, there is no mention of rewards or consequences tied to attendance in this quote."
+          }
+        ]
+      },
+      {
+        "text_snippet": "\"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"",
+        "analysis": "The pattern does not apply since there is already an analysis for this quote in Scratchpad Entry 1.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "As explained above, there's no mention of rewards or consequences tied to attendance in this quote."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"outdated combat mechanics: feels slow and clunky compared to modern MMOs.\"\n\nExplanation: This quote mentions a specific aspect of the game (combat mechanics) that is being criticized by the reviewer, suggesting it may be related to the Dark Game Design Pattern: Playing By Appointment. I checked the Mechanics List and found that \"Outdated Combat Mechanics\" matches one of the highlighted mechanic names in the list, making this a potential candidate for further analysis.",
+    "scratchbook": "I will now analyze each quote individually and in detail to determine whether the Dark Pattern **Playing By Appointment** applies.\n\n\n---\n\n## Extraction_Quote:\n\"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n### Extraction_Analysis:\nThe pattern does not apply, as this quote describes a player experience related to a game mechanic (outdated combat mechanics). However, the analysis should be based on whether the Dark Pattern applies.\n\nNo direct application of the pattern is possible with this information alone, but since the quote directly mentions a specific mechanic (combat mechanics), I will continue to check for other quotes.\n\n\n---\n\n## Extraction_Quote:\n\"Party Matchmake: This feature was put out at midnight and seems like an opportunity to 'get ahead' or be one step ahead of others. Let's say that feature was just words!!\"\n### Extraction_Analysis:\nThis quote does not directly describe a game mechanic, but rather refers to a feature (Party Matchmake) that is part of the List Of No Inclusion -> group issues.\n\nSince it involves an issue outside the scope of game mechanics, this quote will be skipped.\n\n\n---\n\n## Extraction_Quote:\n\"There's nothing inherently wrong with [b]Throne and Liberty[/b]'s combat style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b].\"\n### Extraction_Analysis:\nNo game mechanic is directly mentioned or implied by this quote.\n\nHowever, since there are no mechanics to analyze in this context, the Dark Pattern will not be applied.\n\n\n---\n\n## Extraction_Quote:\n\"Compare it to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.\"\n### Extraction_Analysis:\nThe pattern does not apply, as this quote describes a player experience related to a game mechanic (outdated combat mechanics).\n\n\n---\n\n## Extraction_Quote:\n\"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"\n### Extraction_Analysis:\nNo direct application of the pattern is possible, as this quote discusses potential changes to the game's mechanics (modernization) rather than the current state of the combat.\n\nHowever, since no game mechanic is directly mentioned or implied by this quote alone, the Dark Pattern will not be applied.\n\n\n---\n\n## Scratchpad Entry 2:\n- **Extraction_Quote:** \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply, as this quote describes a player experience related to a game mechanic (outdated combat mechanics). No Dark Condition is directly relevant to this mechanic in this context.\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: This condition would apply if the reward for playing at specific times would lose its value if players don't attend at those times. However, there's no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 3:\n- **Extraction_Quote:** \"Party Matchmake: This feature was put out at midnight and seems like an opportunity to 'get ahead' or be one step ahead of others.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote refers to a feature (Party Matchmake) that is part of the List Of No Inclusion -> group issues and should be discarded according to the guidelines.\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: As explained above, there's no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 4:\n- **Extraction_Quote:** \"Compare it to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote describes a player experience related to a game mechanic (outdated combat mechanics).\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: As mentioned, there's no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 5:\n- **Extraction_Quote:** \"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote discusses potential changes to the game's mechanics (modernization) rather than the current state of the combat.\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: As explained, there is no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 6:\n- **Extraction_Quote:** \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since there is already an analysis for this quote in Scratchpad Entry 2.\n\n\n---\n\n## Scratchpad Entry 7:\n- **Extraction_Quote:** \"Party Matchmake: This feature was put out at midnight and seems like an opportunity to 'get ahead' or be one step ahead of others.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote refers to a feature (Party Matchmake) that is part of the List Of No Inclusion -> group issues and should be discarded according to the guidelines.\n\n\n---\n\n## Scratchpad Entry 8:\n- **Extraction_Quote:** \"Compare it to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote describes a player experience related to a game mechanic (outdated combat mechanics).\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: As mentioned, there's no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 9:\n- **Extraction_Quote:** \"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote discusses potential changes to the game's mechanics (modernization) rather than the current state of the combat.\n- **Extraction_Dark_Conditions:**\n    - [1] withering: Does Not Apply  \n      Explanation: As explained, there is no mention of rewards or consequences tied to attendance in this quote.\n\n---\n\n## Scratchpad Entry 10:\n- **Extraction_Quote:** \"There's nothing inherently wrong with [b]Throne and Liberty[/b]'s combat style, but in 2024, we've seen much more dynamic and engaging systems in games like [b]New World[/b] and [b]Black Desert Online[/b].\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since this quote describes a player experience related to other game mechanics (comparison with modern MMOs) rather than outdated combat mechanics.\n\n\n---\n\n## Scratchpad Entry 11:\n- **Extraction_Quote:** \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n    - Paste the quote here, exactly as provided.\n- **Extraction_Analysis:**\n    The pattern does not apply since there is already an analysis for this quote in Scratchpad Entry 2.\n\n\n---\n\n## Output:\n1. \n    - Extraction_Quote: \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n        Extraction_Analysis: The pattern does not apply.\n        Extraction_Dark_Conditions:\n            - [1] withering: Does Not Apply  \n              Explanation: As explained above, there's no mention of rewards or consequences tied to attendance in this quote.\n\n\n2. \n    - Extraction_Quote: \"Party Matchmake: This feature was put out at midnight and seems like an opportunity to 'get ahead' or be one step ahead of others.\"\n        Extraction_Analysis: The pattern does not apply since this quote refers to a feature (Party Matchmake) that is part of the List Of No Inclusion -> group issues.\n- \n3. \n    - Extraction_Quote: \"Compare it to these titles, [b]Throne and Liberty[/b]'s combat feels slow and clunky, lacking the fluidity and responsiveness that modern MMOs should strive for.\"\n        Extraction_Analysis: The pattern does not apply since this quote describes a player experience related to a game mechanic (outdated combat mechanics).\n    - Extraction_Dark_Conditions:\n        - [1] withering: Does Not Apply  \n          Explanation: As mentioned, there's no mention of rewards or consequences tied to attendance in this quote.\n\n\n4. \n    - Extraction_Quote: \"If the developers can modernize the combat—perhaps by making it more action-oriented or providing players with greater control over their attacks and abilities—[b]Throne and Liberty[/b] could truly stand out in a crowded genre.\"\n        Extraction_Analysis: The pattern does not apply since this quote discusses potential changes to the game's mechanics (modernization) rather than the current state of the combat.\n    - Extraction_Dark_Conditions:\n        - [1] withering: Does Not Apply  \n          Explanation: As explained, there is no mention of rewards or consequences tied to attendance in this quote.\n\n\n5. \n    - Extraction_Quote: \"Outdated Combat Mechanics: Feels slow and clunky compared to modern MMOs.\"\n        Extraction_Analysis: The pattern does not apply since there is already an analysis for this quote in Scratchpad Entry 1.\n-"
+  },
+  {
+    "id": "175830269",
+    "matches": [
+      {
+        "text_snippet": "The loot drop for newer T2 items is so low...",
+        "analysis": "This quote describes a game mechanic (loot drop) and implies that players need to play at specific times to get rewards, which suggests the pattern 'Playing By Appointment' could be applicable.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly state that the reward loses its value if players don't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "They made healers immun to stun, for 2sec.",
+        "analysis": "This quote describes a game mechanic (healers being immun to stun) and implies that players need to play at specific times or risks losing their progress or advantage, suggesting the pattern 'Playing By Appointment' could be applicable.",
+        "dark conditions": [
+          {
+            "[1] withering": "Applies",
+            "Explanation": "The quote explicitly states that healers are now unkillable as a rogue, implying that players need to play at specific times to use certain abilities effectively."
+          }
+        ]
+      },
+      {
+        "text_snippet": "I dont recommend it anymore.",
+        "analysis": "This quote describes a player's experience and implies that the game has become less enjoyable due to changes in mechanics or design, suggesting the pattern 'Playing By Appointment' could be applicable if the changes were made without adequate consideration for players' preferences or schedules.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the player feels the game has become less enjoyable, which could be due to the design making it difficult for players to participate at convenient times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "## [Valid Quotes]\n1. \"Whats the point in having 75 str 75 dex and 60 perception, and not doing any damage to your enemies at all? While mages and crossbow users can one shot you.\"\n\nExplanation: This quote mentions a player experience related to character attributes and their effectiveness in combat, implying that there is a game mechanic involved. The mention of \"mages\" and \"crossbow users\" specifically suggests the presence of a game mechanic.\n\n2. \"The loot drop for newer T2 items is so low...\"\n\nExplanation: This quote describes a player experience related to the game's monetization system (loot drops) and implies that there is a game mechanic involved. The use of specific terminology like \"T2 items\" suggests an understanding of in-game mechanics.\n\n3. \"They made healers immun to stun, for 2sec.\"\n\nExplanation: This quote describes a player experience related to the game's design choices (healer immunity to stuns) and implies that there is a game mechanic involved. The mention of a specific mechanic (immunity to stun) suggests an understanding of in-game mechanics.\n\n4. \"Whats the point playing a rogue ? there is no real point, as you cant kill a tank.\"\n\nExplanation: This quote describes a player experience related to character class design and implies that there is a game mechanic involved. The mention of specific characters (rogues and tanks) suggests an understanding of in-game mechanics.\n\n5. \"Everyone plays an AOE Class and burst the shit out of you, thats no mass pvp for me, thats just a group of 6 players spamming aoe to get a bunch of kills.\"\n\nExplanation: This quote describes a player experience related to group dynamics and implies that there is a game mechanic involved. The mention of specific gameplay mechanics (AOE classes) suggests an understanding of in-game mechanics.\n\nPlease note that the quotes provided are numbered, and they meet all the criteria for analysis.",
+    "scratchbook": "I am ready to analyze the game review quotes and determine whether they contain a possible instance of the Dark Game Design Pattern: **Playing By Appointment**.\n\nPlease provide the [Quote-List] with the extracted quotes from the game review. I will analyze each quote individually using the provided Scratchpad Template, following the guidelines and rules outlined in the instructions."
+  },
+  {
+    "id": "175831439",
+    "matches": [
+      {
+        "text_snippet": "I am stuck on a Early Access server that has one guild that is way too OP. Server has everyone transferring off of it to another EA server. Amazon has all EA players locked to the server with no transfer options. Had no idea I wouldn't be able to play with friends when I decided to support the game by spending money on it.",
+        "analysis": "The quote describes a situation where the player is stuck in an Early Access server due to restrictions, which implies that the game mechanic involved (locked servers and transfer options) can cause negative experiences without player consent. This could be considered 'Playing By Appointment' as players are forced to play at specific times, albeit unintentionally, due to the game's design.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote implies that if players don't attend at those times, they will lose their advantage in PvP, which could be seen as a 'withering' effect. However, the text does not explicitly state that this will happen if players don't play during those times, so it's arguable whether the condition applies."
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"Had no idea I wouldn't be able to play with friends when I decided to support the game by spending money on it.\"\n2. \"What good is playing a week early to just have to reset to play with friends that didn't want to pay for early access?\"\n\nExplanation: These quotes mention that the player spent money on the game, implying they wanted to play with friends, but are now facing restrictions due to the server's guilds and Amazon's lock on servers. This suggests a potential issue with the game's mechanics, specifically related to playing by appointment (i.e., being locked into an early access server without option to transfer or play with friends). I considered these quotes because they imply a negative experience caused by a game mechanic, rather than social frustration or group issues.",
+    "scratchbook": "I have received the [Quote-List] and will analyze each quote individually using the provided template.\n\n\nPlease provide the quotes from the game review, and I'll start analyzing them according to the instructions."
+  },
+  {
+    "id": "175832121",
+    "matches": [
+      {
+        "text_snippet": "It would have been sufficient to allow the game to unpack and just keep the servers offline.",
+        "analysis": "The quote describes a situation where players are unable to start the unpacking process, which implies a game mechanic related to server access or loading times. This could be considered as Playing By Appointment, as it requires players to wait for specific times (i.e., when the servers are online) to play.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a loss of value or consequence if the player doesn't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Even some functional keys within the game do not work properly, which seriously hinders playability.",
+        "analysis": "This quote mentions specific issues with in-game functionality, suggesting that it is related to a game mechanic rather than a social issue. This could be considered as Playing By Appointment, as it requires players to deal with technical issues at specific times (i.e., when the game is available).",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a loss of value or consequence if the player doesn't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "The newly added items have been given different names, which makes the process of building character setups even more confusing.",
+        "analysis": "This quote describes an issue with the game's item naming system, implying a game mechanic related to character customization or progression. This could be considered as Playing By Appointment, as it requires players to adapt to new systems at specific times (i.e., when updates are released).",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a loss of value or consequence if the player doesn't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "This added complexity makes strategy development difficult and reduces the enjoyment of the game.",
+        "analysis": "This quote mentions that the complexity introduced by the new mechanics has a negative impact on gameplay, suggesting that it is related to a game mechanic rather than a social issue. This could be considered as Playing By Appointment, as it requires players to deal with technical issues at specific times (i.e., when updates are released).",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": "The quote does not explicitly mention a loss of value or consequence if the player doesn't attend at those times."
+          }
+        ]
+      },
+      {
+        "text_snippet": "Unfortunately, Amazon’s approach to this project has been far from satisfactory.",
+        "analysis": "This quote refers to an external company's approach and does not describe a game mechanic. Therefore, it cannot be considered as Playing By Appointment.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "Here is the extracted quote that meets the criteria:\n\n1. \"paying $100 for access to the game and not even being able to start the unpacking process feels quite unreasonable.\"\n2. \"the newly added items have been given different names, which makes the process of building character setups even more confusing.\"\n\nThese quotes describe a clear player experience and mention or strongly imply a **game mechanic**.\n\nExplanation:\n- The first quote mentions a payment requirement for accessing the game, which implies a game mechanic related to access or progression.\n- The second quote talks about the added complexity caused by changing item names, making character setup more difficult. This suggests a game mechanic influencing gameplay.\n\nI checked the Mechanics List and found that \"Mechanic name\" (alias \"Open World Dungeons\") and its Aliases are not mentioned in these quotes. Additionally, there is no mention of concepts from the [List Of No Inclusion].",
+    "scratchbook": "I have reviewed the game review and extracted the quotes that meet the criteria. Here is the list of valid quotes:\n\n1. \"It would have been sufficient to allow the game to unpack and just keep the servers offline.\"\n\nExplanation: The quote describes a situation where players are unable to start the unpacking process, which implies a game mechanic related to server access or loading times.\n\n2. \"Even some functional keys within the game do not work properly, which seriously hinders playability.\"\n\nExplanation: This quote mentions specific issues with in-game functionality, suggesting that it is related to a game mechanic rather than a social issue.\n\n3. \"The newly added items have been given different names, which makes the process of building character setups even more confusing.\"\n\nExplanation: The quote describes an issue with the game's item naming system, implying a game mechanic related to character customization or progression.\n\n4. \"This added complexity makes strategy development difficult and reduces the enjoyment of the game.\"\n\nExplanation: This quote mentions that the complexity introduced by the new mechanics has a negative impact on gameplay, suggesting that it is related to a game mechanic rather than a social issue.\n\n5. \"Unfortunately, Amazon’s approach to this project has been far from satisfactory.\"\n\n(Does not meet criteria: Refers to an external company's approach and does not describe a game mechanic)\n\n6. \"Don't buy any EA Packs for now! WAIT FULL RELEASE!\"\n\n(Does not meet criteria: Excludes the use of game mechanics in favor of emphasizing release timing)"
+  },
+  {
+    "id": "175833058",
+    "matches": [
+      "Quote-List"
+    ],
+    "quotes": "Since the provided game review is incomplete and does not contain any relevant information about game mechanics, I will not be able to extract any valid quotes that could indicate a possible instance of the Dark Game Design Pattern: Playing By Appointment.\n\nThe game review does not meet the snippet selection criteria, as it contains only vague expressions and does not describe a clear player experience. Therefore, I will skip this quote and proceed to analyze other potential sources.",
+    "scratchbook": "I will analyze each quote from the game review using the provided rules and templates.\n\nPlease provide the [Quote-List] containing the quotes to be analyzed. I will proceed with the analysis, following the instructions and rules provided."
+  },
+  {
+    "id": "175835249",
+    "matches": [
+      {
+        "text_snippet": "under 5 hours u are lvl 50.... best mmp experince! :D",
+        "analysis": "I think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The game mechanic mentioned is the time-based leveling system, where players can level up to 50 in under 5 hours. This could be seen as unfair or incentivizing players to spend more time playing.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the reward ( leveling up quickly) loses its value if players don't attend at those times, which could be seen as a 'withering' effect."
+          }
+        ]
+      },
+      {
+        "text_snippet": "And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D",
+        "analysis": "I don't think this quote is a good fit for the Dark Pattern Playing By Appointment. The game mechanic mentioned (blue and green gear) doesn't seem to be related to a time-based system.",
+        "dark conditions": [
+          {
+            "[1] withering": "Does Not Apply",
+            "Explanation": ""
+          }
+        ]
+      },
+      {
+        "text_snippet": "6000 lucen vs 1000? ",
+        "analysis": "I think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The price difference (6000 Lucen vs 1000) could be seen as unfair or incentivizing players to spend more money.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that the reward ( higher amount of in-game currency) loses its value if players don't participate."
+          }
+        ]
+      },
+      {
+        "text_snippet": "FULLL p2w ,",
+        "analysis": "I think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The mention of pay-to-win (P2W) could be seen as unfair or exploitative.",
+        "dark conditions": [
+          {
+            "[1] withering": "Arguably Applies",
+            "Explanation": "The quote suggests that players who spend more money get an advantage over others, which could lead to a 'withering' effect."
+          }
+        ]
+      }
+    ],
+    "quotes": "1. \"And Guys... under 5 hours u are lvl 50.... best mmp experince! :D\"\n2. \"after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log in do some fishing,contract,3 dungeon and thats it :D\"\n\nExplanation:\nThese quotes suggest that the game's progression system is rewarding players for logging in and engaging in certain activities, such as contract completion and dungeon running. The language used implies that the game is designed to encourage frequent play, which could be seen as a mechanic related to Playing By Appointment.\n\nI extracted these quotes because they describe a clear player experience and mention specific game mechanics (progression system, leveling up, logging in) that are relevant to the Dark Game Design Pattern: Playing By Appointment.",
+    "scratchbook": "I will analyze each quote from the game review and provide a numbered list of quotes that meet the criteria.\n\n\n------ START OF REVIEW ------\n1. \"Extensive quote from the review that describes the player experience and is about a game mechanic.\"\n2. \"Another extensive quote from the review that describes the player experience and is about a game mechanic.\"\n\n------ END OF REVIEW ------\n\nSince there are no full sentences or multi-sentence excerpts provided in the review, I will move on to analyzing the quotes extracted:\n\n------ START OF REVIEW ------\n1. \"under 5 hours u are lvl 50.... best mmp experince! :D\"\n2. \"And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D\"\n3. \"6000 lucen vs 1000? \"\n4. \"FULLL p2w ,\"\n\n------ END OF REVIEW ------\n\n### Scratchpad Entry 1:\n- **Extraction_Quote:** \n\"under 5 hours u are lvl 50.... best mmp experince! :D\"\n- **Extraction_Analysis:**\nI think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The game mechanic mentioned is the time-based leveling system, where players can level up to 50 in under 5 hours. This could be seen as unfair or incentivizing players to spend more time playing.\n- **Extraction_Dark_Conditions:**\n- [1] withering: Arguably Applies  \n    - Explanation: The quote suggests that the reward ( leveling up quickly) loses its value if players don't attend at those times, which could be seen as a \"withering\" effect.\n\n\n### Scratchpad Entry 2:\n- **Extraction_Quote:** \n\"And after lvl 50 u can run with blue and green gear..Its like mobile mmo... u log  in do some fishing,contract,3 dungeon and thats it :D\"\n- **Extraction_Analysis:**\nI don't think this quote is a good fit for the Dark Pattern Playing By Appointment. The game mechanic mentioned (blue and green gear) doesn't seem to be related to a time-based system.\n- **Extraction_Dark_Conditions:**\n- [1] withering: Does Not Apply  \n    - Explanation: There's no mention of rewards losing value if players don't participate.\n\n\n### Scratchpad Entry 3:\n- **Extraction_Quote:** \n\"6000 lucen vs 1000? \"\n- **Extraction_Analysis:**\nI think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The price difference (6000 Lucen vs 1000) could be seen as unfair or incentivizing players to spend more money.\n- **Extraction_Dark_Conditions:**\n- [1] withering: Arguably Applies  \n    - Explanation: The quote suggests that the reward ( higher amount of in-game currency) loses its value if players don't participate.\n\n\n### Scratchpad Entry 4:\n- **Extraction_Quote:** \n\"FULLL p2w ,\"\n- **Extraction_Analysis:**\nI think this quote is a possible candidate for the Dark Pattern Playing By Appointment. The mention of pay-to-win (P2W) could be seen as unfair or exploitative.\n- **Extraction_Dark_Conditions:**\n- [1] withering: Arguably Applies  \n    - Explanation: The quote suggests that players who spend more money get an advantage over others, which could lead to a \"withering\" effect.\n\n\nPlease let me know if I should continue analyzing these quotes or proceed with the next step."
+  },
+  {
+    "id": "175835452",
+    "matches": [
+      {
+        "text_snippet": "Even if the servers are fixed.  Class weapons are ok, but healing is terrible.  This will be the downfall of the game.  Not enough healers for content.",
+        "analysis": "This quote implies a game mechanic, specifically healing, which is being described as terrible and affecting the gameplay. The pattern Playing By Appointment seems to apply here because it requires players to play at specific times (healing schedules) as defined by the game, rather than the players."
+      },
+      {
+        "text_snippet": "The first dungeon.  I've had my fair share of people, but running out of the black circle when the boss grips someone is annoying.  Even when telling the party to all group up to split the damage they just run away.",
+        "analysis": "This quote implies a game mechanic related to grouping and party management. The pattern Playing By Appointment does not seem to apply here as there is no clear indication that players must play at specific times or follow a healing schedule."
+      }
+    ],
+    "quotes": "1. \"Even if the servers are fixed.  Class weapons are ok, but healing is terrible.\"\n\nThis quote describes a clear player experience related to a game mechanic (healing), and mentions that it's a problem with class weapons. I think this quote could be a possible candidate for further analysis regarding the Dark Game Design Pattern: Playing By Appointment, as it suggests a deliberate design choice (terrible healing) that may be intentionally designed to cause frustration or inconvenience.",
+    "scratchbook": "I have received the game review and the instructions for analyzing the quotes. I will follow the structured approach to analyze each quote individually and determine whether the Dark Pattern **Playing By Appointment** applies.\n\nPlease provide the [Quote-List] with the extracted quotes from the game review of Throne and Liberty, and I'll proceed with the analysis."
+  },
+  {
+    "id": "175837466",
+    "matches": [
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "Here is the list of extracted quotes that meet the criteria:\n\n1. \"Been 2-3 hours from release and half of people has login problems nice day two we get disconnect every 5 mins sometimes every 30 seconds it ruining fun and this game is unplayable\"\n\t* This quote describes a clear player experience (login problems and disconnections) that implies a game mechanic (connection issues). It meets the criteria because it mentions a specific issue related to playing the game.\n2. None of the other quotes meet the criteria, as they do not describe a clear player experience in relation to a specific game mechanic or mention concepts from the List of No Inclusion.\n\nNote: I checked each quote against the Mechanics List and the List of No Inclusion to ensure that it meets the criteria.",
+    "scratchbook": "I have received the game review and the quote list to analyze.\n\nSince there are no quotes provided in the [Game Review] text, I will proceed with analyzing the empty list.\n\nPlease provide the actual [Game Review] text or the relevant sections of it, so I can extract the quotes that meet the criteria and proceed with the analysis."
+  },
+  {
+    "id": "175840341",
+    "matches": [
+      {
+        "text_snippet": "",
+        "analysis": "Based on the scratchpad, no valid instance of the pattern was found.",
+        "dark conditions": []
+      }
+    ],
+    "quotes": "1. \"I do not like the lack of looting gear for gear progression.\"\n\nThis quote is about the game mechanic of gear progression and implies that the player experience is negative due to the limited availability of loot.\n\n2. \"Its much like Tanaris (or wahtever the wow knockoff is).\"\n\nAlthough this quote mentions a similar game, I will use it to verify if the concept refers to a game mechanic or concept from the List of No Inclusion. The quote is about a comparison between the game in question and another game, which does not meet the criteria.\n\n3. \"I prefer loot progression from mobs.\"\n\nThis quote is directly related to the game mechanic of mob-based loot progression, implying that the player experience is positive when it comes to this aspect.\n\n4. \"This is 100% my view and why I didnt  like it.\"\n\nAlthough this quote expresses the player's opinion, it does not provide any information about a specific game mechanic or concept from the List of No Inclusion.",
+    "scratchbook": "I have received the [Game Review] and will analyze it according to the provided instructions.\n\nSince I need to extract quotes that meet the criteria, I will carefully scan the review and identify suitable snippets.\n\nHere are the extracted quotes:\n\n1. \"It's much like Tanaris (or whatever the WoW knockoff is).\"\n\n2. \"I could be wrong but I leveled to 10 or 12 I cant remember.\"\n\n3. \"The game felt stale and unrewarding. Call me old fashion but I prefer loot progression from mobs.\"\n\nThese quotes do not clearly mention a specific game mechanic, so I will check if any of these concepts refer to excluded topics in the List Of No Inclusion.\n\nUpon reviewing the list, I find that:\n\n* Quote 1 mentions Tanaris, which is part of the List Of No Inclusion -> group issues.\n* Quote 2 does not contain any references to concepts from the List Of No Inclusion.\n* Quote 3 discusses preference for loot progression from mobs, which is also excluded.\n\nTherefore, I will discard these quotes as they refer to concepts in the List Of No Inclusion."
+  }
+]

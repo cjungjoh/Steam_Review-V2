@@ -1,0 +1,595 @@
+[
+  {
+    "id": "176390322",
+    "matches": [
+      {
+        "quote": "WHY ARE YOU MAKING IT SO LOOT IS DPS BASED. HEALERS/TANKS CAN NEVER GET ANY LOOT BECAUSE THEY CAN'T OUT DPS THE DPS CLASSES!!!",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: time extension ([1] time extension) and exploit competitive nature ([2] exploit competitive), as it implies that the game's system is intentionally designed to favor DPS classes over other classes, leading players to waste time trying to catch up.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "WHY DO I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT (only an uncommon rarity cooking ingredient, btw) TO LVL COOKING, ARE YOU OUT OF YOUR MINDS?!",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: time extension ([1] time extension), as it implies that the game's system is intentionally designed to require excessive repetition and time investment to acquire a specific item (in this case, cooking ingredients).",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "176160281",
+    "matches": [
+      {
+        "quote": "The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.",
+        "analysis": "The quote clearly mentions a mechanic (mechanics) of [Mechanic List] Crafting is terribly boring and tedious. This part fits [Pattern Explanation] as it implies Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You will be trying to farm for DAYS (you read that right) just to get the ingredients you need for a single crappy item.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List] Crafting is terribly boring and tedious. This part fits [Pattern Explanation] as it implies Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "PvP is no better. The mechanics of this game are not satisfying and the disparity between players is off-putting.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List] PvP is mentioned as one of the game's features which implies Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "With the farming process taking so long, players may begin to feel obligated to resort to bots to remain competitive, which in turn provides a much greater market for third-party sellers and just ruins the whole purpose of playing the game.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List] Crafting is terribly boring and tedious. This part fits [Pattern Explanation] as it implies Grinding.",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "177975908",
+    "matches": []
+  },
+  {
+    "id": "176077375",
+    "matches": [
+      {
+        "quote": "The Auction House is blocked unless you spend real money to buy a currency used for AH purchases (Lucent) or if you get a good piece of gear/materials/traits you can list it on the market at no cost and get your Lucent that way.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List], specifically \"Auction House\" with associated mechanics. The main part of the quote describes how players must spend money or find ways to acquire Lucent, implying that grinding is involved.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "In my experience I've grinded items, ripped traits out and listed the extracts on the AH in the early access alone and got around 1200 Lucent (something like 30$ worth) so F2P is 100% viable.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List], specifically \"grinding\" of items. The main part of the quote describes how grinding items results in acquiring Lucent, implying that grinding is an integral part of the game's progression.",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "175986620",
+    "matches": []
+  },
+  {
+    "id": "184977526",
+    "matches": [
+      {
+        "quote": "a very unwelcoming and openly toxic community, if you haven't been playing since the start like most of us then there is absolutely zero reason to even try now as you will be kicked from almost every random group and never be able to join a top guild",
+        "analysis": "The quote mentions a mechanic that could be considered Grinding or repetitive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "in game market requires you to use lucent (paid currency) to use, this sounds awesome at first when you consider you can simply play the game to earn lucent but with continuous bad design choices and rampant botting, the market has been fucked to unrecoverable levels",
+        "analysis": "The quote mentions a mechanic that could be considered Grinding or repetitive.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "time gated content because you need 'tokens' to do anything, but soon you realize all of the content that you're spending these tokens for give worthless rewards anyways due to the market crash and only exists to keep you enslaved with its daily/weekly system.",
+        "analysis": "The quote clearly mentions a mechanic that could be considered Grinding or repetitive.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "it all starts to get super tedious because you're getting so little reward for your time spent, but once your tokens start overcapping now you feel behind because you're playing inefficiently",
+        "analysis": "The quote mentions a mechanic that could be considered Grinding or repetitive.",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "187349195",
+    "matches": [
+      {
+        "quote": "The amount of FOMO is insane. The amount of chores. You need to do your 10 contracts a day, your three one star dungeons, your two two star dungeons, go to world bosses, do the bi hourly events, do night time pvp, do your weekly pvp arena wins, burn your abyssal tokens, do your rune dungeons, etc etc the same content for weeks and weeks and you feel like you Have to.",
+        "analysis": "The quote mentions multiple repetitive tasks (10 contracts a day, 3 one star dungeons, 2 two star dungeons, world bosses, bi hourly events) that are part of the game mechanics. These tasks seem to be mandatory to progress or achieve certain goals, implying time extension and exploiting competitive nature.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The game incentivises you to do it so bad by making the cash shop currency the auction house/trading currency. You need to keep doing these little things to save yourself hundreds of dollars later, earn some money now for the future, while giving you stuff to whittle away at it like a battle pass and cosmetics, to keep the feeling like you have to keep grinding.",
+        "analysis": "The quote explicitly mentions time extension (need to do repetitive tasks to \"save yourself hundreds of dollars later\") and exploiting competitive nature (feeling pressure to grind due to the cash shop currency incentivizing progress).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You feel like you’re saving money which is a super predatory feeling to use to keep player engagement.",
+        "analysis": "This quote implies that the game's design exploits players' desire to save money, creating a sense of obligation to continue playing and grinding.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "177118535",
+    "matches": []
+  },
+  {
+    "id": "175976574",
+    "matches": []
+  },
+  {
+    "id": "176073206",
+    "matches": [
+      {
+        "quote": "you can get the best gear with real money. you can enhance your abilities with money.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List], specifically [1] time extension and [2] exploit competitive nature, as it implies that players need to spend more time or resources to acquire better gear or abilities.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "attaining the highest mount speeds requires money.",
+        "analysis": "This quote also clearly mentions a mechanic from [Mechanic List], specifically [1] time extension and [2] exploit competitive nature, as it implies that players need to spend more time or resources to acquire better gear.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "the only remaining players are the whales who you will not catch up to.",
+        "analysis": "This quote does not clearly mention a mechanic from [Mechanic List] and is related to a topic outside of [List Of No Inclusion]. However, it implies that grinding can lead to an unfair advantage for some players (whales) over others.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "179238636",
+    "matches": []
+  },
+  {
+    "id": "177656884",
+    "matches": [
+      {
+        "quote": "That's basically the heart of the gameplay loop, with some PvP sprinkled on top (which is largely optional).",
+        "analysis": "The quote mentions a repetitive task (\"doing repetitive tasks in order to get lucky at obtaining a piece of gear\") that is likely Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You can unlock two additional traits by fusing an exact copy of the item with different traits; combining them into a singular piece that can have up to 3 traits in total.",
+        "analysis": "The quote clearly mentions a mechanic (fusing items) from [Mechanic List].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The game offer venues to eventually catch up in the long run. Which loops back to the heart of the gameplay loop: gearing up and getting lucky with the drops.",
+        "analysis": "The quote implies Grinding as part of the gameplay loop, focusing on repetitive tasks for rewards.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "I strongly do not recommend this game if you find yourself struggling with impulse control and making emotional purchases. It's easy to want to spend money if someone fully geared and traited just killed you in a couple of hits.",
+        "analysis": "The quote mentions an issue related to spending real-life currency (lucent) on in-game items, potentially indicating Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You can sell traits and equipment of your own if you happen to find something that's coveted by other players. If you spend time playing the game, or if you get lucky with a rarer drop, you can potentially fund yourself in a relatively straightforward manner.",
+        "analysis": "The quote implies Grinding as part of the gameplay loop, focusing on repetitive tasks for rewards.",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "182745214",
+    "matches": []
+  },
+  {
+    "id": "176461940",
+    "matches": []
+  },
+  {
+    "id": "176225067",
+    "matches": []
+  },
+  {
+    "id": "176057486",
+    "matches": []
+  },
+  {
+    "id": "176305792",
+    "matches": [
+      {
+        "quote": "The biggest issue with the game is the leveling system.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Leveling System",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Itemization is boring. You'll never find that one cool weapon or helmet from defeating a boss or doing a quest due to the nature of the game's design philosophy.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Itemization",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Skills and items are upgraded with increments of evermore rare or expensive materials.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Skill/Item Upgrades",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The leveling system. Skills and items are upgraded with increments of evermore rare or expensive materials.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List]: Leveling System",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "176948130",
+    "matches": []
+  },
+  {
+    "id": "188838960",
+    "matches": []
+  },
+  {
+    "id": "176196818",
+    "matches": []
+  },
+  {
+    "id": "176920000",
+    "matches": [
+      {
+        "quote": "The PVP events are Zerg fests but can be very fun even for PVE players seeing you don't drop loot or take durability damage.",
+        "analysis": "This quote mentions a competitive nature, which aligns with [Dark Conditions] [2] exploit competitive.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "176580079",
+    "matches": [
+      {
+        "quote": "The grind—whether it’s leveling up your character or upgrading your skills and items.",
+        "analysis": "The quote directly mentions a mechanic of [Mechanic List], specifically Grinding, as it describes the core gameplay and leveling system.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Want to change your skills or switch weapons? You either need to pay real money or spend dozens of hours grinding just to alter a single skill.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List], specifically Grinding, as it describes the repetition and time-consuming nature of upgrading skills. Additionally, Dark Conditions [2] exploit competitive nature apply as the game incentivizes players to grind for rewards.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The game uses a player damage-based drop system, meaning healers often get little to no gear drops.",
+        "analysis": "The quote describes an issue with class restrictions but also mentions Grinding as a repeated task.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "176513878",
+    "matches": []
+  },
+  {
+    "id": "177443407",
+    "matches": []
+  },
+  {
+    "id": "190071844",
+    "matches": [
+      {
+        "quote": "Lockouts — which limit how much content you can enjoy each day or week — are one of the most glaring issues.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List] (Lockout) and it seems to fit [Pattern Explanation] as Grinding, as lockouts are repetitive tasks that players must complete.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "it becomes clear that the game is more interested in your wallet than your time.",
+        "analysis": "The quote implies that the game mechanics are designed to exploit competitive nature ([Dark Conditions] [2] Exploit Competetive), as it emphasizes the financial aspect over player satisfaction.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "the game constantly pushes players into a cycle of either paying to skip tedious elements or being locked out of progress.",
+        "analysis": "The quote clearly mentions a mechanic of [Mechanic List] (Lockout) and it seems to fit [Pattern Explanation] as Grinding, as the lockouts are repetitive tasks that players must complete.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Instead of designing engaging content that rewards skill, strategy, and time invested, the game constantly pushes players into a cycle...",
+        "analysis": "The quote implies that the game mechanics are designed to push players towards spending money rather than actual gameplay ([Dark Conditions] [1] Time Extension).",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "176159442",
+    "matches": []
+  },
+  {
+    "id": "175832114",
+    "matches": [
+      {
+        "quote": "that said... 10 minutes after servers opening. Logged on, created a character. Played for 2 hours straight and enjoyed every minute of it.",
+        "analysis": "The main part of this quote fits [Pattern Explanation] as it talks about playing the game for an extended period.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "176179863",
+    "matches": [
+      {
+        "quote": "The shills can just cope until the game dies.",
+        "analysis": "This quote mentions a competitive nature (\"shills\") implying that players who don't comply will be left behind or \"die\" in comparison, which suggests [2] exploit competetive applies. The context also implies the presence of grinding due to the negative experience and lack of progression.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Give me my 100% and let me GTFO.",
+        "analysis": "This quote clearly mentions a desire for a sense of progress or accomplishment, which could be interpreted as Grinding. However, the tone is more about frustration with monetization than with grinding itself.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Mash F to skip, just as we broke the G key last year.",
+        "analysis": "This quote implies a repetitive and tedious task (\"Mash F to skip\") which could be related to Grinding. The fact that it's compared to breaking a key suggests a sense of frustration with repetition.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "177456117",
+    "matches": []
+  },
+  {
+    "id": "176292343",
+    "matches": []
+  },
+  {
+    "id": "176530180",
+    "matches": []
+  },
+  {
+    "id": "176514692",
+    "matches": []
+  },
+  {
+    "id": "187899134",
+    "matches": []
+  },
+  {
+    "id": "176329899",
+    "matches": []
+  },
+  {
+    "id": "179812188",
+    "matches": [
+      {
+        "quote": "You‘ll need a second life for grinding",
+        "analysis": "This quote directly mentions the mechanic [Grind] with a clear indication that it's repetitive and time-consuming (Grinding).",
+        "conclusion": "Present"
+      },
+      {
+        "quote": "Only if u care about leaderboards/ranks/achievements",
+        "analysis": "This quote implies that Grinding is necessary to progress, but it's not entirely clear if it's an inherent mechanic or just a consequence of playing the game.",
+        "conclusion": "Arguably Present"
+      }
+    ]
+  },
+  {
+    "id": "179253376",
+    "matches": [
+      {
+        "quote": "Pay to win and already ahead players join the top 3 guilds.",
+        "analysis": "This quote mentions a mechanic that could fit [Mechanic List], specifically grinding. However, it's not clear if time extension or exploiting competitive nature apply. Conclusion: present",
+        "conclusion": "present"
+      },
+      {
+        "quote": "They then do not allow any player outside of the top 3 guilds to obtain the chance for the best drop gear in the game...",
+        "analysis": "This quote implies that players who are not part of the top guilds have limited opportunities to acquire valuable gear, which could be seen as a form of grinding. However, it's not clear if time extension or exploiting competitive nature apply. Conclusion: present",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You cannot get a drop without doing enough damage to the boss...",
+        "analysis": "This quote implies that players must put in significant effort to obtain rewards, which is characteristic of grinding. It also implies time extension, as players are forced to spend more time playing to achieve their goals. [Dark Conditions] apply. Conclusion: present",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "176068948",
+    "matches": []
+  },
+  {
+    "id": "176786992",
+    "matches": [
+      {
+        "quote": "I hit 50, ran through the tower, healed some 50 dungeons",
+        "analysis": "This quote mentions \"healed some 50 dungeons\", which is another example of Grinding as it involves repetitive tasks (dungeons) to achieve a goal (leveling up). Conclusion: present",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "177552389",
+    "matches": []
+  },
+  {
+    "id": "189663194",
+    "matches": [
+      {
+        "quote": "The game was good when you first started exploring the world. But after that, it started feeling like a second full-time job.",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes repetitive and tedious tasks (exploring the world) that feel like a chore.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "You do an event for five minutes, then wait 15 minutes for the next one—just AFK.",
+        "analysis": "This quote mentions a mechanic of [Mechanic List]: Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes waiting and repetition (doing events and waiting for the next one).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Then comes the bosses; you have to wait 35 minutes for them.",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes waiting and repetition (waiting for bosses).",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Nothing to do in between, just waiting and waiting.",
+        "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Grinding. The main part of the quote fits [Pattern Explanation] as it emphasizes repetitive waiting.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "After bosses, guess what? Another event. And guess what? YOU HAVE TO WAIT AGAIN.",
+        "analysis": "This quote implies that there is a time extension (waiting between events) and exploiting competitive nature ([Dark Conditions 1] applies). The main part of the quote fits [Pattern Explanation] as it emphasizes repetition and waiting.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "175982635",
+    "matches": []
+  },
+  {
+    "id": "176066364",
+    "matches": [
+      {
+        "quote": "Leveling pace seems very quick and progression tends to outpace faster than you can mentally keep up.",
+        "analysis": "This quote implies that the game's design encourages rapid leveling and progression, which could be seen as Grinding.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Side quests are a breeze and generally you find yourself cruising through each location without an afterthought.",
+        "analysis": "Similar to the previous quote, this one also implies that side activities become repetitive and easy to complete.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Knowing full and well this is previously a Korean MMO, it has every staple of Korean MMO's - and more. It layers on tons of collectibles, achievements, dailies, contracts, and so many different systems...",
+        "analysis": "This quote mentions various systems that the game has, which could be considered as mechanics.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "This game is truly an OCD players worst nightmare, as there are too many different mission generators to count, all arbitrary fillers without any connection to the heart of the game...",
+        "analysis": "This quote implies that the game's design encourages repetitive and arbitrary activities, which could be seen as Grinding.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "192451336",
+    "matches": [
+      {
+        "quote": "nearly 1500 hours, I gave this game so many chances to be better but the devs are all about money.",
+        "analysis": "The quote mentions that the devs prioritize making money over improving the game, which aligns with the Pattern Explanation of Grinding being a mechanic that emphasizes time invested over player skill.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The only big fixes/updates they do are only when their in-game market is at risk",
+        "analysis": "This quote implies that the devs only make changes to the game when it affects their financial interests, which could be seen as a form of exploiting competitive nature.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "the vast majority of the player base cheat in some way and will explode if you say anything about it",
+        "analysis": "This quote implies that players are motivated to cheat due to the competitive nature of the game, aligning with the Pattern Explanation of Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Many of the bigger guilds are taking loot from players that don't know any better and gearing up friends or selling the gear to whales that don't know any better.",
+        "analysis": "This quote describes a scenario where players are incentivized to cheat or exploit others to gain an advantage, aligning with the Pattern Explanation of Grinding.",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Play this game at your own risk, dont play to be on top because you will be taken advantage of.",
+        "analysis": "This quote implies that the competitive nature of the game can lead to exploitation and unfair advantages, aligning with the Pattern Explanation of Grinding.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "175964453",
+    "matches": [
+      {
+        "quote": "Hunting for loot, doing quests, PVP (and let me tell you, I am NOT a PVP player generally, but it's a core mechanic if you want to get the most out of this game so I'm willing to learn for this game)",
+        "analysis": "This quote clearly mentions mechanics of [Mechanic List] which are \"Hunting for loot\" and \"PVP\". The main part of the quote fits [Pattern Explanation] as it emphasizes the repetitive tasks of hunting for loot and doing quests.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "175835624",
+    "matches": []
+  },
+  {
+    "id": "176252770",
+    "matches": []
+  },
+  {
+    "id": "191872243",
+    "matches": [
+      {
+        "quote": "the game world has no life outside of players",
+        "analysis": "This quote suggests that the game's design focuses on player interaction, implying a lack of organic growth or development in the game world. This could be related to Grinding as it emphasizes the repetitive and possibly tedious nature of gameplay.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "600 hours in, the balance is still as horrendous as during release",
+        "analysis": "The quote highlights the persistence of balance issues even after a significant amount of playtime. This suggests that the game's design may be encouraging players to invest time and effort into the game despite its flaws.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "evasion builds just dominate small scale pvp and are still good in large scale",
+        "analysis": "The quote implies that certain build strategies have become overpowered, potentially due to Grinding mechanics that encourage players to repeatedly try different builds until they find one that is effective.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "the game is still heavily time gated (even the open world pvp zone, no fun allowed)",
+        "analysis": "The quote suggests that the game's design emphasizes time commitment, potentially through Grinding mechanics that encourage players to spend large amounts of time playing the game.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "drops from bosses are as horrendously rare as ever",
+        "analysis": "The quote highlights the difficulty in acquiring certain items, possibly due to Grinding mechanics that require repeated attempts before success is achieved.",
+        "conclusion": "arguably present"
+      }
+    ]
+  },
+  {
+    "id": "185933005",
+    "matches": [
+      {
+        "quote": "At first, the grind is kind of fun, but it doesn’t take long to realize how repetitive and overwhelming it gets.",
+        "analysis": "This quote mentions that grinding starts out as enjoyable, but quickly becomes repetitive and overwhelming, which fits [Pattern Explanation].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Every update just adds more stuff to your daily list, and unless you have no life, there’s no way to keep up.",
+        "analysis": "This quote implies that the game mechanics (daily list) are designed to make players feel overwhelmed and unable to keep up, which fits [Pattern Explanation].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The new rune grind is especially ridiculous, and contracts are so boring and repetitive.",
+        "analysis": "This quote explicitly mentions that the new rune grind is tedious and repetitive, which matches [Mechanic List] and [Pattern Explanation].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "Even if you’re in a top guild, the time commitment is insane. It’s like having a second job with no real payoff, just the same content over and over and over again.",
+        "analysis": "This quote describes a situation where the game mechanics (time commitment) lead to a sense of drudgery and repetition, which fits [Pattern Explanation].",
+        "conclusion": "present"
+      },
+      {
+        "quote": "The rest? New zones to, you guessed it, farm again, but this time there's a catch - even the new content gives you old gear lol",
+        "analysis": "This quote mentions that the game mechanics (new zones) lead to more repetitive farming, which fits [Pattern Explanation].",
+        "conclusion": "present"
+      }
+    ]
+  },
+  {
+    "id": "178699830",
+    "matches": []
+  },
+  {
+    "id": "194233301",
+    "matches": [
+      {
+        "quote": "The game awards behavior like this, and will not take measures to prevent unfair play.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List] - Time Extension. The game's design seems to encourage players to tolerate bad behavior in order to benefit themselves or their guilds.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Exploiting seems to be fine, you aren't punished for it.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List] - Exploit Competetive. The game's design seems to allow players to exploit the system without consequences, which encourages more exploiting behavior.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "For whatever reason this game has cultivated a pretty soft group of players, and they end up abusing exploits etc to further themselves and wonder why they are unhappy with how the game is going.",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List] - Exploit Competetive. The game's design seems to encourage players to exploit the system in order to gain advantages.",
+        "conclusion": "arguably present"
+      },
+      {
+        "quote": "Free farmable drops working towards high tier powerful costly items are constantly nerfed, to artificially drive up the prices of said extremely valuable sought after items (archboss weapons)",
+        "analysis": "This quote clearly mentions a mechanic from [Mechanic List] - Time Extension. The game's design seems to encourage players to spend more time farming for rare items by constantly nerfing them and making them harder to obtain.",
+        "conclusion": "arguably present"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "175826499",
+    "matches": []
+  },
+  {
+    "id": "175826609",
+    "matches": []
+  },
+  {
+    "id": "175826610",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "daily quests that must be done or you will get owned in pvp",
+        "explanation": "The game requires repetitive and tedious daily quests to make progress, which is a characteristic of the Grinding dark pattern"
+      }
+    ]
+  },
+  {
+    "id": "175827076",
+    "matches": [
+      {
+        "pattern": "Grinding",
+        "text_snippet": "",
+        "explanation": ""
+      }
+    ]
+  }
+]

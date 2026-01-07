@@ -1,0 +1,14 @@
+Korrekt identifizierte Quotes von der LLM: 6
+Anzahl aller manuell gefundenen Quotes: 23
+Anzahl aller gefundenen quotes der LLM: 54
+Korrekte "conclusions" der LLM: 1
+Falsche "conclusions" der LLM: 5
+Anteil von der LLM korrekt identifizierten Quotes (ohne Conclusion, nur Quotes allein): 26.09 %
+Anteil von der LLM  gefundenen Quotes mit korrekter "Conclusion" auf alle manuell gefundenen Quotes: 4.35 %
+Anteil von der LLM korrekt analysierten Quotes auf alle richtig identifizierten: 16.67 %
+
+analysed LLM file: ANALYZED_2025-08-03 18-04_Playing By Appointment_measurement_reviews.json_COPY.json
+analysed manual file: measurement_reviews.ods_Tabelle2_2025-08-03 19-08.json
+
+Quotes:
+[['The game started as a fun game with nice visuals, but progressively made more and more time consuming and p2w.', 'but progressively made more and more time consuming and p2w.'], ['I wanted to farm contracts but that got boring quick.', ' I wanted to farm contracts but that got boring quick.'], ["The current event Fortune's Calling is the most brazen ballsy pay-to-win cash grab that I've ever seen or heard of from a video game.", "The current event Fortune's Calling is the most brazen ballsy pay-to-win cash grab that I've ever seen or heard of"], ['Log in, do the peace boss, do 3 coop dungs, spend 1hr in open dung, do boss, log out.', 'Log in, do the peace boss, do 3 coop dungs, spend 1hr in open dung, do boss, log out. and like that every single day.'], ['Conflict bosses and were fun a large scale pvp event that you participate in up to 4-5 times a day then they changed it now theres fewer world boss spawns and even less incentive to do pvp bosses', 'Conflict bosses and were fun a large scale pvp event that you participate in up to 4-5 times a day then they changed it now theres fewer world boss spawns and even less incentive to do pvp bosses.'], ['Open-World Conflict Field Bosses are currently the ONLY source of guaranteed Daily Zerg vs Zerg gameplay in the game', 'Open-World Conflict Field Bosses are currently the ONLY source of guaranteed Daily Zerg vs Zerg gameplay in the game']]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "176390322",
+    "quote": "WHY DO I HAVE TO KILL OVER 500 CRABS FOR ONLY 1 SALT (only an uncommon rarity cooking ingredient, btw) TO LVL COOKING, ARE YOU OUT OF YOUR MINDS?!",
+    "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Resistance Contracts, specifically the part about repetitive tasks that waste player time.",
+    "conclusion": "present",
+    "m_analysis": "Unnecessary high amount of enemies needed to be defeated to get the desired item (salt) which unnecessarily extends the games duration. Since it’s about a cooking ingredient, which is not needed to compete, no competetive exploitation. [1] time extension: applies, [2] exploit competitive: not",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176160281",
+    "quote": "The mechanics are shallow, the taxes are high, and returns are diminishing, making progression unbearably slow.",
+    "analysis": "The quote mentions a game mechanic (progression) that is repetitive and time-consuming, which fits [Pattern Explanation].",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanics as „shallow“ and mentions the progression is „unbearably slow“. This implies that the reviewer experiences the game mechanics as tedious, repetitive and a waste of time. [1] time extension: applies, [2] exploit competetive: no ",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "175986620",
+    "quote": "i hate the drip feeder system. You want to run a dungeon, try to get some loot? to bad you cant, you can only get a chance at loot 3 times a day.",
+    "analysis": "The review mentions a \"drip feeder system\" which is likely referring to a mechanic where players have limited opportunities to receive rewards (loot). This fits the Pattern Explanation of Grinding as it involves repetitive and potentially frustrating gameplay.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanic „Co-Op Dungeons“ and its limited chances to get loot per day, which is a waste of time. [1] time extension: yes, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "175986620",
+    "quote": "... maybe do some contracts or a open world dungeon, limited amount per day.",
+    "analysis": "The review mentions \"contracts\" which is likely referring to Resistance Contracts from the Mechanic List. The phrase implies that players are restricted by time limits, further supporting the idea of Grinding as it involves repetitive and potentially frustrating gameplay.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes the mechanic „Resistance Contracts“ (or any other contract) and its limited chances to get loot per day, which is a waste of time. [1] time extension: yes, [2] exploit competetive: no",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Gotta log in daily so I can buy my daily amount of rye, eggs, honey, items from the contract coin shop.",
+    "analysis": "This quote mentions a mechanic (daily login requirement) that encourages repetitive behavior. The quote implies that players must complete this task every day to progress, which is characteristic of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The player explains some tedious, daily tasks. One of them is the contract coin merchant where you can buy important items with contract coins from resistance contracts (daily), and some of them are limited to a certain amount and reset daily. This is an unnecessary playtime extender and some of these items are needed for progression.  [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Wanna do a world boss... too bad that's on a timer. Also the next one coming up is PvP and not safe so have fun getting ganked just trying to defeat a boss.",
+    "analysis": "This quote mentions a mechanic (timer-based world bosses) that creates pressure for players to repeat the task. The mention of PvP adds a competitive element, which can be seen as Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions World Bosses and that its not fun if there is PvP enabled. World Bosses are arguably aligned with Grinding, since the loot (mandatory for progression) is randomly dropped. But the task itself is considered quite fun, but repetetive. The main problem for the reviewer is the boss schedule and PvP, so its arguably about grinding. [1] time extension: applies, [2] exploit competitive: arguably applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Wanna do a dungeon? Too bad, better make sure you have dimensional tokens to spin for loot or else it's a complete waste of time.",
+    "analysis": "This quote highlights a mechanic (token-based loot system) that creates an economy around resource gathering. Players must repeatedly gather resources to progress, which is characteristic of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions Co-Op Dungeons, which have a limited chance for loot through „dimenstional tokens“. The task itself is repetetive but quite fun. The loot dropped is mandatory for PvP and progression. But the reviewers main problem seems to be the timegating. So its arguably about grinding. [1] time extension: arguably applies, [2] exploit competitive: applies",
+    "m_conclusion": "arguably present"
+  },
+  {
+    "id": "177118535",
+    "quote": "Also better do contracts because you haven't for the past couple days and they are stacking up. Don't want to cap out and have it be a waste of another daily timer.",
+    "analysis": "This quote implies that players must repeat certain tasks (contracts) to avoid penalties, which is indicative of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions „contracts“, which refer to a couple of daily and weekly tasks, which are tedious and repetetive. Also the rewards are mandatory for progression and to dstay competetive. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177118535",
+    "quote": "BTW been doing all that? Better check you're open world dungeon contract tokens cuz those have been building up, better go run that and spend them before they cap out and are wasted.",
+    "analysis": "This quote reinforces the idea that players must constantly repeat tasks (contracts) to progress, creating an atmosphere of Grinding.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes „Abyssal Contract Tokens“, which are earned through various dailies and weeklies (grinding tasks) and give the chance for loot drops in Abyss-Dungeons. The random chance is an unnecessary time extension. Those are mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176305792",
+    "quote": "The game is about the grind.",
+    "analysis": "The quote directly mentions Grinding, and it's clear that the author's opinion on Grinding is negative. Grinding is associated with repetitive and time-consuming tasks without a sense of progression or reward. In this context, Grinding seems to refer to the game's design philosophy, where players are encouraged to spend countless hours grinding for resources, equipment, and progress.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions „the grind“ as the key concept of the game. Since there is not more context, Grinding only arguably applies since it was directly mentioned but without context.",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "188838960",
+    "quote": "All you do is grind the same 5 dungeons forever, and do the same daily quests, that's it.",
+    "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Grinding. The main part of the quote fits [Pattern Explanation] as it implies repetitive tasks that are necessary for progress in the game.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions directly „grinding“ and gives examples by describing in their own words the tediousness and repetetiveness of those. „dungeons“ highly implies Co-Op Dungeons wich are arguably time extensive because of the random loot drop chance, but the reviewer doesnt seem to have fun doing this task. Also the loot is mandatory for progression and staying competetive in PvP. Daily quests are needlessly time extensive and also relevant for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "177456117",
+    "quote": "co-op dungeons world bosses and events unfortunately i don't feel like i do enough progress and i'm stuck trying to get a drop with no alternatives other than keep trying.",
+    "analysis": "This quote explicitly mentions Grinding, as it describes the repetitive task of trying to obtain a certain item (a \"drop\") without any clear alternative.",
+    "conclusion": "arguably present",
+    "m_analysis": "The reviewer describes their favorite mechanics of the endgame, but also criticises them. „Co-op Dungeons“ and „World bosses“ are both related to grinding since teh random loot drop chance and loot being mandatory for progression. The reviewer also describes frustration because of the random drops. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "176786992",
+    "quote": "I hit 50, ran through the tower, healed some 50 dungeons, farmed abyss dungeons/contracts a bit..joined a guild early on...",
+    "analysis": "This quote clearly mentions a mechanic of [Mechanic List]: Abyss Dungeons and Contracts. The main part of the quote implies that the player is engaged in repetitive tasks to progress in the game.",
+    "conclusion": "present",
+    "m_analysis": "The reviewer starts the revierw with neutrally explaining what content they did. Many mechanics that are related to grinding are mentioned. Weekly Taedal’s Tower, Co-Op Dungeons they healed, Abyss dungeons and weekly Abyssal Contracts. All those are to some extend repetetive and tedious tasks. All loot is mandatory for progression. Many of those mechanics have random loot drop chance that needlessly extend the playtime. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "185933005",
+    "quote": "Every update just adds more stuff to your daily list, and unless you have no life, there’s no way to keep up.",
+    "analysis": "The quote highlights the repetitive nature of the game's updates and the pressure to constantly play and collect rewards. Analysis: This suggests that Grinding is present in the review, as it emphasizes the time commitment required to progress. Conclusion: present",
+    "conclusion": "present",
+    "m_analysis": "The reviewer mentions how repetetive the game gets, how many daily mechanics they have to keep track of, and how much time it takes. This emphasizes the grindy nature of „Dailies“, since they are designed so the player needlessly spends time (for example Resistance Contracts). Also Loot is mandatory for progression. [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  },
+  {
+    "id": "185933005",
+    "quote": "Even if you’re in a top guild, the time commitment is insane.",
+    "analysis": "The quote emphasizes the high time requirement for progression in the game, which could be indicative of Grinding behavior. Analysis: This suggests that Grinding is present in the review, as it describes a mechanic that causes significant time investment. Conclusion: present",
+    "conclusion": "present",
+    "m_analysis": "The reviewer describes doing repetetive (“over and over again“) tasks and a low reward rate („with no real payoff“), which implies the low loot drop rates many mechanics have. So teh player definetly deescribes Grinding.  [1] time extension: applies, [2] exploit competitive: applies",
+    "m_conclusion": "present"
+  }
+]
